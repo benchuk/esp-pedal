@@ -1,0 +1,4001 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T01:46:01+0200",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 39.0
+                    },
+                    "uuid": "5a2f55e8-1f72-4da1-813a-462035dab9f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 27.0
+                    },
+                    "uuid": "a6908feb-3906-4003-8c68-5b4f966375e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 55.0
+                    },
+                    "uuid": "3a600032-d797-42d2-a3b1-aba1584ef12f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 48.0
+                    },
+                    "uuid": "a39b2b7b-2775-4aed-8966-fbaec0819b25"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 20.0
+                    },
+                    "uuid": "8ac395b1-55b6-49c6-a702-9f2daa05c9f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 23.0
+                    },
+                    "uuid": "7cb2218e-cf73-4fee-9a7d-3b3194ffe736"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 44.0
+                    },
+                    "uuid": "a6246b9d-ac82-4e1c-9283-7dc5093a065a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 52.0
+                    },
+                    "uuid": "268da664-d63c-47c7-ba0b-45b0afee4713"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 83.0,
+                        "y": 21.0
+                    },
+                    "uuid": "61afdea7-03d5-4817-8f3a-92dbdb304871"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 44.0
+                    },
+                    "uuid": "73625da4-bdd9-4445-b739-fcf948f1162c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 33.0
+                    },
+                    "uuid": "788ddebb-8c25-465a-aa01-094dc4e31e95"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 36.0
+                    },
+                    "uuid": "48878cae-442c-4a50-ac91-4b463094be9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 56.0
+                    },
+                    "uuid": "543249a2-91b3-44c5-b5d9-fddee41b0603"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 49.0
+                    },
+                    "uuid": "68258a05-c8e8-47e1-980d-b480a0123073"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 49.0
+                    },
+                    "uuid": "9eb3a75d-ede1-41c1-8b4d-e317b9fd00e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 49.0
+                    },
+                    "uuid": "3103e4c6-62dd-433f-9430-6dd96393613a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 43.0
+                    },
+                    "uuid": "f96f7562-431a-493c-bf6f-973b0b06a745"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 36.0
+                    },
+                    "uuid": "8053ecf0-5c33-43f4-8b0e-16c649e4dd12"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CP_EIA-3528-21_Kemet-B doesn't match footprint given by symbol (Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B).",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 44.0
+                    },
+                    "uuid": "86bbd41b-05d2-4e0e-9558-acad0462642b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 47.0
+                    },
+                    "uuid": "0ff9cee7-9431-43dc-9e88-b6436b34ae02"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 64.0
+                    },
+                    "uuid": "9bd7c05a-229b-40f7-806e-942d56272e1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 51.0
+                    },
+                    "uuid": "c5492bf3-1667-4ef4-89fe-747400ae0b59"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 36.0
+                    },
+                    "uuid": "0673ba30-b157-4c57-a518-d0e12974f418"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 53.0
+                    },
+                    "uuid": "39e4299f-867b-4cf9-99d3-95ed698767e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SMB doesn't match footprint given by symbol (Diode_SMD:D_SMB).",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 12.0
+                    },
+                    "uuid": "e499d556-7fc4-4429-a955-7e0d5d5a11cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_0805_2012Metric doesn't match footprint given by symbol (Inductor_SMD:L_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint FB1",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 17.0
+                    },
+                    "uuid": "2e6e6071-378b-4ac2-8cfa-f28b83bb32c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_0805_2012Metric doesn't match footprint given by symbol (Inductor_SMD:L_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint FB2",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 19.0
+                    },
+                    "uuid": "fb755472-6192-4cdc-89c7-2a1b749136e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "BarrelJack_Horizontal doesn't match footprint given by symbol (Connector_BarrelJack:BarrelJack_Horizontal).",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 14.3
+                    },
+                    "uuid": "4b18cf9d-1b21-45c9-94c9-2b20ac9980e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "No corresponding pin found in schematic.",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of J1",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 14.3
+                    },
+                    "uuid": "c127db64-1428-4055-9362-7227e1f3c031"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin 4 (GND) in schematic.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 14.3
+                    },
+                    "uuid": "4b18cf9d-1b21-45c9-94c9-2b20ac9980e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "USB_C_Receptacle_HRO_TYPE-C-31-M-12 doesn't match footprint given by symbol (Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12).",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 4.3
+                    },
+                    "uuid": "8ebe9d8e-8bce-4472-be5a-b3625fd121a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical doesn't match footprint given by symbol (Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical).",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 44.5
+                    },
+                    "uuid": "66cff13c-4279-49f4-9a28-8568957e4952"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_0805_2012Metric doesn't match footprint given by symbol (Inductor_SMD:L_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 20.0
+                    },
+                    "uuid": "1d8e104c-57b8-42bf-8868-37d1a931fc73"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_Changjiang_FNR4030S doesn't match footprint given by symbol (Inductor_SMD:L_Changjiang_FNR4030S).",
+            "items": [
+                {
+                    "description": "Footprint L2",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 31.0
+                    },
+                    "uuid": "ebc68116-b069-4d0b-b4a5-7386faeaaa1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_Changjiang_FNR4030S doesn't match footprint given by symbol (Inductor_SMD:L_Changjiang_FNR4030S).",
+            "items": [
+                {
+                    "description": "Footprint L3",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 38.0
+                    },
+                    "uuid": "277b0f35-6b83-41e6-86c4-35145a74ce9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_1008_2520Metric doesn't match footprint given by symbol (Inductor_SMD:L_1008_2520Metric).",
+            "items": [
+                {
+                    "description": "Footprint L4",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 40.0
+                    },
+                    "uuid": "1a136dce-381e-4fb4-bb3b-18c414d52b03"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 38.0
+                    },
+                    "uuid": "0c037b16-2f91-49e3-ae3b-9a4082de9a5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 31.0
+                    },
+                    "uuid": "81bf78c8-e2a6-4730-a14c-3ddb253e4e1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 18.0
+                    },
+                    "uuid": "e82adb81-4c0f-43bc-8d45-e248753c17ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 25.0
+                    },
+                    "uuid": "bca2bb3c-1562-4bec-ae9c-3bbacfdb63c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 50.0
+                    },
+                    "uuid": "65a6ca9b-4944-48f2-94a0-ebf84b3f5397"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 13.0
+                    },
+                    "uuid": "c08365db-4fc2-4a64-b4ae-b089b9d895f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 30.0
+                    },
+                    "uuid": "a98e8efb-d429-49f1-95c4-d8eeb77620ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q8",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 13.0
+                    },
+                    "uuid": "26c83c76-4953-497d-9a12-0f774cbb6aef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q9",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 36.0
+                    },
+                    "uuid": "e4aff553-66c1-4256-82cd-dba26f312d24"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "TSSOP-8_3x3mm_P0.65mm doesn't match footprint given by symbol (Package_SO:TSSOP-8_3x3mm_P0.65mm).",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 37.0
+                    },
+                    "uuid": "c9df5981-a479-4e48-9318-e879e86b4f00"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 44.0
+                    },
+                    "uuid": "50fed69c-23e8-4913-ac48-d404a7517dc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q12",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 22.0
+                    },
+                    "uuid": "76c9e8d2-55f8-4f73-8ffc-ad1cddc92eed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q13",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 26.0
+                    },
+                    "uuid": "16033ce1-a2e2-43f0-b739-66e5f74d3aa6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q14",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 28.0
+                    },
+                    "uuid": "04ae3784-9c45-4f21-be1c-17db8892bfc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q15",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 44.0
+                    },
+                    "uuid": "f0173f2c-36e1-4aec-b2f0-703384cbbc11"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q16",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 26.0
+                    },
+                    "uuid": "fb024eaa-c53d-4ff1-928e-a354c82771a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q17",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 32.0
+                    },
+                    "uuid": "1a609e00-506e-48ab-99b7-ad1a8e2d3745"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q18",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 34.0
+                    },
+                    "uuid": "04e44fd0-4690-4022-be24-7b9ac380330c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q19",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 50.0
+                    },
+                    "uuid": "80d31d67-c037-41db-803c-d8eb78508ceb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q20",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 40.0
+                    },
+                    "uuid": "a80e9f50-ee8f-43cf-adcd-8b0a3193c217"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 17.0
+                    },
+                    "uuid": "f12136b5-bce0-42ac-bda1-63e7636e45b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 20.0
+                    },
+                    "uuid": "788745cc-e3e6-4cd3-94da-3a3fe37802fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 16.0
+                    },
+                    "uuid": "c2738ca5-66f2-409c-b1df-55d2b9a51f01"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 12.0
+                    },
+                    "uuid": "826112b2-d07a-495a-9721-c593209b429d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 25.0
+                    },
+                    "uuid": "aacc8d01-6fa3-47a9-8930-5a255df9d959"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 5.0
+                    },
+                    "uuid": "3c1d1ff5-76e9-401c-a112-1b5fe3c2b45d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 21.0
+                    },
+                    "uuid": "436d7d4c-1616-4fd5-916c-514bacceceb1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 5.0
+                    },
+                    "uuid": "ea8d9a32-4ef0-4169-856d-634354f25735"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 12.0
+                    },
+                    "uuid": "35b0d40b-17f2-43f9-99b9-f8d1d5ce5839"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 95.0,
+                        "y": 19.0
+                    },
+                    "uuid": "8a1f75e5-0d9b-48c2-8d58-99ba263efd08"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 24.0
+                    },
+                    "uuid": "b48f4c62-2fff-4625-9570-ecaec67b0db9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 13.0
+                    },
+                    "uuid": "b7b50c33-6cd3-4b4f-9ae6-995f2478e3f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 60.0
+                    },
+                    "uuid": "1f6cfe69-6d02-49ee-a268-a02ceea13b9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 40.0
+                    },
+                    "uuid": "854e13b4-31ce-4a18-a093-17fb2c7f22cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 48.0
+                    },
+                    "uuid": "bba8e576-f60b-4784-b612-463a5271d276"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 44.0
+                    },
+                    "uuid": "e9c52d79-848d-4cb0-9b70-b7e51d685685"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 29.0
+                    },
+                    "uuid": "34e6385c-1306-4f2b-a3be-ea3fab9fd614"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 52.0
+                    },
+                    "uuid": "ecab3b6a-10fd-4c82-9b88-a684e50903b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 33.0
+                    },
+                    "uuid": "8106ab01-838c-46f8-9f7b-67e3974adce5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 64.0
+                    },
+                    "uuid": "19418139-be5f-4c46-82b4-0a4c17b8a89b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 16.0
+                    },
+                    "uuid": "7224fb63-7536-40a7-b7cb-23ba0fcebd8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R22",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 64.0
+                    },
+                    "uuid": "8a4c0889-e411-4658-80f9-76282630aaa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 13.0
+                    },
+                    "uuid": "f7a4586f-572e-4fd6-ab12-1484776deb49"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 12.0
+                    },
+                    "uuid": "bc545d0f-c0b3-435b-a58f-c1f9fd915dc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R25",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 19.0
+                    },
+                    "uuid": "2eb36264-859a-4bf0-9367-10beab3775d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 9.0
+                    },
+                    "uuid": "47616aff-4b36-4159-be0e-32ceab028db5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 9.0
+                    },
+                    "uuid": "56bc3d62-01f2-4051-be9f-9c71fcd78bcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 20.0
+                    },
+                    "uuid": "c18bac7e-c1e2-43ae-b816-f3d1ed0c38b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R29",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 68.0
+                    },
+                    "uuid": "26fe203e-7e84-482c-b8f1-0e7ba0f612cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R30",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 8.0
+                    },
+                    "uuid": "d828e80b-b003-47d4-aa9e-65fbf26249f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 7.0
+                    },
+                    "uuid": "8e7394ad-9d16-4867-b8af-666a950f4c3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 7.0
+                    },
+                    "uuid": "8f12d39b-fa5b-42eb-b6fd-3cc638c9228a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 65.0
+                    },
+                    "uuid": "90ff03bd-e53f-4de8-a4e6-6287b6da9c8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 8.0
+                    },
+                    "uuid": "769eb5a5-ba95-4c48-a965-d7a81400ce70"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 64.0
+                    },
+                    "uuid": "07a61504-f579-49d6-98ec-b5fefde2ab7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R36",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 15.0
+                    },
+                    "uuid": "7b071c9c-7a0d-4146-894f-189048317707"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 24.0
+                    },
+                    "uuid": "4541b383-c1e7-4092-90c6-194fb7a4b744"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm doesn't match footprint given by symbol (Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm).",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 24.0
+                    },
+                    "uuid": "28ad1bbd-93da-458f-88e7-45a1d38c234b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 30.0
+                    },
+                    "uuid": "c00ea310-04cb-42b1-b7d4-99d8e3fde133"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-5 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-5).",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 31.0
+                    },
+                    "uuid": "ee92eba0-4ce0-482f-aeee-f7af5d2084de"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 31.0
+                    },
+                    "uuid": "e4a1f714-209b-4fe8-b248-b2c3663ba7ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-5 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-5).",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 40.0
+                    },
+                    "uuid": "3a287da7-2362-4bae-bdba-bb812caa8725"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-563 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-563).",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 40.0
+                    },
+                    "uuid": "9eb4a36c-f0da-4830-88c3-e92ff37774f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 40.0
+                    },
+                    "uuid": "e641017d-8ba7-4435-a11e-9c17eb29a486"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 44.0
+                    },
+                    "uuid": "f04c646f-e5cf-4955-8dde-1531d4a831b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 48.0
+                    },
+                    "uuid": "742d5d54-b0e2-4d17-b43b-ee674571e769"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 50.0
+                    },
+                    "uuid": "20e868b2-aabc-41e9-88a1-8913a7f6ac26"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical).",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 79.0
+                    },
+                    "uuid": "0a50a71d-38b7-4f02-b3d7-bc57d0cb5249"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R37",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 55.0
+                    },
+                    "uuid": "3efe1180-a19d-45fe-8853-cf0e2ecb731f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R38",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 59.0
+                    },
+                    "uuid": "94699ca6-5068-4260-aa8e-9e8b11433348"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SW_SPST_TL3342 doesn't match footprint given by symbol (Button_Switch_SMD:SW_SPST_TL3342).",
+            "items": [
+                {
+                    "description": "Footprint SW1",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 72.0
+                    },
+                    "uuid": "47b937a8-16e7-496c-aef0-2770871c53f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SW_SPST_TL3342 doesn't match footprint given by symbol (Button_Switch_SMD:SW_SPST_TL3342).",
+            "items": [
+                {
+                    "description": "Footprint SW2",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 72.0
+                    },
+                    "uuid": "f60ba929-cb3a-42ad-887a-f1747814f481"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "ESP32-S3-WROOM-1 doesn't match footprint given by symbol (RF_Module:ESP32-S3-WROOM-1).",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 141.5,
+                        "y": 42.0
+                    },
+                    "uuid": "9578243c-8790-4ef1-9f3b-b89fdb8670a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6).",
+            "items": [
+                {
+                    "description": "Footprint U9",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 14.5
+                    },
+                    "uuid": "a99c7b6e-7b06-4d4f-9df3-31d7766179d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 45.0
+                    },
+                    "uuid": "6cdec663-2a01-4312-8dc1-cbe9596a0608"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 45.0
+                    },
+                    "uuid": "7d8f8e72-a4eb-41d3-bfe9-741ca9d157cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 53.0
+                    },
+                    "uuid": "146cb09c-d061-45dd-bade-7a3dad016066"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 27.0
+                    },
+                    "uuid": "27f9868a-92b3-42bf-8435-83618b29621d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 36.0
+                    },
+                    "uuid": "8c711297-6285-4635-b040-d221480a9862"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 23.0
+                    },
+                    "uuid": "7a36ab3a-ce62-4e28-84f3-9953a3d6a6c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 49.0
+                    },
+                    "uuid": "e0c52b79-2204-40c5-86ad-20f71dff00df"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 55.0
+                    },
+                    "uuid": "cb22d2c4-1c3a-4989-a2ce-389862da86a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C37",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 35.0
+                    },
+                    "uuid": "dafa102b-b78d-45c6-964c-f4a901c2865c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 64.0
+                    },
+                    "uuid": "7220dafb-8021-4c01-83d6-7b2096a2d246"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "L_0805_2012Metric doesn't match footprint given by symbol (Inductor_SMD:L_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint FB3",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 31.0
+                    },
+                    "uuid": "2bbf2f17-67a9-4e6c-89a5-dbb6f4c35ac8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R39",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 20.0
+                    },
+                    "uuid": "5381d5c9-f253-4dcd-b9da-24fe5f36770e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R40",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 20.0
+                    },
+                    "uuid": "dda9e072-0d39-4df3-bd35-54b3a254de4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R41",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 22.0
+                    },
+                    "uuid": "cb8b7930-6da0-4e36-8b68-08a11df333c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R42",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 18.0
+                    },
+                    "uuid": "2f0e672f-f9a4-4dcf-8a9f-cdf5e2cc9ab3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R43",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 16.0
+                    },
+                    "uuid": "d570bd72-b76f-4eef-a75b-5c6c4bd0f62e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R44",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 64.0
+                    },
+                    "uuid": "61fd7f29-dff1-4bd7-9d22-a2911204ca11"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R45",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 68.0
+                    },
+                    "uuid": "1204c663-e792-405a-be1d-8765f57f89fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm doesn't match footprint given by symbol (Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm).",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 37.0
+                    },
+                    "uuid": "9762031e-84af-4198-b14c-8338da777a16"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 21.0
+                    },
+                    "uuid": "fefb2ec3-7ca5-46bd-bffc-8c76fee37fe2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 55.0
+                    },
+                    "uuid": "f5217e15-f6a6-412c-ab7b-02a1a22b605e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 17.0,
+                        "y": 39.0
+                    },
+                    "uuid": "9e45ff98-0c0b-496b-8d72-5527aa6abb02"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 32.0
+                    },
+                    "uuid": "7a327452-70e3-4a9f-b958-6d18c897227a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CP_EIA-3216-18_Kemet-A doesn't match footprint given by symbol (Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A).",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 22.0,
+                        "y": 32.0
+                    },
+                    "uuid": "43bbb354-a5ac-4465-b4aa-10f501efcffc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CP_EIA-3216-18_Kemet-A doesn't match footprint given by symbol (Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A).",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 26.0
+                    },
+                    "uuid": "902b4c8c-c275-43bf-bed3-cfa0a8e8e75b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 17.0,
+                        "y": 43.0
+                    },
+                    "uuid": "5d400e96-1cff-48ac-9e93-070d8b9e27cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 35.0
+                    },
+                    "uuid": "41adc566-700e-4378-9055-b20942985c8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CP_EIA-3216-18_Kemet-A doesn't match footprint given by symbol (Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A).",
+            "items": [
+                {
+                    "description": "Footprint C47",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 46.0
+                    },
+                    "uuid": "862fc511-b552-4ff4-9d4d-0bf959ff5806"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "CP_EIA-3528-21_Kemet-B doesn't match footprint given by symbol (Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B).",
+            "items": [
+                {
+                    "description": "Footprint C48",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 43.0
+                    },
+                    "uuid": "b926fd19-23ff-4a08-b530-ea057cc1174a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric).",
+            "items": [
+                {
+                    "description": "Footprint C49",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 55.0
+                    },
+                    "uuid": "fbf0092a-0b55-4ff4-a7c1-1a60e3fa7bbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C50",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 55.0
+                    },
+                    "uuid": "7bc8b6fa-5b53-4908-81b3-a873d796a950"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-123 doesn't match footprint given by symbol (Diode_SMD:D_SOD-123).",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 13.0
+                    },
+                    "uuid": "72594d2f-7a88-43b1-84f7-fe0e229558c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 37.0
+                    },
+                    "uuid": "87b56693-7255-4dc4-9143-072426eb8e5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 43.0
+                    },
+                    "uuid": "42937850-a65f-48d6-8b6d-6a167926b687"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PinHeader_1x02_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical).",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 7.0
+                    },
+                    "uuid": "0b7a9b42-6186-4344-a182-6817942b1f7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "PinHeader_1x02_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical).",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 7.0
+                    },
+                    "uuid": "2972b603-af86-4499-bb70-9c9f1a363965"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Relay_DPDT_Omron_G6K-2F doesn't match footprint given by symbol (Relay_SMD:Relay_DPDT_Omron_G6K-2F).",
+            "items": [
+                {
+                    "description": "Footprint K1",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 21.0
+                    },
+                    "uuid": "f84ed3b0-f83a-49dd-9b79-9112510338cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q21",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 37.0
+                    },
+                    "uuid": "4e16e598-78ec-48ad-9c90-41e6f77bff26"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q22",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 46.0
+                    },
+                    "uuid": "7c533b56-018a-4db0-8725-69263d63a711"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q23",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 31.0
+                    },
+                    "uuid": "e1afa2d1-fe7c-4dab-97ae-8e9c9159cc80"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q24",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 31.0
+                    },
+                    "uuid": "3b842833-31a2-4158-9c9e-94399813ccc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q25",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 31.0
+                    },
+                    "uuid": "a8c83191-bf8f-4816-8c79-6ca5b9941f44"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23).",
+            "items": [
+                {
+                    "description": "Footprint Q26",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 25.0
+                    },
+                    "uuid": "0dffead7-b01f-428c-8467-b744e5dcbddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R46",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 26.0
+                    },
+                    "uuid": "5352023a-2ca2-4dc8-b53c-593905d0041c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 74.0
+                    },
+                    "uuid": "ffaa86e4-3981-4d1d-a3b8-5ee99ab78eda"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R48",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 55.0
+                    },
+                    "uuid": "bd547010-9d1c-4882-947d-bbe81a2a7846"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R49",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 22.0
+                    },
+                    "uuid": "8b23d484-0385-4dd0-8ad8-262b335af064"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R50",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 64.0
+                    },
+                    "uuid": "1baa998f-fb64-403a-bdfa-1572d0c41163"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R51",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 64.0
+                    },
+                    "uuid": "0298f961-1d7f-4cc7-9c09-c6518e9fa27d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R52",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 18.0
+                    },
+                    "uuid": "a76bd3b3-8ed4-421c-bd05-a67f72521649"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R53",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 31.0
+                    },
+                    "uuid": "8bcbfe17-b087-45f8-a24e-62574269f022"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R54",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 47.0
+                    },
+                    "uuid": "3438e4ee-eceb-49b3-aa41-760ab40125c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R55",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 47.0
+                    },
+                    "uuid": "4a3b72a2-1e16-4061-bc2c-868ea1da7409"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R56",
+                    "pos": {
+                        "x": 12.0,
+                        "y": 39.0
+                    },
+                    "uuid": "44434170-da91-4617-8240-5c43150e74ee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R57",
+                    "pos": {
+                        "x": 12.0,
+                        "y": 43.0
+                    },
+                    "uuid": "f3c86609-67db-43cc-8c18-52b04b5c6d7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R58",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 27.0
+                    },
+                    "uuid": "0e95f847-97b7-40ea-a9ee-ed38f8ca210e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R59",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 55.0
+                    },
+                    "uuid": "1c2642bc-f3f2-47e1-b2b4-78aae228a070"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R60",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 35.0
+                    },
+                    "uuid": "0df9b228-29f3-4579-85ac-b4779d16fd05"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R61",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 31.0
+                    },
+                    "uuid": "14b13128-a2f7-4c16-b311-9743234d6219"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R62",
+                    "pos": {
+                        "x": 12.0,
+                        "y": 51.0
+                    },
+                    "uuid": "b318b9db-3510-4e7e-a3a2-0eb332b6fc8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0402_1005Metric doesn't match footprint given by symbol (Resistor_SMD:R_0402_1005Metric).",
+            "items": [
+                {
+                    "description": "Footprint R63",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 39.0
+                    },
+                    "uuid": "2938dff4-29be-43fa-ad8f-c42cb95e6dcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R64",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 27.0
+                    },
+                    "uuid": "43c8840e-86b5-4128-9df0-47d82696a825"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R65",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 17.0
+                    },
+                    "uuid": "3858c047-9f61-4186-8625-f631e6243ee1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R66",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 64.0
+                    },
+                    "uuid": "477719bd-304c-46c1-94c3-df45c821f0e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R67",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 55.0
+                    },
+                    "uuid": "98187953-e1d4-4889-a89d-d2aa03a66dee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R68",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 64.0
+                    },
+                    "uuid": "a5d53626-686d-4e6f-b3f7-0eaa27980e69"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint R69",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 55.0
+                    },
+                    "uuid": "df2570ca-2ce0-400b-9caf-67bbf23dc43f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "SOIC-14_3.9x8.7mm_P1.27mm doesn't match footprint given by symbol (Package_SO:SOIC-14_3.9x8.7mm_P1.27mm).",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 39.0
+                    },
+                    "uuid": "1e7d91c0-58aa-40c8-a16f-2f09041f4902"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C51",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 55.0
+                    },
+                    "uuid": "61142e2a-201f-4b28-8d67-c679dd1f7126"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C52",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 64.0
+                    },
+                    "uuid": "f17b4584-4f4b-42d8-97fd-e5e4a36dcb3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C53",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 64.0
+                    },
+                    "uuid": "8edc99d9-f437-417c-8bd6-84f8237a51a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C54",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 64.0
+                    },
+                    "uuid": "c7755ea6-3f56-4f37-9d40-2658646d7df8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C55",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 64.0
+                    },
+                    "uuid": "77e7918f-89d8-4dd6-96bc-177381281d64"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C56",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 68.0
+                    },
+                    "uuid": "f5e8e2e9-0511-423a-8152-4f6fb313d395"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C57",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 68.0
+                    },
+                    "uuid": "0ae57630-0eba-416d-bf1c-9bf805e4835c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C58",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 64.0
+                    },
+                    "uuid": "b3a5ea4e-8a9c-497f-b561-a77fcc3a3c4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C59",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 68.0
+                    },
+                    "uuid": "a0ef825f-ef91-4551-b56a-28e2dcd5bae5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C60",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 68.0
+                    },
+                    "uuid": "f383e136-284e-47f2-8ad5-4a6ad866f091"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C61",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 72.0
+                    },
+                    "uuid": "909454af-dc34-4343-8ca8-9c777086f5c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C62",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 72.0
+                    },
+                    "uuid": "735ce069-6d88-4ef7-bd39-3b30b9004322"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C63",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 72.0
+                    },
+                    "uuid": "0bdeb877-01e5-4514-9226-3391618c82c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C64",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 72.0
+                    },
+                    "uuid": "c439a0a7-53f1-40e8-91a7-919841097063"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C65",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 72.0
+                    },
+                    "uuid": "b0291b47-a91c-495f-be9b-5e1ad1c3e70d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric).",
+            "items": [
+                {
+                    "description": "Footprint C66",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 68.0
+                    },
+                    "uuid": "4f10b86e-ad04-4e3f-8025-a9d5ff46a8e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-323 doesn't match footprint given by symbol (Diode_SMD:D_SOD-323).",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 55.0
+                    },
+                    "uuid": "0c8f13ef-e391-4ba0-8fa6-b12c41ea5428"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-323 doesn't match footprint given by symbol (Diode_SMD:D_SOD-323).",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 54.0
+                    },
+                    "uuid": "0c95b2d4-43af-4269-bfe0-2f731d491e46"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-323 doesn't match footprint given by symbol (Diode_SMD:D_SOD-323).",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 55.0
+                    },
+                    "uuid": "cf352f4f-01c9-46c6-8344-b68542535a86"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "D_SOD-323 doesn't match footprint given by symbol (Diode_SMD:D_SOD-323).",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 83.0,
+                        "y": 65.0
+                    },
+                    "uuid": "bd177221-28d8-4c5f-a56b-6334e8e6d979"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm doesn't match footprint given by symbol (LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm).",
+            "items": [
+                {
+                    "description": "Footprint D9",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 60.0
+                    },
+                    "uuid": "935cc8f7-398f-4e13-bef1-cc464e91f6db"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm doesn't match footprint given by symbol (LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm).",
+            "items": [
+                {
+                    "description": "Footprint D10",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 60.0
+                    },
+                    "uuid": "d4c0b032-abb9-4fb2-a7b9-6a03e670d768"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm doesn't match footprint given by symbol (LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm).",
+            "items": [
+                {
+                    "description": "Footprint D11",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 60.0
+                    },
+                    "uuid": "23bc7721-2d0e-4a2e-8042-adb9ada98db7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        }
+    ],
+    "source": "esp-pedal.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CDC_MCLK] on F.Cu, length 2.0625 mm",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 35.8
+                    },
+                    "uuid": "a414e1a6-4e9b-4609-89ee-beb448a5d683"
+                },
+                {
+                    "description": "Pad 2 [CDC_MCLK] of R39 on F.Cu",
+                    "pos": {
+                        "x": 49.825,
+                        "y": 20.0
+                    },
+                    "uuid": "32ef0f1f-9ca7-4529-9570-405dbee8b4e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.8625 mm",
+                    "pos": {
+                        "x": 46.2,
+                        "y": 35.0625
+                    },
+                    "uuid": "bd8f3ceb-6aca-4947-9079-a2751a7a9bf6"
+                },
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 3.0000 mm",
+                    "pos": {
+                        "x": 30.8,
+                        "y": 49.4
+                    },
+                    "uuid": "cb76fc2e-0dd1-4299-b31a-4e4ab05c10aa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [VBUS] of Q6 on F.Cu",
+                    "pos": {
+                        "x": 108.9375,
+                        "y": 13.0
+                    },
+                    "uuid": "2dc0762a-9f00-4b09-a3d0-f58a99ca3c40"
+                },
+                {
+                    "description": "Pad 1 [VBUS] of C7 on F.Cu",
+                    "pos": {
+                        "x": 99.05,
+                        "y": 44.0
+                    },
+                    "uuid": "33c27b03-9813-4e3a-a2b3-d34ea1e09f57"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CDC_MCLK] on F.Cu, length 2.0625 mm",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 35.8
+                    },
+                    "uuid": "a414e1a6-4e9b-4609-89ee-beb448a5d683"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [I2C_SDA] on F.Cu, length 0.8625 mm",
+                    "pos": {
+                        "x": 46.2,
+                        "y": 35.0625
+                    },
+                    "uuid": "bd8f3ceb-6aca-4947-9079-a2751a7a9bf6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q26 on F.Silkscreen",
+                    "pos": {
+                        "x": 44.8375,
+                        "y": 23.49
+                    },
+                    "uuid": "10f87911-ed5d-499a-b219-2e4dec542b18"
+                },
+                {
+                    "description": "Reference field of Q26",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 22.6
+                    },
+                    "uuid": "e3ff5e0d-8859-491d-bbcc-5e3e26848a54"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q23",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 28.6
+                    },
+                    "uuid": "0a15064c-307f-4bf1-9f54-7db4a9f7e577"
+                },
+                {
+                    "description": "Polygon of Q23 on F.Silkscreen",
+                    "pos": {
+                        "x": 44.8375,
+                        "y": 29.49
+                    },
+                    "uuid": "2db4c48d-a19d-44b1-904b-cf978e5161a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q24 on F.Silkscreen",
+                    "pos": {
+                        "x": 38.8375,
+                        "y": 29.49
+                    },
+                    "uuid": "3a95bdf1-d37d-4ab5-ae92-93dee2bedad4"
+                },
+                {
+                    "description": "Reference field of Q24",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 28.6
+                    },
+                    "uuid": "95adfeee-f4c7-424e-a86e-f19ad39ee162"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q25 on F.Silkscreen",
+                    "pos": {
+                        "x": 32.8375,
+                        "y": 29.49
+                    },
+                    "uuid": "2aeddbc3-9fe0-41aa-9e21-6a4e2db5ad8d"
+                },
+                {
+                    "description": "Reference field of Q25",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 28.6
+                    },
+                    "uuid": "fcefc900-5963-4663-9366-0c08dee5b5ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0139 mm)",
+            "items": [
+                {
+                    "description": "Segment of D9 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.2,
+                        "y": 62.0
+                    },
+                    "uuid": "a996d739-e5c0-4a3b-9060-bb01ee75a677"
+                },
+                {
+                    "description": "Reference field of R66",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 62.57
+                    },
+                    "uuid": "c5f77081-7b14-48a5-bdf4-c62ae89016a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0520 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C38",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 62.57
+                    },
+                    "uuid": "52aa27c0-28d4-4d91-b182-30964c3cd034"
+                },
+                {
+                    "description": "Segment of D12 on F.Silkscreen",
+                    "pos": {
+                        "x": 58.2,
+                        "y": 62.0
+                    },
+                    "uuid": "6d592f28-8b1c-4d4e-8641-4dde29c5cb5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0520 mm)",
+            "items": [
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 62.0
+                    },
+                    "uuid": "3df39589-cbc4-4300-97d9-721799f93211"
+                },
+                {
+                    "description": "Reference field of C55",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 62.57
+                    },
+                    "uuid": "97f6e898-7f0d-4cef-bde8-462bed5ae05e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0612 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C55",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 62.57
+                    },
+                    "uuid": "97f6e898-7f0d-4cef-bde8-462bed5ae05e"
+                },
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 72.8,
+                        "y": 61.4
+                    },
+                    "uuid": "d57c09ac-f115-4ea4-b9fc-0e6899b84a05"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q18",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 31.6
+                    },
+                    "uuid": "daf091ab-ee84-42c9-8911-f8c40d8a8b76"
+                },
+                {
+                    "description": "Polygon of Q18 on F.Silkscreen",
+                    "pos": {
+                        "x": 70.8375,
+                        "y": 32.49
+                    },
+                    "uuid": "fc48910a-dd64-4f81-b9b4-f25b5705bdc6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q17",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 29.6
+                    },
+                    "uuid": "c3c31e44-1cf3-4f76-bae0-18323307d24b"
+                },
+                {
+                    "description": "Polygon of Q17 on F.Silkscreen",
+                    "pos": {
+                        "x": 84.8375,
+                        "y": 30.49
+                    },
+                    "uuid": "d042cf1f-b1d2-4cf0-9308-1bbbcdba0e03"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q14",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 25.6
+                    },
+                    "uuid": "c29b182f-9bd8-4f7c-a22e-82129cfadbe1"
+                },
+                {
+                    "description": "Polygon of Q14 on F.Silkscreen",
+                    "pos": {
+                        "x": 70.8375,
+                        "y": 26.49
+                    },
+                    "uuid": "cabfc1b5-7896-4691-980c-061f2c679cd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q13 on F.Silkscreen",
+                    "pos": {
+                        "x": 86.8375,
+                        "y": 24.49
+                    },
+                    "uuid": "cdd1df11-90c4-4fd7-a143-675d55c1859f"
+                },
+                {
+                    "description": "Reference field of Q13",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 23.6
+                    },
+                    "uuid": "fd64f007-150d-43bd-b2aa-0bfd66e06b6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q11",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 41.6
+                    },
+                    "uuid": "4979d475-7abd-4a9f-bb64-daa6345b0ff2"
+                },
+                {
+                    "description": "Polygon of Q11 on F.Silkscreen",
+                    "pos": {
+                        "x": 72.8375,
+                        "y": 42.49
+                    },
+                    "uuid": "b6078883-e634-4ec4-8241-371851e69543"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q12 on F.Silkscreen",
+                    "pos": {
+                        "x": 70.8375,
+                        "y": 20.49
+                    },
+                    "uuid": "88060912-ce20-4120-8fb2-59a6adedda6e"
+                },
+                {
+                    "description": "Reference field of Q12",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 19.6
+                    },
+                    "uuid": "e9854569-b134-4b93-8efa-5cef9a696bf1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q19 on F.Silkscreen",
+                    "pos": {
+                        "x": 79.8375,
+                        "y": 48.49
+                    },
+                    "uuid": "2c47086a-0bdb-46dc-b1e5-3787ada168fc"
+                },
+                {
+                    "description": "Reference field of Q19",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 47.6
+                    },
+                    "uuid": "8a16eb4f-ad9a-4233-a1de-de53f519efe1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q20",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 37.6
+                    },
+                    "uuid": "a0c92673-1533-4306-a54d-2d9ab07eef7f"
+                },
+                {
+                    "description": "Polygon of Q20 on F.Silkscreen",
+                    "pos": {
+                        "x": 52.8375,
+                        "y": 38.49
+                    },
+                    "uuid": "cafe0074-842a-4fec-90ad-5161f176057f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of D9 (1)",
+                    "pos": {
+                        "x": 30.8,
+                        "y": 59.125
+                    },
+                    "uuid": "3cbf69a4-0f80-466e-8920-7835064a6bd2"
+                },
+                {
+                    "description": "Segment of D9 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.2,
+                        "y": 58.0
+                    },
+                    "uuid": "4ab30bbc-98b8-4c46-b779-4d188583450e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q21 on F.Silkscreen",
+                    "pos": {
+                        "x": 33.8375,
+                        "y": 35.49
+                    },
+                    "uuid": "575355a8-8648-4556-aac6-d384f235b1c0"
+                },
+                {
+                    "description": "Reference field of Q21",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 34.6
+                    },
+                    "uuid": "94d9abe8-0c15-4e6b-86a9-ba62f4478b0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q22 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.8375,
+                        "y": 44.49
+                    },
+                    "uuid": "0aaf7249-88f6-4f9f-b85c-949ecf13b45d"
+                },
+                {
+                    "description": "Reference field of Q22",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 43.6
+                    },
+                    "uuid": "1d652f15-af29-48d3-b62a-2e16dc4c55d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0139 mm)",
+            "items": [
+                {
+                    "description": "Segment of D11 on F.Silkscreen",
+                    "pos": {
+                        "x": 49.2,
+                        "y": 62.0
+                    },
+                    "uuid": "04e30611-a42a-4619-9bde-0615d04a827c"
+                },
+                {
+                    "description": "Reference field of R35",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 62.57
+                    },
+                    "uuid": "bc1d5a3d-07aa-4644-bb32-f94fd70abaaa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q27 on F.Silkscreen",
+                    "pos": {
+                        "x": 73.8375,
+                        "y": 52.49
+                    },
+                    "uuid": "1bddffbb-6356-4fae-97fe-da4ba1ebe495"
+                },
+                {
+                    "description": "Reference field of Q27",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 51.6
+                    },
+                    "uuid": "72fcb87f-7d8a-41c3-8812-d38a2bb6eca5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of D11 (1)",
+                    "pos": {
+                        "x": 48.8,
+                        "y": 59.125
+                    },
+                    "uuid": "82c68abd-2f96-47aa-8d9c-b4d337f75449"
+                },
+                {
+                    "description": "Segment of D11 on F.Silkscreen",
+                    "pos": {
+                        "x": 49.2,
+                        "y": 58.0
+                    },
+                    "uuid": "bcab926a-3df9-47e9-8b38-48017d8b6455"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of D12 (1)",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 59.125
+                    },
+                    "uuid": "33363c3c-3064-400c-b131-a6d20b616034"
+                },
+                {
+                    "description": "Segment of D12 on F.Silkscreen",
+                    "pos": {
+                        "x": 58.2,
+                        "y": 58.0
+                    },
+                    "uuid": "6a1a9a52-f3bb-4f30-95e0-d312bb413cbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0139 mm)",
+            "items": [
+                {
+                    "description": "Segment of D10 on F.Silkscreen",
+                    "pos": {
+                        "x": 40.2,
+                        "y": 62.0
+                    },
+                    "uuid": "102bb855-0439-4689-8e7e-32ede07021ec"
+                },
+                {
+                    "description": "Reference field of R44",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 62.57
+                    },
+                    "uuid": "98d87166-a3c6-4872-bb36-92e23b8803af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0520 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C21",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 62.57
+                    },
+                    "uuid": "0845b76c-3035-45ca-b28a-cbaefd8370bc"
+                },
+                {
+                    "description": "Segment of D14 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 62.0
+                    },
+                    "uuid": "83dab53b-af9d-4732-855c-f792e5cabe34"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of D14 (1)",
+                    "pos": {
+                        "x": 75.8,
+                        "y": 59.125
+                    },
+                    "uuid": "0f164f20-0ea4-4dab-9d62-3bd83a40bcd0"
+                },
+                {
+                    "description": "Segment of D14 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 58.0
+                    },
+                    "uuid": "7f492f97-5ef2-4a42-a76d-042419092139"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0139 mm)",
+            "items": [
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 62.0
+                    },
+                    "uuid": "3df39589-cbc4-4300-97d9-721799f93211"
+                },
+                {
+                    "description": "Reference field of C58",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 62.57
+                    },
+                    "uuid": "a5024316-f622-4725-a0d5-89ce9a501110"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0612 mm)",
+            "items": [
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 58.0
+                    },
+                    "uuid": "82ab8cd1-4ca2-4314-9ffc-bfe1c585bdca"
+                },
+                {
+                    "description": "Reference field of C58",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 62.57
+                    },
+                    "uuid": "a5024316-f622-4725-a0d5-89ce9a501110"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Segment of D13 on F.Silkscreen",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 58.0
+                    },
+                    "uuid": "82ab8cd1-4ca2-4314-9ffc-bfe1c585bdca"
+                },
+                {
+                    "description": "Footprint text of D13 (1)",
+                    "pos": {
+                        "x": 66.8,
+                        "y": 59.125
+                    },
+                    "uuid": "9f265add-663a-4da6-9192-18ce22dff97a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Segment of D10 on F.Silkscreen",
+                    "pos": {
+                        "x": 40.2,
+                        "y": 58.0
+                    },
+                    "uuid": "05fe8a35-4d58-4d09-be69-2477891353f8"
+                },
+                {
+                    "description": "Footprint text of D10 (1)",
+                    "pos": {
+                        "x": 39.8,
+                        "y": 59.125
+                    },
+                    "uuid": "ed829590-f84f-4b44-bc76-0f4ddda46791"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Segment of D16 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.2,
+                        "y": 58.0
+                    },
+                    "uuid": "1de8235a-72c1-49b8-bd43-d6cfe855cd65"
+                },
+                {
+                    "description": "Footprint text of D16 (1)",
+                    "pos": {
+                        "x": 93.8,
+                        "y": 59.125
+                    },
+                    "uuid": "fcfc35ae-ca62-417e-bfaf-2ab50e7e379c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0520 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C54",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 62.57
+                    },
+                    "uuid": "5eacf839-6063-4d3b-ab97-88318c56c675"
+                },
+                {
+                    "description": "Segment of D16 on F.Silkscreen",
+                    "pos": {
+                        "x": 94.2,
+                        "y": 62.0
+                    },
+                    "uuid": "95b0e89c-6b97-4df6-9a48-fb67e32e93f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0364 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of D15 (1)",
+                    "pos": {
+                        "x": 84.8,
+                        "y": 59.125
+                    },
+                    "uuid": "73fd4269-a90c-4363-a3de-594cba1cf1c7"
+                },
+                {
+                    "description": "Segment of D15 on F.Silkscreen",
+                    "pos": {
+                        "x": 85.2,
+                        "y": 58.0
+                    },
+                    "uuid": "a9e49004-4ab3-402a-8ad9-3c3ab7dd22f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0520 mm)",
+            "items": [
+                {
+                    "description": "Segment of D15 on F.Silkscreen",
+                    "pos": {
+                        "x": 85.2,
+                        "y": 62.0
+                    },
+                    "uuid": "ab5d6a61-6f49-4aab-977c-8011985c570a"
+                },
+                {
+                    "description": "Reference field of C52",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 62.57
+                    },
+                    "uuid": "fa0ea43c-c720-4484-a675-069e4daad92a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q16",
+                    "pos": {
+                        "x": 78.0,
+                        "y": 23.6
+                    },
+                    "uuid": "325a4900-0c99-4fd4-a054-98ef3bcf1fdf"
+                },
+                {
+                    "description": "Polygon of Q16 on F.Silkscreen",
+                    "pos": {
+                        "x": 76.8375,
+                        "y": 24.49
+                    },
+                    "uuid": "fe8e54fa-44e7-4281-8758-6d6714379923"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0106 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW3",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 56.25
+                    },
+                    "uuid": "8d2cbba1-21fc-425c-82bf-bee8defdf5e4"
+                },
+                {
+                    "description": "PCB text 'LED MODE' on F.Silkscreen",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 55.2
+                    },
+                    "uuid": "fd048729-ee7e-4561-bb06-c1b3b2bf9f14"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0935 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q15",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 41.6
+                    },
+                    "uuid": "2b310310-18db-4a19-bae5-f550cc799961"
+                },
+                {
+                    "description": "Polygon of Q15 on F.Silkscreen",
+                    "pos": {
+                        "x": 86.8375,
+                        "y": 42.49
+                    },
+                    "uuid": "5c2e37cd-ef27-4c09-bbe2-87688264c57a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0864 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 9.945
+                    },
+                    "uuid": "ee10cd36-a080-473d-92c7-231bc5545cdb"
+                },
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 10.6
+                    },
+                    "uuid": "f4aa4340-6fe1-4dcd-a058-d9ff6df26ee7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

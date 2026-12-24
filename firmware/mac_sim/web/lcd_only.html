@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>esp-pedal LCD</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block;width:960px;height:720px}</style></head>
+<body><canvas id="lcd" width="960" height="720"></canvas>
+<script src="/web/lcd_screens.js"></script>
+<script>
+async function tick(){ try { const s = await (await fetch("/api/state")).json(); EPLcd.draw(document.getElementById("lcd"), s, performance.now()/1000); } catch(e){} setTimeout(tick, 33); }
+tick();
+</script></body></html>

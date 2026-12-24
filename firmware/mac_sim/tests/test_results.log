@@ -1,0 +1,72 @@
+mkdir -p build
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_overdrive -c ../effects/fx_overdrive.c -o build/fx_overdrive.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_fuzz -c ../effects/fx_fuzz.c -o build/fx_fuzz.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_octave_fuzz -c ../effects/fx_octave_fuzz.c -o build/fx_octave_fuzz.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_echo -c ../effects/fx_echo.c -o build/fx_echo.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_flanger -c ../effects/fx_flanger.c -o build/fx_flanger.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -Dep_effect_descriptor=ep_fx_optical_vibe -c ../effects/fx_optical_vibe.c -o build/fx_optical_vibe.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -fvisibility=default -c ../meters/dsp_meters.c -o build/dsp_meters.o
+cc -std=c11 -O2 -fPIC -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -fvisibility=hidden -I../sdk -I../meters -Isrc -fvisibility=default -c src/ep_sim_engine.c -o build/ep_sim_engine.o
+cc -shared -o libesp_pedal.so build/fx_overdrive.o build/fx_fuzz.o build/fx_octave_fuzz.o build/fx_echo.o build/fx_flanger.o build/fx_optical_vibe.o build/dsp_meters.o build/ep_sim_engine.o -lm -lpthread
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -o ep_sim_cli src/ep_sim_cli.c -L. -lesp_pedal -lm -lpthread -Wl,-rpath,@loader_path -Wl,-rpath,'$ORIGIN' 2>/dev/null || \
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Wshadow -Werror -D_DEFAULT_SOURCE -o ep_sim_cli src/ep_sim_cli.c libesp_pedal.so -lm -lpthread
+python3 tests/test_engine.py
+PASS effect 0 Overdrive    non-silent, finite, 0 NaN/Inf  -- RMS -10.4 dBFS, centroid 971 Hz, peak 0.702, NaN count 0
+PASS effect 1 Fuzz         non-silent, finite, 0 NaN/Inf  -- RMS -14.1 dBFS, centroid 4254 Hz, peak 0.495, NaN count 0
+PASS effect 2 Octave Fuzz  non-silent, finite, 0 NaN/Inf  -- RMS -15.5 dBFS, centroid 2272 Hz, peak 0.435, NaN count 0
+PASS effect 3 Echo         non-silent, finite, 0 NaN/Inf  -- RMS -19.2 dBFS, centroid 758 Hz, peak 0.505, NaN count 0
+PASS effect 4 Flanger      non-silent, finite, 0 NaN/Inf  -- RMS -20.6 dBFS, centroid 701 Hz, peak 0.903, NaN count 0
+PASS effect 5 Optical Vibe     non-silent, finite, 0 NaN/Inf  -- RMS -20.5 dBFS, centroid 797 Hz, peak 0.638, NaN count 0
+PASS distinct: Overdrive vs Fuzz  -- difference -4.6 dB rel., dCentroid 3283 Hz, dRMS 3.7 dB
+PASS distinct: Overdrive vs Octave Fuzz  -- difference 0.1 dB rel., dCentroid 1301 Hz, dRMS 5.1 dB
+PASS distinct: Overdrive vs Echo  -- difference -1.2 dB rel., dCentroid 213 Hz, dRMS 8.8 dB
+PASS distinct: Overdrive vs Flanger  -- difference -0.6 dB rel., dCentroid 270 Hz, dRMS 10.2 dB
+PASS distinct: Overdrive vs Optical Vibe  -- difference -0.3 dB rel., dCentroid 174 Hz, dRMS 10.1 dB
+PASS distinct: Fuzz vs Octave Fuzz  -- difference 1.7 dB rel., dCentroid 1982 Hz, dRMS 1.4 dB
+PASS distinct: Fuzz vs Echo  -- difference -1.1 dB rel., dCentroid 3496 Hz, dRMS 5.1 dB
+PASS distinct: Fuzz vs Flanger  -- difference -0.5 dB rel., dCentroid 3553 Hz, dRMS 6.5 dB
+PASS distinct: Fuzz vs Optical Vibe  -- difference -0.2 dB rel., dCentroid 3457 Hz, dRMS 6.4 dB
+PASS distinct: Octave Fuzz vs Echo  -- difference 1.5 dB rel., dCentroid 1514 Hz, dRMS 3.7 dB
+PASS distinct: Octave Fuzz vs Flanger  -- difference 1.2 dB rel., dCentroid 1571 Hz, dRMS 5.2 dB
+PASS distinct: Octave Fuzz vs Optical Vibe  -- difference 1.3 dB rel., dCentroid 1475 Hz, dRMS 5.0 dB
+PASS distinct: Echo vs Flanger  -- difference -0.4 dB rel., dCentroid 57 Hz, dRMS 1.5 dB
+PASS distinct: Echo vs Optical Vibe  -- difference 0.4 dB rel., dCentroid 39 Hz, dRMS 1.4 dB
+PASS distinct: Flanger vs Optical Vibe  -- difference 1.3 dB rel., dCentroid 96 Hz, dRMS 0.1 dB
+PASS Overdrive changes the dry input  -- wet-dry difference 7.3 dB rel.
+PASS Fuzz changes the dry input  -- wet-dry difference 3.2 dB rel.
+PASS Octave Fuzz changes the dry input  -- wet-dry difference 5.4 dB rel.
+PASS Echo changes the dry input  -- wet-dry difference -3.1 dB rel.
+PASS Flanger changes the dry input  -- wet-dry difference -1.6 dB rel.
+PASS Optical Vibe changes the dry input  -- wet-dry difference -0.4 dB rel.
+PASS true bypass bit-exact with Overdrive selected  -- max |out-dry| = 0
+PASS true bypass bit-exact with Fuzz selected  -- max |out-dry| = 0
+PASS true bypass bit-exact with Octave Fuzz selected  -- max |out-dry| = 0
+PASS true bypass bit-exact with Echo selected  -- max |out-dry| = 0
+PASS true bypass bit-exact with Flanger selected  -- max |out-dry| = 0
+PASS true bypass bit-exact with Optical Vibe selected  -- max |out-dry| = 0
+PASS tuner E2 (Overdrive active)  -- note E2, 82.407 Hz, error +0.00 cents (74 readings)
+PASS tuner A2 (Overdrive active)  -- note A2, 109.999 Hz, error -0.01 cents (75 readings)
+PASS tuner D3 (Overdrive active)  -- note D3, 146.832 Hz, error +0.01 cents (76 readings)
+PASS tuner G3 (Overdrive active)  -- note G3, 195.992 Hz, error -0.05 cents (75 readings)
+PASS tuner B3 (Overdrive active)  -- note B3, 246.953 Hz, error +0.08 cents (75 readings)
+PASS tuner E4 (Overdrive active)  -- note E4, 329.668 Hz, error +0.21 cents (75 readings)
+PASS tuner E2 (Octave Fuzz active)  -- note E2, 82.407 Hz, error +0.00 cents (74 readings)
+PASS tuner A2 (Octave Fuzz active)  -- note A2, 109.999 Hz, error -0.01 cents (75 readings)
+PASS tuner D3 (Octave Fuzz active)  -- note D3, 146.832 Hz, error +0.01 cents (76 readings)
+PASS tuner G3 (Octave Fuzz active)  -- note G3, 195.992 Hz, error -0.05 cents (75 readings)
+PASS tuner B3 (Octave Fuzz active)  -- note B3, 246.953 Hz, error +0.08 cents (75 readings)
+PASS tuner E4 (Octave Fuzz active)  -- note E4, 329.668 Hz, error +0.21 cents (75 readings)
+PASS tuner E2 (true bypass)  -- note E2, 82.407 Hz, error +0.00 cents (74 readings)
+PASS tuner A2 (true bypass)  -- note A2, 109.999 Hz, error -0.01 cents (75 readings)
+PASS tuner D3 (true bypass)  -- note D3, 146.832 Hz, error +0.01 cents (76 readings)
+PASS tuner G3 (true bypass)  -- note G3, 195.992 Hz, error -0.05 cents (75 readings)
+PASS tuner B3 (true bypass)  -- note B3, 246.953 Hz, error +0.08 cents (75 readings)
+PASS tuner E4 (true bypass)  -- note E4, 329.668 Hz, error +0.21 cents (75 readings)
+PASS level meter tracks Overdrive LEVEL pot (post-FX output gain)  -- pot change 19.8 dB: output signal +19.38 dB, meter RMS +19.38 dB
+PASS level meter RMS agrees with the actual output signal  -- meter -4.41 dB vs signal -4.15 dB
+PASS level meter in true bypass reads the dry output  -- meter -19.66 dB vs dry -18.99 dB
+PASS LEVEL LED colours: 0-4 green, 5-6 yellow, 7 red  -- max lit 8, LEDs [(0, 255, 40), (0, 255, 40), (0, 255, 40), (0, 255, 40), (0, 255, 40), (255, 210, 0), (255, 210, 0), (255, 0, 0)], RMS -4.3 dB
+PASS BTN_LED_MODE toggles LEVEL -> TUNER  -- led_mode=1
+PASS BTN_LED_MODE toggles TUNER -> LEVEL  -- led_mode=0
+
+57 checks, 57 passed, 0 failed

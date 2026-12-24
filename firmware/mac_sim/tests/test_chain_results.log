@@ -1,0 +1,28 @@
+PASS engine starts in legacy single-effect mode (57 existing checks unaffected)
+PASS default chain order is OD > FZ > OC > FL > UV > EC  -- OD FZ OC FL UV EC
+PASS default enabled slots: Overdrive + Echo
+PASS default focus is Overdrive
+PASS all 6 effects active simultaneously  -- active 6/6
+PASS 6-FX chain output finite (0 NaN/Inf)
+PASS 6-FX chain output not silent  -- RMS -14.3 dB
+PASS 6-FX chain output bounded within +/-1.0  -- peak 0.765, samples at full scale 0
+PASS ESP32-S3 Core 1 estimate with all 6 ON = 48 %  -- 48.0 %
+PASS latency estimate 4.0 ms (64 smp @ 48 kHz)
+PASS default chain OD + EC active  -- active 2, CPU 16 %
+PASS toggling Echo OFF changes the output  -- max diff 0.524
+PASS all 6 slots OFF -> clean dry passthrough (bit-exact after the 5 ms OFF ramp)  -- differs only during initial ramp: 222 samples
+PASS all OFF -> CPU estimate = 3 % base
+PASS chain with only Overdrive ON == legacy single Overdrive (after Echo OFF ramp)  -- max diff 7.67e-04 (Echo fades out over the first 5 ms)
+   order A: FZ EC OD OC FL UV  enabled: ['FZ', 'EC']
+   order B: EC FZ OD OC FL UV  enabled: ['EC', 'FZ']
+PASS order Fuzz -> Echo built  -- FZ EC
+PASS order Echo -> Fuzz built  -- EC FZ
+PASS Fuzz -> Echo differs from Echo -> Fuzz  -- difference -0.7 dB relative to signal
+PASS knobs independent per effect (Optical Vibe keeps 0.21 after editing Overdrive)  -- UV pots [0.21, 0.85, 0.0], OD pot0 0.93
+PASS Optical Vibe defaults 0.588 / 0.85 / 0.00 preserved
+PASS PREV/NEXT focus step follows chain order (OD -> FZ)  -- FZ
+PASS ON/OFF toggling is click-free (junction step <= local signal slope, 18 toggles)  -- worst step/local-slope ratio 0.269
+PASS live reordering is click-free (junction step <= local signal slope, 15 moves)  -- worst step/local-slope ratio 0.000, worst junction step 0.00000
+PASS outputs after live edits finite
+
+24 chain checks, 24 passed, 0 failed

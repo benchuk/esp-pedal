@@ -1,0 +1,48 @@
+ERC report (2026-12-24T20:07:36+0200, Encoding UTF8)
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(138.43 mm, 100.33 mm): Symbol Q4 [MMBT3906]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(138.43 mm, 121.92 mm): Symbol Q5 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(218.44 mm, 100.33 mm): Symbol Q8 [MMBT3906]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(218.44 mm, 121.92 mm): Symbol Q9 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(148.59 mm, 228.60 mm): Symbol Q14 [MMBT3906]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(148.59 mm, 250.19 mm): Symbol Q15 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3906' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(228.60 mm, 228.60 mm): Symbol Q18 [MMBT3906]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(228.60 mm, 250.19 mm): Symbol Q19 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(317.50 mm, 218.44 mm): Symbol Q20 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(132.08 mm, 54.61 mm): Symbol Q21 [MMBT3904]
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(227.33 mm, 54.61 mm): Symbol Q24 [MMBT3904]
+
+***** Sheet /01_power/
+
+***** Sheet /02_mcu_esp32s3/
+
+***** Sheet /03_codec_es8388/
+
+***** Sheet /04_analog_afe_bypass/
+
+***** Sheet /05_ui_controls_leds/
+
+ ** ERC messages: 11  Errors 0  Warnings 11

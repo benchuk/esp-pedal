@@ -1,0 +1,2794 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "773cd7ca-66b0-5db3-91dc-cab553dee770") (paper "A2")
+(title_block (title "esp-pedal — 04 Analog front-end, output conditioning, true bypass relay") (date "2026-12-23") (rev "1.0") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
+(lib_symbols
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "esp-pedal:HFD4-5-LSR"  (exclude_from_sim no) (in_bom yes) (on_board yes)
+  (property "Reference" "K" (at 0 15.24 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "HFD4-5-LSR" (at 0 -15.24 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (symbol "HFD4-5-LSR_0_1" (rectangle (start -10.16 10.16) (end 10.16 -10.16) (stroke (width 0.254) (type default)) (fill (type background))))
+  (symbol "HFD4-5-LSR_1_1" (pin passive line (at -12.7 1.27 0) (length 2.54) (name "COIL+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -1.27 0) (length 2.54) (name "COIL-" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 6.35 180) (length 2.54) (name "P1_COM" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 3.8099999999999996 180) (length 2.54) (name "P1_RST" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 1.2699999999999996 180) (length 2.54) (name "P1_SET" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -1.2700000000000005 180) (length 2.54) (name "P2_COM" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -3.8100000000000005 180) (length 2.54) (name "P2_RST" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -6.35 180) (length 2.54) (name "P2_SET" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))))
+  (embedded_fonts no))
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_BJT:MMBT3904"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MMBT3904"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "NPN Transistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MMBT3904_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MMBT3904_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_FET:AO3401A"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 5.08 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "P-Channel MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AO3401A_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AO3401A_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_FET:AO3400A"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 5.08 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "N-Channel MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AO3400A_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AO3400A_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Amplifier_Operational:TL074"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TL074"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 1.27 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "quad opamp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TL074_1_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL074_2_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL074_3_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL074_4_1"
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "TL074_5_1"
+			(pin power_in line
+				(at -2.54 7.62 270)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -7.62 90)
+				(length 3.81)
+				(name "V-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Diode:BAV99"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAV99"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 0 -12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "BAV99 High-speed switching diodes, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "BAV99_0_1"
+			(polyline
+				(pts
+					(xy -5.08 0) (xy 5.08 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "BAV99_1_1"
+			(polyline
+				(pts
+					(xy -3.81 1.27) (xy -1.27 0) (xy -3.81 -1.27) (xy -3.81 1.27) (xy -3.81 1.27) (xy -3.81 1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 3.81 0) (xy 1.27 -1.27) (xy 1.27 1.27) (xy 1.27 1.27) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.81 -1.27)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(text "04  ANALOG FRONT-END + TRUE BYPASS  —  TL074H on 9V_A, +4.5 V VREF, DPDT latching relay HFD4/5-LSR (reset = bypass)" (exclude_from_sim no) (at 20 18 0) (effects (font (size 3.0 3.0) (bold yes)) (justify left bottom)) (uuid "13a258cf-9446-50a4-af7d-fa63fa4f724d"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e1a04292-5b57-58ce-80a5-0d1058094214")
+(property "Reference" "J5" (at 24.0 42.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "IN jack 1/4in TS (hdr)" (at 24.0 60.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 30.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 30.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 30.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e703ec98-3767-54e4-b1ee-1669ab8007a8")) (pin "2" (uuid "36152ec1-7a1f-5094-8e47-2134da288e5c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "J5") (unit 1)))))
+(wire (pts (xy 25.4 49.53) (xy 27.94 49.53)) (stroke (width 0) (type default)) (uuid "41fe4c44-b40c-52b6-8ca3-b3d82e7fb5a1"))
+(global_label "IN_TIP" (shape passive) (at 27.94 49.53 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9fe416dc-956f-5f49-afa2-e20b080532a8"))
+(wire (pts (xy 25.4 52.07) (xy 27.94 52.07)) (stroke (width 0) (type default)) (uuid "71fb59e1-d375-5dbe-8dee-d5a045219c3e"))
+(global_label "GND" (shape passive) (at 27.94 52.07 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1626fb83-b87b-5cf1-8c83-596952d2813c"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 80.01 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bfec4226-f83f-5558-a6a5-498445e90b94")
+(property "Reference" "J6" (at 24.0 72.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "OUT jack 1/4in TS (hdr)" (at 24.0 90.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 30.48 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 30.48 80.01 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 30.48 80.01 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "78548051-3ff3-511e-b0a4-e526103569ed")) (pin "2" (uuid "f79d20d3-95a3-50db-ace6-0c2e5f40dd9a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "J6") (unit 1)))))
+(wire (pts (xy 25.4 80.01) (xy 27.94 80.01)) (stroke (width 0) (type default)) (uuid "3ef92f3c-4636-56d3-ba58-dfb79cd2df27"))
+(global_label "OUT_TIP" (shape passive) (at 27.94 80.01 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "68ae62a8-c4d1-5d93-b8b0-64ae17d0dcd7"))
+(wire (pts (xy 25.4 82.55) (xy 27.94 82.55)) (stroke (width 0) (type default)) (uuid "9d448adf-f6b1-5b51-bd88-26cc54e776e3"))
+(global_label "GND" (shape passive) (at 27.94 82.55 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e1004891-2d00-50a4-81bc-0c39ee5acd09"))
+(text "True-bypass relay K1: reset (default/unpowered) = bypass: P1 3-2 OUT-IN, P2 6-7 AFE input to GND; set = effect: P1 3-4, P2 6-5" (exclude_from_sim no) (at 50 32 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "79d7ff73-baad-5e79-84d6-d2cb9b276184"))
+(symbol (lib_id "esp-pedal:HFD4-5-LSR") (at 80.01 62.23 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "48377bb7-3e87-5d9a-9971-e4c08dc4a889")
+(property "Reference" "K1" (at 80.0 46.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "HFD4/5-LSR" (at 80.0 78.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Relay_SMD:Relay_DPDT_Omron_G6K-2F" (at 80.01 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 80.01 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 80.01 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C5298146" (at 80.01 62.23 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "52d8db73-871e-5b4e-8028-2d5461fbd3cf")) (pin "8" (uuid "5e242c7c-78df-598b-a685-c8787f889d01")) (pin "3" (uuid "093f088e-c5ca-55c5-a3b7-81aa80d1bd74")) (pin "2" (uuid "6c0dc637-8b57-5ba8-92c9-c1272c90da2e")) (pin "4" (uuid "d88a2101-b01e-50af-b201-8c9e8703984e")) (pin "6" (uuid "f479514f-1381-595d-9995-2b3eb7038e0f")) (pin "7" (uuid "417ae181-ddd0-5bd2-b0a9-3fb27a8060f0")) (pin "5" (uuid "8a837863-a20e-5c1a-9b84-80b2e21d6c43"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "K1") (unit 1)))))
+(wire (pts (xy 67.31 60.96) (xy 69.85 60.96)) (stroke (width 0) (type default)) (uuid "ce8b8a56-d57d-5223-8f04-0c9d9992a7ed"))
+(global_label "RLY_COIL_A" (shape passive) (at 69.85 60.96 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "8f86f2ff-27e6-5356-bb1f-6c413c39a67a"))
+(wire (pts (xy 67.31 63.5) (xy 69.85 63.5)) (stroke (width 0) (type default)) (uuid "6f9c6aa9-6177-53bc-ab3c-86dcf7c799bc"))
+(global_label "RLY_COIL_B" (shape passive) (at 69.85 63.5 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e86a2e16-b67d-5a13-8bbe-4d3186964ba8"))
+(wire (pts (xy 92.71 55.88) (xy 90.17 55.88)) (stroke (width 0) (type default)) (uuid "8b666bc0-0062-5e07-8495-fba6e74d5a3f"))
+(global_label "OUT_TIP" (shape passive) (at 90.17 55.88 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "0fa3e0c2-cac4-5f60-ae52-910192ec60eb"))
+(wire (pts (xy 92.71 58.42) (xy 90.17 58.42)) (stroke (width 0) (type default)) (uuid "d3a37005-67bb-5289-8114-8303a4d312fb"))
+(global_label "IN_TIP" (shape passive) (at 90.17 58.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "34e70a39-7a39-5485-abb7-3f69298b2d8b"))
+(wire (pts (xy 92.71 60.96) (xy 90.17 60.96)) (stroke (width 0) (type default)) (uuid "d1b68e67-b1d7-5d7d-9377-0c003ed61255"))
+(global_label "AFE_OUT" (shape passive) (at 90.17 60.96 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "9ddf39f7-0a23-51bd-bdb4-2d5e986ae3d8"))
+(wire (pts (xy 92.71 63.5) (xy 90.17 63.5)) (stroke (width 0) (type default)) (uuid "329c14b4-fc37-52cd-a751-59c2fcadae35"))
+(global_label "EFF_IN" (shape passive) (at 90.17 63.5 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "01a44584-a40e-5169-8299-4c219dd93f1f"))
+(wire (pts (xy 92.71 66.04) (xy 90.17 66.04)) (stroke (width 0) (type default)) (uuid "c5d43f6c-458f-5c24-b5fa-039192804e12"))
+(global_label "GND" (shape passive) (at 90.17 66.04 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "b61bedf4-4e18-57a6-b635-1c3b357f30f3"))
+(wire (pts (xy 92.71 68.58) (xy 90.17 68.58)) (stroke (width 0) (type default)) (uuid "d92ee338-e4ba-5783-a167-f4adf7059a1d"))
+(global_label "IN_TIP" (shape passive) (at 90.17 68.58 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "dc24e806-79ca-5f6d-ab06-909f96b2e32c"))
+(text "Relay H-bridge (5V_LED): RELAY_A/B -> NPN inverter -> P+N half bridges" (exclude_from_sim no) (at 115 32 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "19c7f130-c4cf-530e-9da2-ec79d4fb325b"))
+(symbol (lib_id "Device:R") (at 119.38 54.61 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8a9472cf-73bc-5be5-ade4-ce701dc54536")
+(property "Reference" "R46" (at 122.0 53.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 122.0 56.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 119.38 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 119.38 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 119.38 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 119.38 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "16816931-dd6e-5a8f-b965-493affc157e8")) (pin "2" (uuid "e921c296-fa3e-53df-9fc9-f1a5b791aa9a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R46") (unit 1)))))
+(wire (pts (xy 119.38 50.8) (xy 119.38 48.26)) (stroke (width 0) (type default)) (uuid "8b7485d2-1e8b-5089-96f0-20e89db31ca7"))
+(global_label "RELAY_A" (shape passive) (at 119.38 48.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2e2e08b8-0b36-56db-86cb-aa8daef02c49"))
+(wire (pts (xy 119.38 58.42) (xy 119.38 60.96)) (stroke (width 0) (type default)) (uuid "902cf00b-d417-534b-8f0a-d36d6d4e41d9"))
+(global_label "HBA_NB" (shape passive) (at 119.38 60.96 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d9695c8a-a26a-569a-b401-0212945378f1"))
+(symbol (lib_id "Transistor_BJT:MMBT3904") (at 132.08 54.61 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c6701b43-b747-5d0e-829e-e525acc1e3a6")
+(property "Reference" "Q21" (at 137.0 51.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MMBT3904" (at 137.0 54.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 132.08 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 132.08 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 132.08 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C20526" (at 132.08 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3b4f9b3b-a8c2-544d-838e-70f7e283ffd3")) (pin "3" (uuid "2a299b0d-4a82-524a-b203-ff253296da30")) (pin "2" (uuid "66dd1306-3ec6-581d-929f-465959f3b899"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q21") (unit 1)))))
+(wire (pts (xy 127.0 54.61) (xy 129.54 54.61)) (stroke (width 0) (type default)) (uuid "a4169b74-70d3-5680-befc-cb89b7f70ab0"))
+(global_label "HBA_NB" (shape passive) (at 129.54 54.61 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "73a02277-892b-5227-9649-3858a4084bc1"))
+(wire (pts (xy 134.62 49.53) (xy 134.62 46.99)) (stroke (width 0) (type default)) (uuid "c2cf35be-1065-5fd8-958d-f226e7a81ae7"))
+(global_label "HBA_INV" (shape passive) (at 134.62 46.99 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "283ad753-0af7-5e98-91f4-f7553a5a541f"))
+(wire (pts (xy 134.62 59.69) (xy 134.62 62.23)) (stroke (width 0) (type default)) (uuid "31bd0a85-c756-56bd-9456-b3a4b0f3e24b"))
+(global_label "GND" (shape passive) (at 134.62 62.23 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0d19e99d-9af9-5330-ad74-755256731022"))
+(symbol (lib_id "Device:R") (at 143.51 46.99 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "716aede5-3d9e-5b2a-bf28-c8ca7ca9bb13")
+(property "Reference" "R47" (at 146.0 45.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 146.0 48.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 143.51 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 143.51 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 143.51 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 143.51 46.99 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "83674f19-af4f-5f27-ba25-3a08dcf892a6")) (pin "2" (uuid "bba31068-9c80-50b8-bf83-b5b766e76704"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R47") (unit 1)))))
+(wire (pts (xy 143.51 43.18) (xy 143.51 40.64)) (stroke (width 0) (type default)) (uuid "3ef324e2-b226-5c68-a964-56678dda99fb"))
+(global_label "5V_LED" (shape passive) (at 143.51 40.64 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "13f38d6e-11f7-5ea9-a9d6-8441e358c2b9"))
+(wire (pts (xy 143.51 50.8) (xy 143.51 53.34)) (stroke (width 0) (type default)) (uuid "0e021d09-7424-5ed5-b695-e43a69e4c5fe"))
+(global_label "HBA_INV" (shape passive) (at 143.51 53.34 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a86bed8c-e7fe-5bfa-9ca2-e0962b6491b6"))
+(symbol (lib_id "Transistor_FET:AO3401A") (at 157.48 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6460260e-cfd8-5be1-b8cb-d61b1c2fa5d5")
+(property "Reference" "Q22" (at 163.0 46.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "AO3401A" (at 163.0 48.5 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 157.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 157.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 157.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15127" (at 157.48 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6e077d23-debb-5643-a8f7-0dd2709ecdf0")) (pin "3" (uuid "65ed33b0-8e19-556a-be86-7a0cd0396c3c")) (pin "2" (uuid "8bb867c7-3bc6-570c-bfd9-5dcc1f91591b"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q22") (unit 1)))))
+(wire (pts (xy 152.4 49.53) (xy 154.94 49.53)) (stroke (width 0) (type default)) (uuid "e09de3c4-ff6d-56d2-bba5-9f3877d1ed6d"))
+(global_label "HBA_INV" (shape passive) (at 154.94 49.53 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7a40a667-3604-55e7-b7ef-6938089f1f7a"))
+(wire (pts (xy 160.02 44.45) (xy 160.02 41.91)) (stroke (width 0) (type default)) (uuid "adf61cdb-9642-52bd-8438-b3530f759380"))
+(global_label "RLY_COIL_A" (shape passive) (at 160.02 41.91 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "66173e78-252e-5201-bae8-c296545fd53a"))
+(wire (pts (xy 160.02 54.61) (xy 160.02 57.15)) (stroke (width 0) (type default)) (uuid "b8fbc616-68dc-5e51-948b-e9efab6b63aa"))
+(global_label "5V_LED" (shape passive) (at 160.02 57.15 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e2eb38ae-75ef-55f9-b31b-0f3c8a949c9e"))
+(symbol (lib_id "Transistor_FET:AO3400A") (at 157.48 66.04 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ebe8afe3-7fc8-53bb-bacb-55e40b6703e4")
+(property "Reference" "Q23" (at 163.0 62.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "AO3400A" (at 163.0 64.5 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C20917" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b090bd7e-4bcc-5aa7-bd42-2f754dcf9cdd")) (pin "3" (uuid "99e72fbd-0405-55ef-9a47-41a92a786b97")) (pin "2" (uuid "2021fd43-387a-5057-b49a-97f11b5f5f45"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q23") (unit 1)))))
+(wire (pts (xy 152.4 66.04) (xy 154.94 66.04)) (stroke (width 0) (type default)) (uuid "b27b0232-9fac-5e7c-aaaf-534ceb789c2f"))
+(global_label "HBA_INV" (shape passive) (at 154.94 66.04 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d1f2328d-edac-5a84-bc11-f3104850c7c8"))
+(wire (pts (xy 160.02 60.96) (xy 160.02 58.42)) (stroke (width 0) (type default)) (uuid "09ac7f0d-695f-5129-87f9-6afc83ed9b13"))
+(global_label "RLY_COIL_A" (shape passive) (at 160.02 58.42 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0a3b43c1-09c9-541a-a42b-ced0a4819f2b"))
+(wire (pts (xy 160.02 71.12) (xy 160.02 73.66)) (stroke (width 0) (type default)) (uuid "e06db05d-b823-5675-8ebe-ce5387658bd5"))
+(global_label "GND" (shape passive) (at 160.02 73.66 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2f92c00e-8b87-5347-b5d0-920e915e83d3"))
+(symbol (lib_id "Device:R") (at 124.46 63.5 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "44a9461b-a63a-5d85-a704-da0037a23fb5")
+(property "Reference" "R48" (at 127.0 62.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 127.0 65.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 124.46 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 124.46 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 124.46 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25803" (at 124.46 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e6f357d7-3fd3-5645-8769-9ef44c6cbde5")) (pin "2" (uuid "c42600b4-d51f-5986-940f-5c77e4e5195c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R48") (unit 1)))))
+(wire (pts (xy 124.46 59.69) (xy 124.46 57.15)) (stroke (width 0) (type default)) (uuid "eac144af-e28b-56a5-8dc3-8b2613f520f8"))
+(global_label "HBA_NB" (shape passive) (at 124.46 57.15 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ef192b2e-44b8-5262-b6eb-76a8dd4e6476"))
+(wire (pts (xy 124.46 67.31) (xy 124.46 69.85)) (stroke (width 0) (type default)) (uuid "cb6249af-c266-5875-bfba-533e4a85ef98"))
+(global_label "GND" (shape passive) (at 124.46 69.85 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "57fc61f5-a9d2-5890-b660-569b0485e169"))
+(symbol (lib_id "Device:R") (at 214.63 54.61 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1b39ee31-98a0-500e-87ba-cc89dda6005c")
+(property "Reference" "R49" (at 217.0 53.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 217.0 56.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 214.63 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 214.63 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 214.63 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 214.63 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "30497dc3-e2a6-5b9e-b5c2-3de44cec6e80")) (pin "2" (uuid "9a5e1656-f53b-5612-898e-880b93483e4d"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R49") (unit 1)))))
+(wire (pts (xy 214.63 50.8) (xy 214.63 48.26)) (stroke (width 0) (type default)) (uuid "a909c758-2cbb-5087-820d-e6f015178021"))
+(global_label "RELAY_B" (shape passive) (at 214.63 48.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ba02f6a4-8522-5cb0-a3ba-43a798770637"))
+(wire (pts (xy 214.63 58.42) (xy 214.63 60.96)) (stroke (width 0) (type default)) (uuid "9b6a5574-f9eb-59a6-ab35-45876ec109f5"))
+(global_label "HBB_NB" (shape passive) (at 214.63 60.96 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "eefee005-2e6c-5b13-8e95-ded93d52d4c3"))
+(symbol (lib_id "Transistor_BJT:MMBT3904") (at 227.33 54.61 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fa3ca8f6-15c8-5333-9d9c-dffee4573970")
+(property "Reference" "Q24" (at 232.0 51.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MMBT3904" (at 232.0 54.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 227.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 227.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 227.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C20526" (at 227.33 54.61 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a0221b8e-0387-5d12-a39f-bf0f6ecde960")) (pin "3" (uuid "7cb7d0aa-2efb-52e9-a909-14cbf3941be8")) (pin "2" (uuid "ad92b46a-2a99-5d86-af9b-5b1f53788da9"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q24") (unit 1)))))
+(wire (pts (xy 222.25 54.61) (xy 224.79 54.61)) (stroke (width 0) (type default)) (uuid "b668a058-5c85-5b73-a78b-ab012ec21cb5"))
+(global_label "HBB_NB" (shape passive) (at 224.79 54.61 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f363417a-d1f2-5758-8cde-fe54b6bc70ae"))
+(wire (pts (xy 229.87 49.53) (xy 229.87 46.99)) (stroke (width 0) (type default)) (uuid "68396f9d-cae0-5ab4-8571-7536d28cd473"))
+(global_label "HBB_INV" (shape passive) (at 229.87 46.99 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c8c10a3a-24e8-55a3-83be-5cf75ebc6a79"))
+(wire (pts (xy 229.87 59.69) (xy 229.87 62.23)) (stroke (width 0) (type default)) (uuid "37971d24-fc2d-5355-95ef-c365a4e60470"))
+(global_label "GND" (shape passive) (at 229.87 62.23 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e14563f4-f81c-5f5b-920e-490cd830fc60"))
+(symbol (lib_id "Device:R") (at 238.76 46.99 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ff62a59a-62cd-536e-a56b-3f1ad429dff1")
+(property "Reference" "R50" (at 241.0 45.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 241.0 48.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 238.76 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 238.76 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 238.76 46.99 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 238.76 46.99 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e43d0bf7-d053-5042-a9d9-7997bb15374b")) (pin "2" (uuid "b29153aa-1833-58ce-9787-fb6ec59c40e4"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R50") (unit 1)))))
+(wire (pts (xy 238.76 43.18) (xy 238.76 40.64)) (stroke (width 0) (type default)) (uuid "a62c0977-7903-5905-bbb4-d90678506fc4"))
+(global_label "5V_LED" (shape passive) (at 238.76 40.64 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "19683f02-0032-5ddc-9612-cac0a354e1a2"))
+(wire (pts (xy 238.76 50.8) (xy 238.76 53.34)) (stroke (width 0) (type default)) (uuid "39c7c776-ffe1-5b10-b833-e7373c7170cb"))
+(global_label "HBB_INV" (shape passive) (at 238.76 53.34 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "dc149831-29cb-5d2d-902e-ce51eb09c295"))
+(symbol (lib_id "Transistor_FET:AO3401A") (at 252.73 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4c2fc92d-1b21-58e9-a8bf-edf149a7cf9f")
+(property "Reference" "Q25" (at 258.0 46.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "AO3401A" (at 258.0 48.5 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 252.73 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 252.73 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 252.73 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15127" (at 252.73 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2bf8ea6a-d45c-57b8-9d9e-31edfd561222")) (pin "3" (uuid "ee4fa523-9988-5176-b660-88ce79e0a090")) (pin "2" (uuid "9fe47968-ab8f-54d2-b187-7faef4b85a6c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q25") (unit 1)))))
+(wire (pts (xy 247.65 49.53) (xy 250.19 49.53)) (stroke (width 0) (type default)) (uuid "98871797-f49b-5243-a8c0-41f8f99adb71"))
+(global_label "HBB_INV" (shape passive) (at 250.19 49.53 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "acbb9e75-9d89-5ad1-b971-e9ca4886fdf5"))
+(wire (pts (xy 255.27 44.45) (xy 255.27 41.91)) (stroke (width 0) (type default)) (uuid "f937f558-8bd2-51c6-bc0d-eb45d0f6887d"))
+(global_label "RLY_COIL_B" (shape passive) (at 255.27 41.91 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7c2f1342-04cc-546d-80f9-923599d2af6e"))
+(wire (pts (xy 255.27 54.61) (xy 255.27 57.15)) (stroke (width 0) (type default)) (uuid "24903775-00b3-5373-b5d3-ebabcb11b8fd"))
+(global_label "5V_LED" (shape passive) (at 255.27 57.15 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "56c5becb-19f3-5565-85ae-db4eb26a7e59"))
+(symbol (lib_id "Transistor_FET:AO3400A") (at 252.73 66.04 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "698d6a59-f131-5bfb-bf90-7ac8777eefc1")
+(property "Reference" "Q26" (at 258.0 62.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "AO3400A" (at 258.0 64.5 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 252.73 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 252.73 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 252.73 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C20917" (at 252.73 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8d22310f-e8ae-5a99-ac71-00cc90cb0a9c")) (pin "3" (uuid "022a0d58-fffa-5c20-b518-a9f3fd40ec17")) (pin "2" (uuid "b60a1e59-7236-5a38-9395-fb9eb09c9b9a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "Q26") (unit 1)))))
+(wire (pts (xy 247.65 66.04) (xy 250.19 66.04)) (stroke (width 0) (type default)) (uuid "38c745da-14a5-5e6b-81fb-3715d19d4183"))
+(global_label "HBB_INV" (shape passive) (at 250.19 66.04 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9368c7f8-644e-5d5e-80db-61b7aec5ad82"))
+(wire (pts (xy 255.27 60.96) (xy 255.27 58.42)) (stroke (width 0) (type default)) (uuid "43d6ee4c-d725-5b28-b12c-c157fcea914c"))
+(global_label "RLY_COIL_B" (shape passive) (at 255.27 58.42 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d2cb51ed-397b-5b0b-af9c-e050baa27811"))
+(wire (pts (xy 255.27 71.12) (xy 255.27 73.66)) (stroke (width 0) (type default)) (uuid "162c6d02-6929-5ab0-857a-e4a31cff2342"))
+(global_label "GND" (shape passive) (at 255.27 73.66 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0912fe22-1387-51a9-86f4-c64661fb8e90"))
+(symbol (lib_id "Device:R") (at 219.71 63.5 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7f47f67d-05c2-54c1-81d5-b3355cccbec8")
+(property "Reference" "R51" (at 222.0 62.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 222.0 65.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 219.71 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 219.71 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 219.71 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25803" (at 219.71 63.5 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "74bf623f-2acb-52ff-9fe5-1959f46a6dad")) (pin "2" (uuid "5c4d6fd1-01c8-5df6-a7e2-39e80ed6a8a9"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R51") (unit 1)))))
+(wire (pts (xy 219.71 59.69) (xy 219.71 57.15)) (stroke (width 0) (type default)) (uuid "39c56f95-56a1-5aa1-adbf-e1d69de7b102"))
+(global_label "HBB_NB" (shape passive) (at 219.71 57.15 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a96c9d0b-bb71-5df2-91bf-bc7a35aed38b"))
+(wire (pts (xy 219.71 67.31) (xy 219.71 69.85)) (stroke (width 0) (type default)) (uuid "5017c20a-7c9c-59c4-9882-a73fd23c07a9"))
+(global_label "GND" (shape passive) (at 219.71 69.85 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "89aa94ea-eae3-5fc9-b41b-4f811e57b571"))
+(symbol (lib_id "Device:D_Zener") (at 299.72 62.23 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "37fb007f-37ac-5de5-b7ac-734293967059")
+(property "Reference" "D2" (at 198.0 60.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1N4148W" (at 198.0 64.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SOD-123" (at 299.72 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 299.72 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 299.72 62.23 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C81598" (at 299.72 62.23 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4a98fc05-0b41-5666-b6cd-cd7496447a74")) (pin "2" (uuid "673cff5c-905f-559f-8b5e-d25b2e5c0185"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "D2") (unit 1)))))
+(wire (pts (xy 299.72 66.04) (xy 299.72 63.5)) (stroke (width 0) (type default)) (uuid "6d7d25b9-5f44-50c3-b195-e0029f98fb06"))
+(global_label "RLY_COIL_A" (shape passive) (at 299.72 63.5 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f78bfe31-6cde-5735-89f2-8616e5707eb5"))
+(wire (pts (xy 299.72 58.42) (xy 299.72 60.96)) (stroke (width 0) (type default)) (uuid "de749398-50e2-55b0-b74c-09ab9af7cbe1"))
+(global_label "RLY_COIL_B" (shape passive) (at 299.72 60.96 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e0cfa680-ac1b-56d0-a7df-032ed0958822"))
+(text "U11 TL074HIDR: A = Hi-Z buffer, B = anti-alias SK LPF, C = reconstruction LPF + makeup gain, D = +4.5 V VREF buffer" (exclude_from_sim no) (at 20 115 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "38effff0-916d-514d-aec4-74838bdc9d3e"))
+(symbol (lib_id "Amplifier_Operational:TL074") (at 69.85 149.86 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d6b574a6-b2d9-5f57-9ff4-60885cbc8b3a")
+(property "Reference" "U11" (at 70.0 140.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TL074HIDR" (at 70.0 158.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2878713" (at 69.85 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "8b822f8a-1007-5e86-8840-d5db2dd818bc")) (pin "2" (uuid "74e3cca5-ab13-517a-a212-5d67c4d64da3")) (pin "1" (uuid "1febd79b-a24b-5e43-b7a6-affe4e9e6943"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "U11") (unit 1)))))
+(wire (pts (xy 62.23 147.32) (xy 64.77 147.32)) (stroke (width 0) (type default)) (uuid "3e5934e2-9b41-5902-8c6d-eda70ff11d68"))
+(global_label "INP" (shape passive) (at 64.77 147.32 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c88c433b-9990-5bec-aed0-bfef7193b28d"))
+(wire (pts (xy 62.23 152.4) (xy 64.77 152.4)) (stroke (width 0) (type default)) (uuid "25d6840a-7a64-5c3d-bd16-13b58f5c0e5c"))
+(global_label "BUF" (shape passive) (at 64.77 152.4 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "cc0e5566-f6b2-5428-b00a-2627b1b8bd13"))
+(wire (pts (xy 77.47 149.86) (xy 74.93 149.86)) (stroke (width 0) (type default)) (uuid "6bfc3bd7-5cbf-5783-a371-7c85152a1fa7"))
+(global_label "BUF" (shape passive) (at 74.93 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "f0b40bb3-c2f7-5c8a-9676-f2c432015038"))
+(symbol (lib_id "Amplifier_Operational:TL074") (at 149.86 149.86 0)  (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5dcef935-2316-5938-a88c-be83bf7fdc44")
+(property "Reference" "U11" (at 150.0 140.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TL074HIDR" (at 150.0 158.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 149.86 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 149.86 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 149.86 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "5" (uuid "c62f6733-e04c-5c55-89c2-31cceb5eefb6")) (pin "6" (uuid "d1ff8db3-132b-5931-abc9-b549cda3ef95")) (pin "7" (uuid "507f301a-3fb7-5a3c-b15c-05766a3bcd6b"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "U11") (unit 2)))))
+(wire (pts (xy 142.24 147.32) (xy 144.78 147.32)) (stroke (width 0) (type default)) (uuid "d3d05f19-04b3-52c3-898d-812550eb62be"))
+(global_label "SK_B" (shape passive) (at 144.78 147.32 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "59c3e3d1-298c-575e-ba20-8059b569c35d"))
+(wire (pts (xy 142.24 152.4) (xy 144.78 152.4)) (stroke (width 0) (type default)) (uuid "c4166940-c918-5abf-904a-c32c7e9178d9"))
+(global_label "LPF_O" (shape passive) (at 144.78 152.4 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b7c9f406-6319-56c6-b1da-e7d8ceccf5ad"))
+(wire (pts (xy 157.48 149.86) (xy 154.94 149.86)) (stroke (width 0) (type default)) (uuid "6a5c6e5f-7d97-5cb8-b00f-4858a81f1f2e"))
+(global_label "LPF_O" (shape passive) (at 154.94 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "f43295e0-8d23-5f40-87c3-5c72bedc642d"))
+(symbol (lib_id "Amplifier_Operational:TL074") (at 250.19 149.86 0)  (unit 3) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4b0cab9f-80f3-5715-b335-aafc2e9e4074")
+(property "Reference" "U11" (at 250.0 140.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TL074HIDR" (at 250.0 158.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 250.19 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 250.19 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 250.19 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "10" (uuid "dc00c32d-90b4-5e4a-879f-f55cfccc6ac9")) (pin "9" (uuid "dabf8b26-9fe1-54c7-b4e5-5d06df5c622d")) (pin "8" (uuid "7c59907e-1f36-5bc9-b910-78cdc89dbdd2"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "U11") (unit 3)))))
+(wire (pts (xy 242.57 147.32) (xy 245.11 147.32)) (stroke (width 0) (type default)) (uuid "2f745b61-282c-56fb-91e4-3a1e334c4879"))
+(global_label "OC_B" (shape passive) (at 245.11 147.32 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "cf7d9703-af0d-5bfc-81b4-801a9740319f"))
+(wire (pts (xy 242.57 152.4) (xy 245.11 152.4)) (stroke (width 0) (type default)) (uuid "21dfb889-57f9-5fe7-9ce4-b087729a07ca"))
+(global_label "OC_FB" (shape passive) (at 245.11 152.4 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5f60ea08-50d5-53c1-a0eb-eb6b4643dc27"))
+(wire (pts (xy 257.81 149.86) (xy 255.27 149.86)) (stroke (width 0) (type default)) (uuid "af7b3894-5abe-512d-95e6-9970d24aacbd"))
+(global_label "REC_O" (shape passive) (at 255.27 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "6eff07cd-591f-5129-bbff-3e18d824b730"))
+(symbol (lib_id "Amplifier_Operational:TL074") (at 69.85 214.63 0)  (unit 4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2be7010-b1ba-51b8-9979-5d37c04ea6c2")
+(property "Reference" "U11" (at 70.0 205.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TL074HIDR" (at 70.0 223.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 69.85 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 69.85 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 69.85 214.63 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "12" (uuid "cab2997a-5f86-52e2-a70f-6296073216e6")) (pin "13" (uuid "46cb4f65-7b4a-55b6-a1a8-d13e3991034a")) (pin "14" (uuid "83af079a-6cb4-5d07-97e0-76a69f1ab2ea"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "U11") (unit 4)))))
+(wire (pts (xy 62.23 212.09) (xy 64.77 212.09)) (stroke (width 0) (type default)) (uuid "b2a16d38-ad5b-587d-bea2-da03358a7adf"))
+(global_label "VDIV" (shape passive) (at 64.77 212.09 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b1cad45c-ee32-56ec-a208-e94ec0fbafca"))
+(wire (pts (xy 62.23 217.17) (xy 64.77 217.17)) (stroke (width 0) (type default)) (uuid "568876e7-d4ae-5b1e-b837-0a7d906172e6"))
+(global_label "VBUF" (shape passive) (at 64.77 217.17 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "125fbcaf-b052-5f14-b336-61ced71f82dc"))
+(wire (pts (xy 77.47 214.63) (xy 74.93 214.63)) (stroke (width 0) (type default)) (uuid "0cb3e16d-f44c-55cd-9405-527c81f6351f"))
+(global_label "VBUF" (shape passive) (at 74.93 214.63 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "e746a650-871d-57f1-a50d-50290f197d7e"))
+(symbol (lib_id "Amplifier_Operational:TL074") (at 110.49 214.63 0)  (unit 5) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "69a898b9-7993-50df-813b-8701091103f9")
+(property "Reference" "U11" (at 114.0 205.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "TL074HIDR" (at 114.0 225.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 110.49 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 110.49 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 110.49 214.63 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "4" (uuid "194c623a-6fdb-51fd-9f6b-dd02e2b2e6f7")) (pin "11" (uuid "634fb21a-e5c8-5d0f-8604-bb628ad15cc3"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "U11") (unit 5)))))
+(wire (pts (xy 107.95 207.01) (xy 107.95 204.47)) (stroke (width 0) (type default)) (uuid "b2bb4cd5-119d-577d-99a8-8be3d1723aeb"))
+(global_label "9V_A" (shape passive) (at 107.95 204.47 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "501590f2-570e-5e7e-8fa5-96ed0ab75214"))
+(wire (pts (xy 107.95 222.25) (xy 107.95 224.79)) (stroke (width 0) (type default)) (uuid "904d277c-ab04-5e17-af6d-90e1a534705b"))
+(global_label "GND" (shape passive) (at 107.95 224.79 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f877dbd0-e163-5f59-a541-c3518b7a5b8e"))
+(symbol (lib_id "Device:R") (at 30.48 139.7 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "258e7e5c-7a2f-5672-9ca7-c79a1f8a37a7")
+(property "Reference" "R52" (at 32.0 138.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1M" (at 32.0 141.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 30.48 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 30.48 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 30.48 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22935" (at 30.48 139.7 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "dbce1421-c0db-5fc8-8597-d0c92e9ecdf4")) (pin "2" (uuid "1cd5bc42-2b26-5224-9316-6e6f3da1f295"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R52") (unit 1)))))
+(wire (pts (xy 30.48 135.89) (xy 30.48 133.35)) (stroke (width 0) (type default)) (uuid "688ada39-7361-5adb-80a1-24431ef7b3a2"))
+(global_label "EFF_IN" (shape passive) (at 30.48 133.35 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "43b5b3ca-9e97-5d32-9f9f-7cdc3c79be07"))
+(wire (pts (xy 30.48 143.51) (xy 30.48 146.05)) (stroke (width 0) (type default)) (uuid "b5a08994-267d-570a-888f-6c9a763cc613"))
+(global_label "GND" (shape passive) (at 30.48 146.05 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "86749c7c-7c1c-5740-9108-cd4aa0db21f6"))
+(symbol (lib_id "Device:C") (at 39.37 132.08 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2991a08c-5fb4-57b8-ae89-eec0a2d7ad87")
+(property "Reference" "C39" (at 42.2 130.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 42.2 133.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 39.37 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 39.37 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 39.37 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 39.37 132.08 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e1e9e816-e5ec-5c0e-9065-296cd9bef7cd")) (pin "2" (uuid "9d4d8d5a-d87b-52a1-a4a6-c40751fea83d"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C39") (unit 1)))))
+(wire (pts (xy 39.37 128.27) (xy 39.37 125.73)) (stroke (width 0) (type default)) (uuid "bc29c479-e59d-58af-b74a-bed84a669184"))
+(global_label "EFF_IN" (shape passive) (at 39.37 125.73 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a53dc9aa-2e52-5146-be38-b810a7709539"))
+(wire (pts (xy 39.37 135.89) (xy 39.37 138.43)) (stroke (width 0) (type default)) (uuid "f6a09a3c-f172-5855-bd47-b60ed4ae5196"))
+(global_label "C_IN" (shape passive) (at 39.37 138.43 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6f5ddcb2-100d-5da1-b6b0-b8cbfca057da"))
+(symbol (lib_id "Device:R") (at 48.26 142.24 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d72e902-b766-55a0-bc82-9c27fe4007fc")
+(property "Reference" "R53" (at 50.0 140.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10M" (at 50.0 143.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 48.26 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 48.26 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 48.26 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C114606" (at 48.26 142.24 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b3f48c24-9a10-54ee-b1cb-ff5cd52290de")) (pin "2" (uuid "dd7d7ed7-d869-56ec-a4fb-0c5da204865a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R53") (unit 1)))))
+(wire (pts (xy 48.26 138.43) (xy 48.26 135.89)) (stroke (width 0) (type default)) (uuid "211af1ef-6273-5bc3-909a-7ea9efe6a1a7"))
+(global_label "C_IN" (shape passive) (at 48.26 135.89 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "040fb3bf-94d5-56a6-b60d-d9686e399e02"))
+(wire (pts (xy 48.26 146.05) (xy 48.26 148.59)) (stroke (width 0) (type default)) (uuid "a33e093e-9691-530a-b122-0b1842002ece"))
+(global_label "VREF" (shape passive) (at 48.26 148.59 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "72673a27-d50d-5eac-9c02-d8adb6291536"))
+(symbol (lib_id "Device:R") (at 55.88 132.08 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "24a339b8-f420-5af0-b279-3fcb8374c67e")
+(property "Reference" "R54" (at 54.73 130.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "2.2k" (at 57.6 134.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 55.88 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 55.88 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 55.88 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C4190" (at 55.88 132.08 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "082a71e9-7205-5686-9efe-9383a695f6f9")) (pin "2" (uuid "760ef405-ecdc-599a-aa4b-7211856a38e9"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R54") (unit 1)))))
+(wire (pts (xy 52.07 132.08) (xy 49.53 132.08)) (stroke (width 0) (type default)) (uuid "58abc62a-a065-5b9d-8f70-f180f97f226d"))
+(global_label "C_IN" (shape passive) (at 49.53 132.08 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "e2c11a25-8156-5151-8ceb-d02ca08a67fa"))
+(wire (pts (xy 59.69 132.08) (xy 62.23 132.08)) (stroke (width 0) (type default)) (uuid "ebf0c72f-0771-571d-90a4-9d65063b110d"))
+(global_label "INP" (shape passive) (at 62.23 132.08 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6f6ea77a-854b-5b1e-82f1-30b14e71d9e2"))
+(symbol (lib_id "Device:C") (at 62.23 149.86 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "feb8f272-c195-523e-aefb-74f8ffbb1bf7")
+(property "Reference" "C40" (at 64.2 148.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "22p C0G" (at 64.2 151.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 62.23 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 62.23 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 62.23 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C1653" (at 62.23 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "498876f8-a335-5f4b-bdfd-0927fd7c116a")) (pin "2" (uuid "71119e94-32ca-5b7b-ab6c-c4c8d64a679c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C40") (unit 1)))))
+(wire (pts (xy 62.23 146.05) (xy 62.23 143.51)) (stroke (width 0) (type default)) (uuid "bf5db4a1-8dd2-50dc-ae09-32d6e021b187"))
+(global_label "INP" (shape passive) (at 62.23 143.51 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3188009e-b15e-50be-989e-78bfdc38fab7"))
+(wire (pts (xy 62.23 153.67) (xy 62.23 156.21)) (stroke (width 0) (type default)) (uuid "2a2fcd55-4cf0-5515-ad53-061250188b51"))
+(global_label "GND" (shape passive) (at 62.23 156.21 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3a2b9bc4-e631-5a7e-af2c-28ee3225f019"))
+(symbol (lib_id "Diode:BAV99") (at 49.53 165.1 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a6cd8f6b-be87-5173-a586-9fe408f0b04b")
+(property "Reference" "D3" (at 50.0 157.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BAV99" (at 50.0 174.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 49.53 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 49.53 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 49.53 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2500" (at 49.53 165.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ede218e0-2482-51f0-93b9-01571517b24f")) (pin "3" (uuid "a5f1fd4b-762f-581a-b96b-86fe3715fffa")) (pin "2" (uuid "1cbe5e22-808e-572c-8ae7-fa54ad6e92fc"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "D3") (unit 1)))))
+(wire (pts (xy 41.91 165.1) (xy 44.45 165.1)) (stroke (width 0) (type default)) (uuid "803d594f-f96b-51a2-a98b-dc31ad25daac"))
+(global_label "GND" (shape passive) (at 44.45 165.1 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "85e89671-b4e7-5fff-bd2f-838aa6441772"))
+(wire (pts (xy 49.53 170.18) (xy 49.53 172.72)) (stroke (width 0) (type default)) (uuid "c6d07fa0-3ca6-5e2e-888a-cf5a1f327371"))
+(global_label "INP" (shape passive) (at 49.53 172.72 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1e925f09-4ab5-5069-95aa-e76863231023"))
+(wire (pts (xy 57.15 165.1) (xy 54.61 165.1)) (stroke (width 0) (type default)) (uuid "42a86300-f6a0-56a9-9629-c67f6fbed73d"))
+(global_label "9V_A" (shape passive) (at 54.61 165.1 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "75fb5685-9470-5112-a433-8dc92983de8f"))
+(symbol (lib_id "Device:R") (at 100.33 147.32 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6273acf5-29bc-5996-9026-d7c8ec78276c")
+(property "Reference" "R55" (at 98.73 145.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "3.3k" (at 101.6 149.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 100.33 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 100.33 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 100.33 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22978" (at 100.33 147.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5740b1e6-1073-5e12-af9a-e51671dd0de4")) (pin "2" (uuid "2177b90e-c582-5664-8564-2826078ce771"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R55") (unit 1)))))
+(wire (pts (xy 96.52 147.32) (xy 93.98 147.32)) (stroke (width 0) (type default)) (uuid "2b39f92d-1598-5967-a1c7-addc11b6cbcf"))
+(global_label "BUF" (shape passive) (at 93.98 147.32 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "9213d3b0-0ec3-5255-8c21-677e6eb7b6f0"))
+(wire (pts (xy 104.14 147.32) (xy 106.68 147.32)) (stroke (width 0) (type default)) (uuid "eb4d85c8-6840-5d56-bc71-f1306aa57190"))
+(global_label "SK_A" (shape passive) (at 106.68 147.32 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "53e5b616-50eb-5982-ae68-8f9c96b19604"))
+(symbol (lib_id "Device:R") (at 118.11 147.32 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7363a533-2ced-51ac-9e41-bd80830412a8")
+(property "Reference" "R56" (at 116.73 145.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "3.3k" (at 119.6 149.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 118.11 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 118.11 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 118.11 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22978" (at 118.11 147.32 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0fa3626c-ee51-59dc-a043-ee67447e95cb")) (pin "2" (uuid "eae2671a-4cce-54a4-abce-831031bf6345"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R56") (unit 1)))))
+(wire (pts (xy 114.3 147.32) (xy 111.76 147.32)) (stroke (width 0) (type default)) (uuid "76f27637-205e-5931-8128-6007cf84d7e1"))
+(global_label "SK_A" (shape passive) (at 111.76 147.32 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "b3f1bab1-3442-596d-8843-f0485c84e2c4"))
+(wire (pts (xy 121.92 147.32) (xy 124.46 147.32)) (stroke (width 0) (type default)) (uuid "173338c9-f3e3-5b2f-a82d-4a27e579c6c0"))
+(global_label "SK_B" (shape passive) (at 124.46 147.32 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5b8347a3-1d72-58fd-8ba6-6e3627823e94"))
+(symbol (lib_id "Device:C") (at 110.49 135.89 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "76089cac-9915-54ce-9e53-ca7a6141dd5f")
+(property "Reference" "C41" (at 112.2 134.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "2.2n C0G" (at 112.2 137.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 110.49 135.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 110.49 135.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 110.49 135.89 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C107043" (at 110.49 135.89 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4717dd83-b747-544f-80d8-4ca5ee0b7d99")) (pin "2" (uuid "1dc4f5b9-b7dc-5103-85e3-919b2bf3cb63"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C41") (unit 1)))))
+(wire (pts (xy 110.49 132.08) (xy 110.49 129.54)) (stroke (width 0) (type default)) (uuid "e1ea2392-783e-5a66-9243-53d02b109885"))
+(global_label "SK_A" (shape passive) (at 110.49 129.54 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "525a2682-6cf8-5a37-bf1c-034efcccde85"))
+(wire (pts (xy 110.49 139.7) (xy 110.49 142.24)) (stroke (width 0) (type default)) (uuid "936d9f0a-669c-5a35-bd1c-de82a85ac1bc"))
+(global_label "LPF_O" (shape passive) (at 110.49 142.24 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f465886c-14bf-5890-8d44-4f17953cb9c8"))
+(symbol (lib_id "Device:C") (at 128.27 157.48 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "279d3721-1fa8-58b2-aa93-8c40d020f46c")
+(property "Reference" "C42" (at 130.2 156.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1n C0G" (at 130.2 159.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 128.27 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 128.27 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 128.27 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C1588" (at 128.27 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4c66a303-047f-5329-895a-262c42b600e1")) (pin "2" (uuid "b7e06391-749e-55b1-ac2a-58da8d4828a8"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C42") (unit 1)))))
+(wire (pts (xy 128.27 153.67) (xy 128.27 151.13)) (stroke (width 0) (type default)) (uuid "0233299b-ab47-53d7-a266-5058a182efcd"))
+(global_label "SK_B" (shape passive) (at 128.27 151.13 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5ff65697-e7fd-5191-a906-722a506c34f0"))
+(wire (pts (xy 128.27 161.29) (xy 128.27 163.83)) (stroke (width 0) (type default)) (uuid "e760d6b2-a247-53eb-9ac3-57404e2e1bce"))
+(global_label "VREF" (shape passive) (at 128.27 163.83 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e0732a5b-6cd0-5bad-94b5-fa4dd18b9399"))
+(symbol (lib_id "Device:R") (at 175.26 149.86 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "07c72056-9953-50b6-af94-8f534f3f83d9")
+(property "Reference" "R57" (at 173.73 148.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "4.7k" (at 176.6 152.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 175.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 175.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 175.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23162" (at 175.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "de7989d4-5845-5597-89a6-f64ac5ded6f7")) (pin "2" (uuid "5c0cfd79-1737-59ec-b039-197b409560e2"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R57") (unit 1)))))
+(wire (pts (xy 171.45 149.86) (xy 168.91 149.86)) (stroke (width 0) (type default)) (uuid "f20251c8-cd4f-58b9-9d64-18d6aa7896d7"))
+(global_label "LPF_O" (shape passive) (at 168.91 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "f04eb431-a603-53a8-8fdd-2212ded98203"))
+(wire (pts (xy 179.07 149.86) (xy 181.61 149.86)) (stroke (width 0) (type default)) (uuid "9dbb151d-b985-51d1-bf26-1b91987825d4"))
+(global_label "ATT" (shape passive) (at 181.61 149.86 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4972fbee-afe0-5154-97d8-a461a5956be8"))
+(symbol (lib_id "Device:R") (at 185.42 160.02 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7665f40b-8133-51b7-bfa3-c54bf9f0337a")
+(property "Reference" "R58" (at 187.0 158.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "4.7k" (at 187.0 161.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 185.42 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 185.42 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 185.42 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23162" (at 185.42 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "89d0e4f9-3e07-55ab-b51a-763805d04776")) (pin "2" (uuid "6fbf3b20-e0a8-50d3-8ce3-76fa0556bea8"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R58") (unit 1)))))
+(wire (pts (xy 185.42 156.21) (xy 185.42 153.67)) (stroke (width 0) (type default)) (uuid "a52c665c-28f7-52a3-94a0-8d979d73658c"))
+(global_label "ATT" (shape passive) (at 185.42 153.67 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d0c729ed-500c-5665-9d9f-2d0b04bea792"))
+(wire (pts (xy 185.42 163.83) (xy 185.42 166.37)) (stroke (width 0) (type default)) (uuid "710d2723-da49-5047-9ec7-3066ab41308f"))
+(global_label "VREF" (shape passive) (at 185.42 166.37 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9909abe3-d38c-50e3-a005-6224c846d530"))
+(symbol (lib_id "Device:C_Polarized") (at 195.58 149.86 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d048109a-2357-5449-bf15-fed4f1a904d8")
+(property "Reference" "C43" (at 197.2 148.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10uF tant" (at 197.2 151.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A" (at 195.58 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 195.58 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 195.58 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7171" (at 195.58 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "42e8c986-fde4-5093-9ace-2b8f5bfc861b")) (pin "2" (uuid "a3c9c733-043a-5e8f-a63e-57e294363172"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C43") (unit 1)))))
+(wire (pts (xy 191.77 149.86) (xy 189.23 149.86)) (stroke (width 0) (type default)) (uuid "93949666-b795-5585-aa74-77ea2ba97fc3"))
+(global_label "ATT" (shape passive) (at 189.23 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "d56922c3-b9a5-5b51-8733-75091ed6e4b3"))
+(wire (pts (xy 199.39 149.86) (xy 201.93 149.86)) (stroke (width 0) (type default)) (uuid "e3627c9f-0594-5702-a6da-cf4d26e97580"))
+(global_label "ADC_S" (shape passive) (at 201.93 149.86 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "615bf123-465c-5cea-99e3-a5407f01bd80"))
+(symbol (lib_id "Device:R") (at 208.28 149.86 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c7f6d695-0f9a-5ecd-a157-9717479e1bd2")
+(property "Reference" "R59" (at 206.73 148.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100R" (at 209.6 152.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 208.28 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 208.28 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 208.28 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22775" (at 208.28 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "10b0b9be-0de7-5176-9c4c-d17261173e51")) (pin "2" (uuid "81ec9506-80a0-5bb7-8240-1b04b41fefcb"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R59") (unit 1)))))
+(wire (pts (xy 204.47 149.86) (xy 201.93 149.86)) (stroke (width 0) (type default)) (uuid "c8140f8b-8c1a-5cae-a081-4c7b4476123b"))
+(global_label "ADC_S" (shape passive) (at 201.93 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "4736cf82-24c9-55bd-b9bd-ed9851b0a6ab"))
+(wire (pts (xy 212.09 149.86) (xy 214.63 149.86)) (stroke (width 0) (type default)) (uuid "23c1aa6e-c332-5b07-89ed-547bcddb4352"))
+(global_label "CODEC_LIN1" (shape passive) (at 214.63 149.86 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c093bc0c-8d7b-5664-bb92-582f8510933d"))
+(symbol (lib_id "Diode:BAV99") (at 219.71 165.1 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "da2154d9-7ca5-544d-8142-a51f8132fded")
+(property "Reference" "D4" (at 220.0 157.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BAV99" (at 220.0 174.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 219.71 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 219.71 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 219.71 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2500" (at 219.71 165.1 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3e4d6f26-123c-514d-b872-90ccf3c229b7")) (pin "3" (uuid "d109113a-49a2-5ae2-b9fc-e3573695e19f")) (pin "2" (uuid "b779cdf1-f6cf-57c0-b7a7-45418629b0ba"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "D4") (unit 1)))))
+(wire (pts (xy 212.09 165.1) (xy 214.63 165.1)) (stroke (width 0) (type default)) (uuid "e28cf0c2-988a-55f8-93ab-6b2d9b089a37"))
+(global_label "GND" (shape passive) (at 214.63 165.1 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e168e223-9f4e-51e8-beff-027cf8207db8"))
+(wire (pts (xy 219.71 170.18) (xy 219.71 172.72)) (stroke (width 0) (type default)) (uuid "316dcfb1-2e5a-5c50-aa1b-aad4314391d2"))
+(global_label "CODEC_LIN1" (shape passive) (at 219.71 172.72 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2e9c5999-97a7-5c8c-9137-0388d60d45b7"))
+(wire (pts (xy 227.33 165.1) (xy 224.79 165.1)) (stroke (width 0) (type default)) (uuid "d627299e-8297-5bc7-b60a-594a6426e8c0"))
+(global_label "3V3_A" (shape passive) (at 224.79 165.1 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "36204ea4-0524-5dc0-9de8-9ccd4e31cb73"))
+(symbol (lib_id "Device:C_Polarized") (at 199.39 129.54 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "69812587-273a-55d2-8e12-e57c2fdf2aea")
+(property "Reference" "C44" (at 202.2 128.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10uF tant" (at 202.2 131.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A" (at 199.39 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 199.39 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 199.39 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7171" (at 199.39 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "33400197-a5b3-5a2f-a647-669a15aa0b8f")) (pin "2" (uuid "1d7abc37-567d-5e85-84f4-529524666d73"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C44") (unit 1)))))
+(wire (pts (xy 195.58 129.54) (xy 193.04 129.54)) (stroke (width 0) (type default)) (uuid "516e9c47-e465-5bd4-8259-7503a326e4f1"))
+(global_label "CODEC_LOUT1" (shape passive) (at 193.04 129.54 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "8b6f9682-7470-5b2c-bc23-87e0a53b0376"))
+(wire (pts (xy 203.2 129.54) (xy 205.74 129.54)) (stroke (width 0) (type default)) (uuid "fbf58cc9-0b22-5768-83a6-adff59380346"))
+(global_label "OC_IN" (shape passive) (at 205.74 129.54 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f5d5abac-ebbc-5924-8529-6fb4a2b9ef1b"))
+(symbol (lib_id "Device:R") (at 212.09 121.92 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8bd92017-ec40-5129-ae6f-cb1e42bda751")
+(property "Reference" "R60" (at 214.0 120.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 214.0 123.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 212.09 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 212.09 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 212.09 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25803" (at 212.09 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7f15329d-8f1b-5c31-b17d-8adb19186515")) (pin "2" (uuid "57469074-b69f-5f45-a0d4-08b00d7dbded"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R60") (unit 1)))))
+(wire (pts (xy 212.09 118.11) (xy 212.09 115.57)) (stroke (width 0) (type default)) (uuid "9bcc37e4-bbb6-5642-b860-2378d20b7343"))
+(global_label "OC_IN" (shape passive) (at 212.09 115.57 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a726b0b8-07da-5c99-bf10-0aea23032a40"))
+(wire (pts (xy 212.09 125.73) (xy 212.09 128.27)) (stroke (width 0) (type default)) (uuid "102f4a4f-8b9f-5ce7-91fb-da2b774f85e7"))
+(global_label "VREF" (shape passive) (at 212.09 128.27 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a42bcdd6-9c16-5ff7-9415-4ff8854017e9"))
+(symbol (lib_id "Device:R") (at 222.25 129.54 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "10536322-45c5-598a-8822-49ebd57ed227")
+(property "Reference" "R61" (at 220.73 128.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "2.7k" (at 223.6 132.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 222.25 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 222.25 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 222.25 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C13167" (at 222.25 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e763cf1d-38ca-5b05-b6c9-77a830166f55")) (pin "2" (uuid "fd84bc7e-9a90-5fb2-a506-f22cef0542c4"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R61") (unit 1)))))
+(wire (pts (xy 218.44 129.54) (xy 215.9 129.54)) (stroke (width 0) (type default)) (uuid "dcd5eb64-cdfc-564a-8841-fc6c82fd2d37"))
+(global_label "OC_IN" (shape passive) (at 215.9 129.54 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "1708329a-bbfb-55c6-9ff3-73ac47f6dd29"))
+(wire (pts (xy 226.06 129.54) (xy 228.6 129.54)) (stroke (width 0) (type default)) (uuid "00626ba9-02de-562d-b855-eb08723d1d95"))
+(global_label "OC_A" (shape passive) (at 228.6 129.54 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7b849d18-f4ff-566b-92c9-508f32146cd9"))
+(symbol (lib_id "Device:R") (at 236.22 129.54 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "738f3aae-59f0-5081-bd2f-f46f86c82131")
+(property "Reference" "R62" (at 234.73 128.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "8.2k" (at 237.6 132.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25981" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0f87b964-8148-5e34-9ad4-7a714b374451")) (pin "2" (uuid "dca1e814-60d5-509d-aa8e-f6d6ed95d1c8"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R62") (unit 1)))))
+(wire (pts (xy 232.41 129.54) (xy 229.87 129.54)) (stroke (width 0) (type default)) (uuid "f96f9f5b-a2a4-52bb-916a-83cab28d23be"))
+(global_label "OC_A" (shape passive) (at 229.87 129.54 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "5755233d-bed0-5774-9132-acd51aeb28fb"))
+(wire (pts (xy 240.03 129.54) (xy 242.57 129.54)) (stroke (width 0) (type default)) (uuid "b1fe8185-699f-5ee6-ab5e-a4acecf330d3"))
+(global_label "OC_B" (shape passive) (at 242.57 129.54 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "72d48f87-b9d2-5a38-bf90-3a216f93f0b0"))
+(symbol (lib_id "Device:C") (at 229.87 119.38 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "932f3119-640e-5c42-b504-1d350b13e5e6")
+(property "Reference" "C45" (at 232.2 118.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1n C0G" (at 232.2 121.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 229.87 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 229.87 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 229.87 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C1588" (at 229.87 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f8459d48-a420-5b90-af1f-4ab8dcfc6601")) (pin "2" (uuid "dfd4e3d6-6044-58b3-ba90-ffb13c499301"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C45") (unit 1)))))
+(wire (pts (xy 229.87 115.57) (xy 229.87 113.03)) (stroke (width 0) (type default)) (uuid "85bf80ec-0b50-5a60-b361-4bdb943c1395"))
+(global_label "OC_A" (shape passive) (at 229.87 113.03 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "af74b3a8-5991-5be2-a922-1040bec3821c"))
+(wire (pts (xy 229.87 123.19) (xy 229.87 125.73)) (stroke (width 0) (type default)) (uuid "bc1422f1-a4a5-535e-8d0c-1d9dd1d604c7"))
+(global_label "REC_O" (shape passive) (at 229.87 125.73 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "87e431f2-444f-58ba-9974-85441482d1a7"))
+(symbol (lib_id "Device:C") (at 243.84 139.7 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4a3aec7b-2923-526a-bcd9-bc1dc6781a89")
+(property "Reference" "C46" (at 246.2 138.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "820p C0G" (at 246.2 141.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 243.84 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 243.84 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 243.84 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C107057" (at 243.84 139.7 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1baf59b8-2bc4-5984-b146-71613dc6bc9f")) (pin "2" (uuid "156504f9-8581-5727-8066-6618b8ff09bf"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C46") (unit 1)))))
+(wire (pts (xy 243.84 135.89) (xy 243.84 133.35)) (stroke (width 0) (type default)) (uuid "f0ef359c-74ad-58ef-989a-6e19f3ba1d4c"))
+(global_label "OC_B" (shape passive) (at 243.84 133.35 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "64fd2fd4-c0af-541d-9796-aa778019c6a2"))
+(wire (pts (xy 243.84 143.51) (xy 243.84 146.05)) (stroke (width 0) (type default)) (uuid "7bb27e74-fceb-5d82-9b9e-88756e840d9e"))
+(global_label "VREF" (shape passive) (at 243.84 146.05 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "cd8f6db2-8ef6-5640-896d-03dc538e6807"))
+(symbol (lib_id "Device:R") (at 261.62 139.7 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d710b3dc-11b8-534a-bb2b-e5b0534ca890")
+(property "Reference" "R63" (at 264.0 138.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "5.1k" (at 264.0 141.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 261.62 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 261.62 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 261.62 139.7 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23186" (at 261.62 139.7 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d5bf8f88-b06e-5dc7-951b-77074ce40f7b")) (pin "2" (uuid "36b6fc1c-1916-5c3e-9ca8-e43e823175f7"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R63") (unit 1)))))
+(wire (pts (xy 261.62 135.89) (xy 261.62 133.35)) (stroke (width 0) (type default)) (uuid "79f34e6a-acbb-5b20-a3a0-18d8c9ddb031"))
+(global_label "REC_O" (shape passive) (at 261.62 133.35 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5d9f9b5d-1a1c-51c1-99d3-5ad1f761412f"))
+(wire (pts (xy 261.62 143.51) (xy 261.62 146.05)) (stroke (width 0) (type default)) (uuid "44bc5069-47c3-57d4-93a8-747744fa963a"))
+(global_label "OC_FB" (shape passive) (at 261.62 146.05 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "91c7709e-9b13-5a62-b4e6-922365fe3a4c"))
+(symbol (lib_id "Device:R") (at 261.62 160.02 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "feae9bde-6e12-529a-be79-f03cce3dae88")
+(property "Reference" "R64" (at 264.0 158.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "4.7k" (at 264.0 161.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 261.62 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 261.62 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 261.62 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23162" (at 261.62 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0fddcd72-0fb3-54db-958c-af67978a42ca")) (pin "2" (uuid "3c465422-597e-57ae-9e87-7d7ca5afdacd"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R64") (unit 1)))))
+(wire (pts (xy 261.62 156.21) (xy 261.62 153.67)) (stroke (width 0) (type default)) (uuid "51cb1ecd-daba-55b1-b261-90416e62b6d4"))
+(global_label "OC_FB" (shape passive) (at 261.62 153.67 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "da1fb3e7-ba8a-5d2a-a480-76244b6889c7"))
+(wire (pts (xy 261.62 163.83) (xy 261.62 166.37)) (stroke (width 0) (type default)) (uuid "87d30ed5-b57d-594c-938f-7f348262a07f"))
+(global_label "VREF" (shape passive) (at 261.62 166.37 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b39c68a3-b100-5364-ac04-f307880c54b8"))
+(symbol (lib_id "Device:C_Polarized") (at 275.59 149.86 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0771cb91-b9d4-5c33-919b-82fbdd21f6bf")
+(property "Reference" "C47" (at 277.2 148.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10uF tant" (at 277.2 151.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A" (at 275.59 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 275.59 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 275.59 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7171" (at 275.59 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "66a503ab-11d0-5f3b-9a1b-accae850ed93")) (pin "2" (uuid "324df237-0fb9-501a-831a-c73d79cdfe61"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C47") (unit 1)))))
+(wire (pts (xy 271.78 149.86) (xy 269.24 149.86)) (stroke (width 0) (type default)) (uuid "1bb5db3a-7107-51d2-8e58-71d4352f63ba"))
+(global_label "REC_O" (shape passive) (at 269.24 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "73960259-2991-5c90-b336-bed8784eead0"))
+(wire (pts (xy 279.4 149.86) (xy 281.94 149.86)) (stroke (width 0) (type default)) (uuid "68c043df-2556-5a95-9df4-91b0d0f63720"))
+(global_label "OB" (shape passive) (at 281.94 149.86 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6f02797c-438d-5228-8787-76ab69310992"))
+(symbol (lib_id "Device:R") (at 288.29 149.86 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "47bb89e1-0fb7-5465-a119-a571fa125b29")
+(property "Reference" "R65" (at 286.73 148.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "330R" (at 289.6 152.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 288.29 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 288.29 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 288.29 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23138" (at 288.29 149.86 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1e8aa5df-2aa7-5615-8c71-fb1c4914517a")) (pin "2" (uuid "88968daa-b898-59e6-8f14-53b0b2e2e82a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R65") (unit 1)))))
+(wire (pts (xy 284.48 149.86) (xy 281.94 149.86)) (stroke (width 0) (type default)) (uuid "2e5a899b-2d30-54a2-b149-09eb34f3641f"))
+(global_label "OB" (shape passive) (at 281.94 149.86 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "96ecc4b1-e6f4-5d75-8229-7486ef6be4ce"))
+(wire (pts (xy 292.1 149.86) (xy 294.64 149.86)) (stroke (width 0) (type default)) (uuid "b0e0e630-4e9b-5619-9072-33f905a2a32a"))
+(global_label "AFE_OUT" (shape passive) (at 294.64 149.86 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b582fc49-2d87-5957-8ae9-34176d5b1c9c"))
+(symbol (lib_id "Device:R") (at 298.45 160.02 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d1482f6f-35de-5a5e-acba-350d3e6e8e74")
+(property "Reference" "R66" (at 300.0 158.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 300.0 161.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 298.45 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 298.45 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 298.45 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25803" (at 298.45 160.02 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f14a4104-ad93-5b48-8165-446087dbc90b")) (pin "2" (uuid "0f43852e-c2d3-5335-87cd-e0b606bd8cd8"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R66") (unit 1)))))
+(wire (pts (xy 298.45 156.21) (xy 298.45 153.67)) (stroke (width 0) (type default)) (uuid "ce4f8f33-791f-5586-830f-bc0137ea291b"))
+(global_label "AFE_OUT" (shape passive) (at 298.45 153.67 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "8e786606-f89a-55e1-aa6d-ae55c0764897"))
+(wire (pts (xy 298.45 163.83) (xy 298.45 166.37)) (stroke (width 0) (type default)) (uuid "0e7f7757-1ec5-5ef0-ba3e-682728fd41a1"))
+(global_label "GND" (shape passive) (at 298.45 166.37 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b9370f38-f2b4-5b2a-a9f8-800aaf6b68fc"))
+(symbol (lib_id "Device:R") (at 39.37 208.28 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6aa54d71-1fc0-5950-8a2b-cd10d590628a")
+(property "Reference" "R67" (at 42.0 206.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 42.0 209.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 39.37 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 39.37 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 39.37 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 39.37 208.28 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b5e64a37-c755-56ab-8c75-d021917fa8ef")) (pin "2" (uuid "8d91ea3f-2694-523e-9e0b-288df53df7e5"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R67") (unit 1)))))
+(wire (pts (xy 39.37 204.47) (xy 39.37 201.93)) (stroke (width 0) (type default)) (uuid "45836af3-e23a-539a-af7e-a4ebb0366a14"))
+(global_label "9V_A" (shape passive) (at 39.37 201.93 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7b646a93-da94-5919-80e0-442e66b704d1"))
+(wire (pts (xy 39.37 212.09) (xy 39.37 214.63)) (stroke (width 0) (type default)) (uuid "230320f1-d01a-5f05-a6a9-350e7d413663"))
+(global_label "VDIV" (shape passive) (at 39.37 214.63 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ceef12c2-6ca8-5942-beba-be3c14dcd21e"))
+(symbol (lib_id "Device:R") (at 39.37 223.52 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9be500e1-3384-520e-8070-60ca1b01ade6")
+(property "Reference" "R68" (at 42.0 222.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 42.0 225.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 39.37 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 39.37 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 39.37 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 39.37 223.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3bcf7019-668c-5e42-bcff-37fffb12c8f8")) (pin "2" (uuid "ad0e0cac-6969-5b3d-8d8f-219f862c0ed0"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R68") (unit 1)))))
+(wire (pts (xy 39.37 219.71) (xy 39.37 217.17)) (stroke (width 0) (type default)) (uuid "0acd7b0f-dfa0-59ab-a58d-d020ce48e45f"))
+(global_label "VDIV" (shape passive) (at 39.37 217.17 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ac1c8515-cf8c-5e2b-8d48-74dbfb9ef610"))
+(wire (pts (xy 39.37 227.33) (xy 39.37 229.87)) (stroke (width 0) (type default)) (uuid "be314535-b1f5-51d2-8aa9-25eb70381149"))
+(global_label "GND" (shape passive) (at 39.37 229.87 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5a98ce42-fcfd-5002-ba52-ed4b70da701a"))
+(symbol (lib_id "Device:C_Polarized") (at 49.53 223.52 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e8d467cb-dcfa-5809-83cb-4f26ac00f66e")
+(property "Reference" "C48" (at 52.2 222.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "47u/10V" (at 52.2 225.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B" (at 49.53 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 49.53 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 49.53 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22036" (at 49.53 223.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "15785490-e87a-50b4-9fc5-003958dc7b1c")) (pin "2" (uuid "ce13773c-aba3-59d4-bd25-dd5e1bfde5e6"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C48") (unit 1)))))
+(wire (pts (xy 49.53 219.71) (xy 49.53 217.17)) (stroke (width 0) (type default)) (uuid "f2bd0152-b070-5b31-9466-e56fd01ebd57"))
+(global_label "VDIV" (shape passive) (at 49.53 217.17 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "513e8b2d-b686-5940-a145-dbee81d07701"))
+(wire (pts (xy 49.53 227.33) (xy 49.53 229.87)) (stroke (width 0) (type default)) (uuid "836c1031-f97c-5e07-a3f8-646bf5f4a595"))
+(global_label "GND" (shape passive) (at 49.53 229.87 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e3a6b58c-8cfe-5e81-b76e-7d6bc098e2a3"))
+(symbol (lib_id "Device:R") (at 87.63 214.63 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0b945a42-a3fb-5579-9385-692c40b93d2a")
+(property "Reference" "R69" (at 86.73 213.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100R" (at 89.6 217.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 87.63 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 87.63 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 87.63 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22775" (at 87.63 214.63 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "09df3b96-0ce6-5845-9138-3f83b4fcb484")) (pin "2" (uuid "9a4f97fb-c904-5177-8b10-fdb192165689"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "R69") (unit 1)))))
+(wire (pts (xy 83.82 214.63) (xy 81.28 214.63)) (stroke (width 0) (type default)) (uuid "f9b958a2-df46-5477-81c6-f3f7c5752f4e"))
+(global_label "VBUF" (shape passive) (at 81.28 214.63 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "137fcc79-8971-5c3f-9d85-f82d5c3c5298"))
+(wire (pts (xy 91.44 214.63) (xy 93.98 214.63)) (stroke (width 0) (type default)) (uuid "ed7e3e97-2bed-5184-b9f8-e4824bf73730"))
+(global_label "VREF" (shape passive) (at 93.98 214.63 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "23f0d1da-c56d-5bf9-b0cd-a8141ba5c6d5"))
+(symbol (lib_id "Device:C") (at 97.79 223.52 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2821adc2-7521-551e-b7fd-d9cbabea2ae1")
+(property "Reference" "C49" (at 100.2 222.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10u/25V" (at 100.2 225.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 97.79 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 97.79 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 97.79 223.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C15850" (at 97.79 223.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "707df4c6-270a-58d1-96f0-7a616e516518")) (pin "2" (uuid "2d521f34-f755-550a-ad8b-39ddaaeb4064"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C49") (unit 1)))))
+(wire (pts (xy 97.79 219.71) (xy 97.79 217.17)) (stroke (width 0) (type default)) (uuid "cbcb5428-004f-54db-bc6c-869c1b967c5e"))
+(global_label "VREF" (shape passive) (at 97.79 217.17 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "82d584f6-7b31-51fb-8ec0-521eb006ebbd"))
+(wire (pts (xy 97.79 227.33) (xy 97.79 229.87)) (stroke (width 0) (type default)) (uuid "45052869-eb34-56aa-8f89-4af296920f47"))
+(global_label "GND" (shape passive) (at 97.79 229.87 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f624dc58-9290-57b0-90ee-9372ace5c485"))
+(symbol (lib_id "Device:C") (at 121.92 214.63 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5b1e3503-08ed-570f-ba59-e7ff560465ff")
+(property "Reference" "C50" (at 124.2 213.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 124.2 216.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 121.92 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 121.92 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 121.92 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 121.92 214.63 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f852cc74-e58b-5e6e-ab28-18efcee0843e")) (pin "2" (uuid "17f80d32-4d22-57a3-a1fe-69541b222326"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770" (reference "C50") (unit 1)))))
+(wire (pts (xy 121.92 210.82) (xy 121.92 208.28)) (stroke (width 0) (type default)) (uuid "b237bd56-706d-5c0b-8b31-3a106cbf59e1"))
+(global_label "9V_A" (shape passive) (at 121.92 208.28 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a20f549d-f1a6-5f18-8fe8-66cd748f2bc9"))
+(wire (pts (xy 121.92 218.44) (xy 121.92 220.98)) (stroke (width 0) (type default)) (uuid "ac6dabad-5f8a-576c-9a4c-7467a125867d"))
+(global_label "GND" (shape passive) (at 121.92 220.98 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6ef471f9-389f-5600-b55c-73aad353bec6"))
+
+(embedded_fonts no))

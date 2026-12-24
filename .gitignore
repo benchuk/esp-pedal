@@ -1,0 +1,74 @@
+# ---- Build outputs ----
+build/
+build-*/
+**/build/
+**/build-*/
+*.o
+*.d
+*.a
+*.so
+*.dylib
+*.app/
+firmware/mac_sim/ep_sim_cli
+firmware/sim/sim_main
+firmware/sim/out/
+firmware/mac_sim/test_out/
+
+# ---- Python / tooling ----
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*~
+
+# ---- KiCad local/backup files ----
+*.kicad_prl
+*.kicad_pcb-bak
+*.bak
+*-backups/
+fp-info-cache
+*.lck
+hardware/kicad/work/
+hardware/kicad/backup-pre-ep7/
+hardware/kicad/*.unfilled
+hardware/backup_*/
+
+# ---- Local backups and working folders ----
+backup_*/
+backups/
+enclosure_backup_*/
+ep13_work/
+ep16d_work/
+ep17_work/
+ep18_work/
+docs/research/
+
+# ---- Packaged bundles (rebuildable) ----
+firmware/*.zip
+firmware/mac_sim_bundle/
+enclosure/*.zip
+
+# ---- Pre-scrub media: old screenshots/renders/brochures/reference material ----
+# These show earlier UI labels and sample names and must not be published.
+media/univibe_ref/
+media/brochure*
+media/esp-pedal-product-brochure.pdf
+media/esp_pedal_hero_ep133.png
+media/lcd_app_*.png
+media/esp_pedal_lcd_apps_showcase.png
+media/sim_*.png
+media/native_sim_*.png
+media/mac_sim_ui_*.png
+media/ep13/
+media/ep16b/
+media/ep16d/
+media/enclosure/
+media/lcd_apps_src/*.png
+media/lcd_apps_src/work/

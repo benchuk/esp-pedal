@@ -1,0 +1,2512 @@
+[
+ {
+  "ref": "J1",
+  "value": "DC-005-A200 9V center-neg",
+  "footprint": "Connector_BarrelJack:BarrelJack_Horizontal",
+  "lcsc": "C720557",
+  "populate": "Yes (THT)",
+  "comment": "DC-005-A200 9V center-neg",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q1",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "D1",
+  "value": "SMBJ12A",
+  "footprint": "Diode_SMD:D_SMB",
+  "lcsc": "C726821",
+  "populate": "Yes",
+  "comment": "SMBJ12A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C1",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "FB1",
+  "value": "MPZ2012S601A",
+  "footprint": "Inductor_SMD:L_0805_2012Metric",
+  "lcsc": "C21519",
+  "populate": "Yes",
+  "comment": "MPZ2012S601A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "L1",
+  "value": "10uH",
+  "footprint": "Inductor_SMD:L_0805_2012Metric",
+  "lcsc": "C95978",
+  "populate": "Yes",
+  "comment": "10uH",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C2",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C3",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C4",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U1",
+  "value": "TPS562201DDCR",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "lcsc": "C90061",
+  "populate": "Yes",
+  "comment": "TPS562201DDCR",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R1",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C5",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "L2",
+  "value": "4.7uH",
+  "footprint": "Inductor_SMD:L_Changjiang_FNR4030S",
+  "lcsc": "C167874",
+  "populate": "Yes",
+  "comment": "4.7uH",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R2",
+  "value": "56.2k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C2930117",
+  "populate": "Yes",
+  "comment": "56.2k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R3",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C6",
+  "value": "22u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C45783",
+  "populate": "Yes",
+  "comment": "22u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "J2",
+  "value": "TYPE-C-16P",
+  "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+  "lcsc": "C393939",
+  "populate": "Yes",
+  "comment": "TYPE-C-16P",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R4",
+  "value": "5.1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23186",
+  "populate": "Yes",
+  "comment": "5.1k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R5",
+  "value": "5.1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23186",
+  "populate": "Yes",
+  "comment": "5.1k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C7",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q2",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q3",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R6",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q4",
+  "value": "MMBT3906",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2145",
+  "populate": "Yes",
+  "comment": "MMBT3906",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R7",
+  "value": "47k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25819",
+  "populate": "Yes",
+  "comment": "47k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q5",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R8",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R9",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q6",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q7",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R10",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q8",
+  "value": "MMBT3906",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2145",
+  "populate": "Yes",
+  "comment": "MMBT3906",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R11",
+  "value": "47k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25819",
+  "populate": "Yes",
+  "comment": "47k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q9",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R12",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R13",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C8",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U2",
+  "value": "BQ24074RGTR",
+  "footprint": "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+  "lcsc": "C54313",
+  "populate": "Yes",
+  "comment": "BQ24074RGTR",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R14",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R15",
+  "value": "1.62k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C2933153",
+  "populate": "Yes",
+  "comment": "1.62k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R16",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C9",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C10",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R17",
+  "value": "470R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25117",
+  "populate": "Yes",
+  "comment": "470R",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C11",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U3",
+  "value": "DW01A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "lcsc": "C2927799",
+  "populate": "Yes",
+  "comment": "DW01A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R18",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C21190",
+  "populate": "Yes",
+  "comment": "1k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q10",
+  "value": "FS8205A",
+  "footprint": "Package_SO:TSSOP-8_3x3mm_P0.65mm",
+  "lcsc": "C2830320",
+  "populate": "Yes",
+  "comment": "FS8205A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "J3",
+  "value": "JST-PH 2P LiPo",
+  "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+  "lcsc": "C131337",
+  "populate": "Yes (THT)",
+  "comment": "JST-PH 2P LiPo",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R19",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R20",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C12",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C13",
+  "value": "1u",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C15849",
+  "populate": "Yes",
+  "comment": "1u",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U4",
+  "value": "AP2112K-3.3",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "lcsc": "C51118",
+  "populate": "Yes",
+  "comment": "AP2112K-3.3",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C14",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C15",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "L3",
+  "value": "4.7uH",
+  "footprint": "Inductor_SMD:L_Changjiang_FNR4030S",
+  "lcsc": "C167874",
+  "populate": "Yes",
+  "comment": "4.7uH",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U5",
+  "value": "TLV61046ADBVR",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "lcsc": "C464815",
+  "populate": "Yes",
+  "comment": "TLV61046ADBVR",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R21",
+  "value": "1.2M",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C2930140",
+  "populate": "Yes",
+  "comment": "1.2M",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R22",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C16",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R23",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q11",
+  "value": "AO3400A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20917",
+  "populate": "Yes",
+  "comment": "AO3400A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R24",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R25",
+  "value": "47k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25819",
+  "populate": "Yes",
+  "comment": "47k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q12",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q13",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R26",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q14",
+  "value": "MMBT3906",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2145",
+  "populate": "Yes",
+  "comment": "MMBT3906",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R27",
+  "value": "47k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25819",
+  "populate": "Yes",
+  "comment": "47k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q15",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R28",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R29",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q16",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q17",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R30",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q18",
+  "value": "MMBT3906",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2145",
+  "populate": "Yes",
+  "comment": "MMBT3906",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R31",
+  "value": "47k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25819",
+  "populate": "Yes",
+  "comment": "47k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q19",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R32",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R33",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C17",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "FB2",
+  "value": "MPZ2012S601A",
+  "footprint": "Inductor_SMD:L_0805_2012Metric",
+  "lcsc": "C21519",
+  "populate": "Yes",
+  "comment": "MPZ2012S601A",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C18",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "Q20",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R34",
+  "value": "470R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25117",
+  "populate": "Yes",
+  "comment": "470R",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C19",
+  "value": "47u/10V",
+  "footprint": "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B",
+  "lcsc": "C22036",
+  "populate": "Yes",
+  "comment": "47u/10V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C20",
+  "value": "22u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C45783",
+  "populate": "Yes",
+  "comment": "22u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C21",
+  "value": "1u",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C15849",
+  "populate": "Yes",
+  "comment": "1u",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U6",
+  "value": "ME6211C33M5G",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "lcsc": "C82942",
+  "populate": "Yes",
+  "comment": "ME6211C33M5G",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C22",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C23",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "L4",
+  "value": "2.2uH",
+  "footprint": "Inductor_SMD:L_1008_2520Metric",
+  "lcsc": "C5832372",
+  "populate": "Yes",
+  "comment": "2.2uH",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U7",
+  "value": "TPS61023DRLR",
+  "footprint": "Package_TO_SOT_SMD:SOT-563",
+  "lcsc": "C919459",
+  "populate": "Yes",
+  "comment": "TPS61023DRLR",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R35",
+  "value": "750k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C2907065",
+  "populate": "Yes",
+  "comment": "750k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "R36",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "C24",
+  "value": "22u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C45783",
+  "populate": "Yes",
+  "comment": "22u/25V",
+  "sheet": "01_power",
+  "kind": null
+ },
+ {
+  "ref": "U8",
+  "value": "ESP32-S3-WROOM-1-N16R8",
+  "footprint": "RF_Module:ESP32-S3-WROOM-1",
+  "lcsc": "C2913202",
+  "populate": "Yes",
+  "comment": "ESP32-S3-WROOM-1-N16R8",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "C25",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "C26",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "C27",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "R37",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "C28",
+  "value": "1u",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C15849",
+  "populate": "Yes",
+  "comment": "1u",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "SW1",
+  "value": "RESET",
+  "footprint": "Button_Switch_SMD:SW_SPST_TL3342",
+  "lcsc": "C318884",
+  "populate": "Yes",
+  "comment": "RESET",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "R38",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "R81",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "SW2",
+  "value": "BOOT",
+  "footprint": "Button_Switch_SMD:SW_SPST_TL3342",
+  "lcsc": "C318884",
+  "populate": "Yes",
+  "comment": "BOOT",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "U9",
+  "value": "USBLC6-2SC6",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+  "lcsc": "C7519",
+  "populate": "Yes",
+  "comment": "USBLC6-2SC6",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "J4",
+  "value": "UART0 1x4",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (optional)",
+  "comment": "UART0 1x4",
+  "sheet": "02_mcu_esp32s3",
+  "kind": null
+ },
+ {
+  "ref": "U10",
+  "value": "ES8388",
+  "footprint": "Package_DFN_QFN:QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm",
+  "lcsc": "C365736",
+  "populate": "Yes",
+  "comment": "ES8388",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R39",
+  "value": "33R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23140",
+  "populate": "Yes",
+  "comment": "33R",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R40",
+  "value": "33R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23140",
+  "populate": "Yes",
+  "comment": "33R",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R41",
+  "value": "33R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23140",
+  "populate": "Yes",
+  "comment": "33R",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R42",
+  "value": "33R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23140",
+  "populate": "Yes",
+  "comment": "33R",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R43",
+  "value": "33R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23140",
+  "populate": "Yes",
+  "comment": "33R",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R44",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "R45",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "FB3",
+  "value": "MPZ2012S601A",
+  "footprint": "Inductor_SMD:L_0805_2012Metric",
+  "lcsc": "C21519",
+  "populate": "Yes",
+  "comment": "MPZ2012S601A",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C29",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C30",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C31",
+  "value": "1u",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C15849",
+  "populate": "Yes",
+  "comment": "1u",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C32",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C33",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C34",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C35",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C36",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C37",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "C38",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "03_codec_es8388",
+  "kind": null
+ },
+ {
+  "ref": "J5",
+  "value": "IN jack 1/4in TS (hdr)",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board)",
+  "comment": "IN jack 1/4in TS (hdr)",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "J6",
+  "value": "OUT jack 1/4in TS (hdr)",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board)",
+  "comment": "OUT jack 1/4in TS (hdr)",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "K1",
+  "value": "HFD4/5-LSR",
+  "footprint": "Relay_SMD:Relay_DPDT_Omron_G6K-2F",
+  "lcsc": "C5298146",
+  "populate": "Yes",
+  "comment": "HFD4/5-LSR",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R46",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q21",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R47",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q22",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q23",
+  "value": "AO3400A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20917",
+  "populate": "Yes",
+  "comment": "AO3400A",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R48",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R49",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q24",
+  "value": "MMBT3904",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20526",
+  "populate": "Yes",
+  "comment": "MMBT3904",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R50",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q25",
+  "value": "AO3401A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C15127",
+  "populate": "Yes",
+  "comment": "AO3401A",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "Q26",
+  "value": "AO3400A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20917",
+  "populate": "Yes",
+  "comment": "AO3400A",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R51",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "D2",
+  "value": "1N4148W",
+  "footprint": "Diode_SMD:D_SOD-123",
+  "lcsc": "C81598",
+  "populate": "Yes",
+  "comment": "1N4148W",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "U11",
+  "value": "TL074HIDR",
+  "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+  "lcsc": "C2878713",
+  "populate": "Yes",
+  "comment": "TL074HIDR",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R52",
+  "value": "1M",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22935",
+  "populate": "Yes",
+  "comment": "1M",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C39",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R53",
+  "value": "10M",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C114606",
+  "populate": "Yes",
+  "comment": "10M",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R54",
+  "value": "2.2k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C4190",
+  "populate": "Yes",
+  "comment": "2.2k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C40",
+  "value": "22p C0G",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C1653",
+  "populate": "Yes",
+  "comment": "22p C0G",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "D3",
+  "value": "BAV99",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2500",
+  "populate": "Yes",
+  "comment": "BAV99",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R55",
+  "value": "3.3k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22978",
+  "populate": "Yes",
+  "comment": "3.3k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R56",
+  "value": "3.3k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22978",
+  "populate": "Yes",
+  "comment": "3.3k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C41",
+  "value": "2.2n C0G",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C107043",
+  "populate": "Yes",
+  "comment": "2.2n C0G",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C42",
+  "value": "1n C0G",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C1588",
+  "populate": "Yes",
+  "comment": "1n C0G",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R57",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R58",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C43",
+  "value": "10uF tant",
+  "footprint": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+  "lcsc": "C7171",
+  "populate": "Yes",
+  "comment": "10uF tant",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R59",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22775",
+  "populate": "Yes",
+  "comment": "100R",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "D4",
+  "value": "BAV99",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C2500",
+  "populate": "Yes",
+  "comment": "BAV99",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C44",
+  "value": "10uF tant",
+  "footprint": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+  "lcsc": "C7171",
+  "populate": "Yes",
+  "comment": "10uF tant",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R60",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R61",
+  "value": "2.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C13167",
+  "populate": "Yes",
+  "comment": "2.7k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R62",
+  "value": "8.2k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25981",
+  "populate": "Yes",
+  "comment": "8.2k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C45",
+  "value": "1n C0G",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C1588",
+  "populate": "Yes",
+  "comment": "1n C0G",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C46",
+  "value": "820p C0G",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C107057",
+  "populate": "Yes",
+  "comment": "820p C0G",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R63",
+  "value": "5.1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23186",
+  "populate": "Yes",
+  "comment": "5.1k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R64",
+  "value": "4.7k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23162",
+  "populate": "Yes",
+  "comment": "4.7k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C47",
+  "value": "10uF tant",
+  "footprint": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+  "lcsc": "C7171",
+  "populate": "Yes",
+  "comment": "10uF tant",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R65",
+  "value": "330R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23138",
+  "populate": "Yes",
+  "comment": "330R",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R66",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R67",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R68",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C48",
+  "value": "47u/10V",
+  "footprint": "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B",
+  "lcsc": "C22036",
+  "populate": "Yes",
+  "comment": "47u/10V",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "R69",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22775",
+  "populate": "Yes",
+  "comment": "100R",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C49",
+  "value": "10u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C15850",
+  "populate": "Yes",
+  "comment": "10u/25V",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "C50",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "04_analog_afe_bypass",
+  "kind": null
+ },
+ {
+  "ref": "J7",
+  "value": "LCD/Touch 3.49in QSPI",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board module)",
+  "comment": "LCD/Touch 3.49in QSPI",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R70",
+  "value": "100R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C22775",
+  "populate": "Yes",
+  "comment": "100R",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "Q27",
+  "value": "AO3400A",
+  "footprint": "Package_TO_SOT_SMD:SOT-23",
+  "lcsc": "C20917",
+  "populate": "Yes",
+  "comment": "AO3400A",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R71",
+  "value": "100k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25803",
+  "populate": "Yes",
+  "comment": "100k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "RV1",
+  "value": "10k lin 9mm",
+  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
+  "lcsc": "",
+  "populate": "Yes (THT, off-board/PCB)",
+  "comment": "10k lin 9mm",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C51",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "RV2",
+  "value": "10k lin 9mm",
+  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
+  "lcsc": "",
+  "populate": "Yes (THT, off-board/PCB)",
+  "comment": "10k lin 9mm",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C52",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "RV3",
+  "value": "10k lin 9mm",
+  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
+  "lcsc": "",
+  "populate": "Yes (THT, off-board/PCB)",
+  "comment": "10k lin 9mm",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C53",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "J8",
+  "value": "FS_BYPASS hdr",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board)",
+  "comment": "FS_BYPASS hdr",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R72",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R73",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C21190",
+  "populate": "Yes",
+  "comment": "1k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C54",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D5",
+  "value": "PESD3V3S1BA",
+  "footprint": "Diode_SMD:D_SOD-323",
+  "lcsc": "C7472904",
+  "populate": "Yes",
+  "comment": "PESD3V3S1BA",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "J9",
+  "value": "FS_LEFT hdr",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board)",
+  "comment": "FS_LEFT hdr",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R74",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R75",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C21190",
+  "populate": "Yes",
+  "comment": "1k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C55",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D6",
+  "value": "PESD3V3S1BA",
+  "footprint": "Diode_SMD:D_SOD-323",
+  "lcsc": "C7472904",
+  "populate": "Yes",
+  "comment": "PESD3V3S1BA",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "J10",
+  "value": "FS_RIGHT hdr",
+  "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "lcsc": "",
+  "populate": "DNP (off-board)",
+  "comment": "FS_RIGHT hdr",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R76",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R77",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C21190",
+  "populate": "Yes",
+  "comment": "1k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C56",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D7",
+  "value": "PESD3V3S1BA",
+  "footprint": "Diode_SMD:D_SOD-323",
+  "lcsc": "C7472904",
+  "populate": "Yes",
+  "comment": "PESD3V3S1BA",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "SW3",
+  "value": "SW_LED_MODE",
+  "footprint": "Button_Switch_SMD:SW_SPST_TL3342",
+  "lcsc": "C318884",
+  "populate": "Yes",
+  "comment": "SW_LED_MODE",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R78",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R79",
+  "value": "1k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C21190",
+  "populate": "Yes",
+  "comment": "1k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C57",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D8",
+  "value": "PESD3V3S1BA",
+  "footprint": "Diode_SMD:D_SOD-323",
+  "lcsc": "C7472904",
+  "populate": "Yes",
+  "comment": "PESD3V3S1BA",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "U12",
+  "value": "SN74AHCT1G125",
+  "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+  "lcsc": "C7484",
+  "populate": "Yes",
+  "comment": "SN74AHCT1G125",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C58",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C71",
+  "value": "22u/25V",
+  "footprint": "Capacitor_SMD:C_0805_2012Metric",
+  "lcsc": "C45783",
+  "populate": "Yes",
+  "comment": "22u/25V",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R80",
+  "value": "330R",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C23138",
+  "populate": "Yes",
+  "comment": "330R",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D9",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C59",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D10",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D11",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C60",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D12",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D13",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C61",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D14",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D15",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C62",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D16",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D17",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C63",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D18",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D19",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C64",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D20",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D21",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C65",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D22",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D23",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C66",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D24",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D25",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C67",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D26",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D27",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C68",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D28",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D29",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C69",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D30",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D31",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C70",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "D32",
+  "value": "WS2812B-2020",
+  "footprint": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+  "lcsc": "C2976072",
+  "populate": "Yes",
+  "comment": "WS2812B-2020",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "H1",
+  "value": "MountingHole_M3",
+  "footprint": "MountingHole:MountingHole_3.2mm_M3",
+  "lcsc": "",
+  "populate": "Mechanical",
+  "comment": "MountingHole_M3",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "H2",
+  "value": "MountingHole_M3",
+  "footprint": "MountingHole:MountingHole_3.2mm_M3",
+  "lcsc": "",
+  "populate": "Mechanical",
+  "comment": "MountingHole_M3",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "H3",
+  "value": "MountingHole_M3",
+  "footprint": "MountingHole:MountingHole_3.2mm_M3",
+  "lcsc": "",
+  "populate": "Mechanical",
+  "comment": "MountingHole_M3",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "H4",
+  "value": "MountingHole_M3",
+  "footprint": "MountingHole:MountingHole_3.2mm_M3",
+  "lcsc": "",
+  "populate": "Mechanical",
+  "comment": "MountingHole_M3",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ }
+]

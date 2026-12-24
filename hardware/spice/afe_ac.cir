@@ -1,0 +1,82 @@
+esp-pedal analog front-end, output conditioning and true bypass (effect path) - Step 3
+* Run: ngspice -b -D ngbehavior=psa afe_complete.cir
+* TI TL07xH macromodel (Rev. B), patched only to replace PSpice 'TEMP' by 27 (DC offset drift term)
+.include models/tl07xh_ng.lib
+
+* ---------------- supplies ----------------
+V9A   v9a  0 DC 9.0          ; clean analog 9 V rail
+V3A   v3a  0 DC 3.3          ; 3V3_A codec analog rail
+VCDC  cmid 0 DC 1.65         ; ES8388 internal bias AVDD/2
+
+* ---------------- guitar source ----------------
+VG    gsrc 0 DC 0 AC 1 SIN(0 0.15 1k)
+RSRC  gsrc jin 10            ; pickup/cable source, ~0 for Zin test use IIN
+
+* ---------------- K1 DPDT latching relay, EFFECT position ----------------
+* pole 1: IN jack tip -> effect input ; pole 2: effect output -> OUT jack tip
+* (bypass position connects IN jack tip directly to OUT jack tip)
+RK1A  jin   eff_in 0.05
+RK1B  outb  jout   0.05
+
+* ---------------- U1A: Hi-Z input buffer ----------------
+R1    eff_in 0     1Meg      ; input pulldown / pickup DC return
+C1    eff_in c_in  100n      ; AC coupling, HPF with R2
+R2    c_in  vref   10Meg     ; bias to VREF (10M keeps Zin ~ 0.9 MOhm)
+R3    c_in  inp    2.2k      ; RF stopper
+C2    inp   0      100p      ; RF shunt
+D1A   inp   v9a    DBAV99    ; BAV99 clamp to V9A
+D1B   0     inp    DBAV99    ; BAV99 clamp to GND
+XU1A  inp  buf  v9a 0  buf  TL07XH_TL08XH
+
+* ---------------- U1B: 2nd-order Sallen-Key Butterworth anti-alias LPF (~31 kHz) ----------------
+R4    buf   sk_a   3.3k
+R5    sk_a  sk_b   3.3k
+C3    sk_a  lpf_o  2.2n      ; C0G
+C4    sk_b  vref   1.1n      ; C0G
+XU1B  sk_b lpf_o v9a 0 lpf_o TL07XH_TL08XH
+
+* ---------------- attenuator ~0.47x incl. ES8388 20k input impedance ----------------
+R6    lpf_o att    4.22k
+R7    att   vref   4.7k
+C5    att   adc_s  10u       ; AC coupling to codec bias
+R8    adc_s lin1   100       ; series protection resistor
+D2A   lin1  v3a    DBAV99    ; BAV99 clamp to 3V3_A
+D2B   0     lin1   DBAV99    ; BAV99 clamp to GND
+RADC  lin1  cmid   20k       ; ES8388 LIN1 input impedance, biased at AVDD/2
+
+* ---------------- ES8388 ADC -> DSP (unity) -> DAC, 1:1 passthrough ----------------
+ECODEC lout_i 0 lin1 cmid 1
+RCODEC lout_i lout1 10       ; DAC output impedance (assumption)
+
+* ---------------- U1C: reconstruction LPF (~30 kHz) with makeup gain ----------------
+C6    lout1 oc_in  10u       ; AC coupling
+R9    oc_in vref   100k      ; bias to VREF
+R10   oc_in oc_a   2.7k
+R11   oc_a  oc_b   8.2k
+C7    oc_a  rec_o  1.2n      ; C0G
+C8    oc_b  vref   1.0n      ; C0G
+RF    rec_o oc_fb  5.23k     ; gain set
+RG    oc_fb vref   4.7k
+XU1C  oc_b oc_fb v9a 0 rec_o TL07XH_TL08XH
+
+* ---------------- output conditioning ----------------
+C9    rec_o ob     10u       ; output DC block
+R14   ob    outb   270       ; build-out resistor
+R15   outb  0      100k      ; output pulldown
+RLOAD jout  0      1Meg      ; next pedal / amp input
+
+* ---------------- U1D: +4.5 V VREF buffer ----------------
+R16   v9a   vdiv   10k
+R17   vdiv  0      10k
+C10   vdiv  0      47u
+XU1D  vdiv vbuf v9a 0 vbuf TL07XH_TL08XH
+R18   vbuf  vref   100
+C11   vref  0      10u
+
+.model DBAV99 D(IS=2.5e-9 RS=0.5 N=1.7 CJO=2p BV=100)
+
+.control
+ac dec 100 5 200k
+wrdata ac_out.txt vdb(jout) vdb(lin1) vdb(buf) vdb(lpf_o) vdb(rec_o)
+.endc
+.end

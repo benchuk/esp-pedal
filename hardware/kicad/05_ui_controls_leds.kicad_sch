@@ -1,0 +1,3174 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "fdfc48b9-309e-5641-af25-cc5ec9d7c6b1") (paper "A2")
+(title_block (title "esp-pedal — 05 UI: 3.49in panoramic QSPI touch LCD, 3 pots, 3 footswitches, LED-mode button, 24x WS2812B-2020") (date "2026-12-23") (rev "1.0") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
+(lib_symbols
+(symbol "Connector_Generic:Conn_01x14"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x14"
+			(at 0 -20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x14_1_1"
+			(rectangle
+				(start -1.27 16.51)
+				(end 1.27 -19.05)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 15.367)
+				(end 0 15.113)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 12.827)
+				(end 0 12.573)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 10.287)
+				(end 0 10.033)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -10.033)
+				(end 0 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -12.573)
+				(end 0 -12.827)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -15.113)
+				(end 0 -15.367)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -17.653)
+				(end 0 -17.907)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 15.24 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 12.7 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 10.16 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -10.16 0)
+				(length 3.81)
+				(name "Pin_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -12.7 0)
+				(length 3.81)
+				(name "Pin_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -15.24 0)
+				(length 3.81)
+				(name "Pin_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -17.78 0)
+				(length 3.81)
+				(name "Pin_14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_FET:AO3400A"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 5.08 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "N-Channel MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "AO3400A_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AO3400A_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R_Potentiometer"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "RV"
+			(at -4.445 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer"
+			(at -2.54 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "resistor variable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Potentiometer*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_Potentiometer_0_1"
+			(rectangle
+				(start 1.016 2.54)
+				(end -1.016 -2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.524 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_Potentiometer_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "74xGxx:74AHCT1G125"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -2.54 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74AHCT1G125"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT* SG-*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "74AHCT1G125_0_1"
+			(polyline
+				(pts
+					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "74AHCT1G125_1_1"
+			(pin input line
+				(at -15.24 0 0)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 10.16 270)
+				(length 5.08)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -10.16 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at 0 10.16 270)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin tri_state line
+				(at 12.7 0 180)
+				(length 7.62)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "LED:WS2812B-2020"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 5.08 5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 1.27 -5.715 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 1.27 -7.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 2.54 -9.525 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "WS2812B-2020_0_0"
+			(text "RGB"
+				(at 2.286 -4.191 0)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+				)
+			)
+		)
+		(symbol "WS2812B-2020_0_1"
+			(polyline
+				(pts
+					(xy 1.27 -2.54) (xy 1.778 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -3.556) (xy 1.778 -3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.699 -3.556) (xy 2.667 -3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 5.08 5.08)
+				(end -5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "WS2812B-2020_1_1"
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "DIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 7.62 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "VSS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "DOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(text "05  UI  —  3.49in IPS 640x172 AXS15231B QSPI touch LCD, 3 pots, 3 stompbox footswitches, SW_LED_MODE, 24x WS2812B-2020 LED bar" (exclude_from_sim no) (at 20 18 0) (effects (font (size 3.0 3.0) (bold yes)) (justify left bottom)) (uuid "d4e96a6e-319b-58b2-80c1-2cd8a54d086e"))
+(text "J7 3.49in IPS 640x172 AXS15231B QSPI + I2C touch (off-board module / FPC breakout)" (exclude_from_sim no) (at 20 30 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "8e991ea7-3089-55db-90f8-b9b3c02970ca"))
+(symbol (lib_id "Connector_Generic:Conn_01x14") (at 39.37 64.77 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "17db6a62-61c5-5c07-ac88-8d061f52888f")
+(property "Reference" "J7" (at 34.0 42.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "LCD/Touch 3.49in QSPI" (at 34.0 90.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical" (at 39.37 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 39.37 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 39.37 64.77 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "17ae4ff3-9db4-5b2b-8b83-411b9e3e37c6")) (pin "2" (uuid "af47374b-2362-56a0-b74e-9502475a0232")) (pin "3" (uuid "263acb7a-1a47-58b9-b3f1-0b0e72450db6")) (pin "4" (uuid "287a7d5f-daef-5c3a-8c91-74edf2b26805")) (pin "5" (uuid "66193c45-e879-5393-81cd-7b9ef52584a4")) (pin "6" (uuid "855e1168-4306-5af7-9a3d-ff4226114a94")) (pin "7" (uuid "69de1773-91f2-59ba-bcc3-cccf27ef1dfa")) (pin "8" (uuid "d870bc9f-9403-5f72-825f-f45a08579603")) (pin "9" (uuid "a9d4e875-bf20-57cd-b35f-a8f222f870e9")) (pin "10" (uuid "774965b9-59df-5329-bb73-bda8272e3749")) (pin "11" (uuid "b4446290-0f6a-5517-82e8-53c8cfe6ca24")) (pin "12" (uuid "491c3992-6d82-5d8e-aaf0-8b13837160a4")) (pin "13" (uuid "aaaee537-5953-56e9-bba3-f717beb4f78d")) (pin "14" (uuid "9ac1226b-f2f9-529f-825b-756776700be6"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "J7") (unit 1)))))
+(wire (pts (xy 34.29 49.53) (xy 36.83 49.53)) (stroke (width 0) (type default)) (uuid "3457b73f-9bd0-5a90-bcdb-8f18e1e7c180"))
+(global_label "3V3_D" (shape passive) (at 36.83 49.53 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e41f9e4e-621c-55b7-91b3-bebc2ee00ef8"))
+(wire (pts (xy 34.29 52.07) (xy 36.83 52.07)) (stroke (width 0) (type default)) (uuid "2c783837-9397-5b0c-b384-6c34e3915cbe"))
+(global_label "GND" (shape passive) (at 36.83 52.07 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1a25b657-b4f9-5008-8582-b3c468c65ad4"))
+(wire (pts (xy 34.29 54.61) (xy 36.83 54.61)) (stroke (width 0) (type default)) (uuid "9300a8b9-1720-5d3a-b4b3-4b58a36ff696"))
+(global_label "LCD_CS" (shape passive) (at 36.83 54.61 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1213090e-8a48-5770-b149-e5ddcdc07c96"))
+(wire (pts (xy 34.29 57.15) (xy 36.83 57.15)) (stroke (width 0) (type default)) (uuid "5de741d2-c1d1-5d1e-bbfb-cbe3f919b64d"))
+(global_label "LCD_RST" (shape passive) (at 36.83 57.15 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4a42a186-2dd0-506e-b62b-54b8394c27e6"))
+(wire (pts (xy 34.29 59.69) (xy 36.83 59.69)) (stroke (width 0) (type default)) (uuid "048fcf16-5b03-5819-b808-4f51c4019c8f"))
+(global_label "LCD_SCLK" (shape passive) (at 36.83 59.69 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "86ada99f-c6e3-5656-9563-3e686abb4269"))
+(wire (pts (xy 34.29 62.23) (xy 36.83 62.23)) (stroke (width 0) (type default)) (uuid "354050f5-1a23-5132-ae8c-67cdeda7c6fa"))
+(global_label "LCD_D0" (shape passive) (at 36.83 62.23 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "35513772-dcda-5d0e-8bbb-e3a93acc5ec6"))
+(wire (pts (xy 34.29 64.77) (xy 36.83 64.77)) (stroke (width 0) (type default)) (uuid "3febaa7d-daff-5f27-a456-4866ff6263ca"))
+(global_label "LCD_D1" (shape passive) (at 36.83 64.77 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "94b1f3c0-d55e-5883-9c21-592500b5807e"))
+(wire (pts (xy 34.29 67.31) (xy 36.83 67.31)) (stroke (width 0) (type default)) (uuid "edc18f3f-cbc3-527b-821e-15826f833549"))
+(global_label "LCD_D2" (shape passive) (at 36.83 67.31 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4bf8e4b5-f526-5abf-9133-3b8369c5dca5"))
+(wire (pts (xy 34.29 69.85) (xy 36.83 69.85)) (stroke (width 0) (type default)) (uuid "a94790d5-f158-5f50-9cce-adc7fb52b26d"))
+(global_label "LCD_D3" (shape passive) (at 36.83 69.85 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "209794b0-aff8-5969-84f4-d134aecc4647"))
+(wire (pts (xy 34.29 72.39) (xy 36.83 72.39)) (stroke (width 0) (type default)) (uuid "c95f4979-36df-5008-aa7d-febb0cc4c7f3"))
+(global_label "LCD_LED_K" (shape passive) (at 36.83 72.39 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9d1d6891-ec9e-5065-a60b-598789325d78"))
+(wire (pts (xy 34.29 74.93) (xy 36.83 74.93)) (stroke (width 0) (type default)) (uuid "af25b3a1-f94f-5fcd-afba-21f8c0393f9a"))
+(global_label "I2C_SDA" (shape passive) (at 36.83 74.93 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "61333b2c-d655-5f7b-8a67-a31bd0d33c51"))
+(wire (pts (xy 34.29 77.47) (xy 36.83 77.47)) (stroke (width 0) (type default)) (uuid "cd00db09-7912-5fae-825d-c1a3fa69d948"))
+(global_label "I2C_SCL" (shape passive) (at 36.83 77.47 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "71b76c78-696d-56b1-b71e-d783c054c2cb"))
+(wire (pts (xy 34.29 80.01) (xy 36.83 80.01)) (stroke (width 0) (type default)) (uuid "4dcc14eb-61db-5db2-b9e3-f69ba172a2e6"))
+(global_label "TOUCH_INT" (shape passive) (at 36.83 80.01 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4e265fc7-e1d2-537a-ac3f-ad2e4b39a23e"))
+(wire (pts (xy 34.29 82.55) (xy 36.83 82.55)) (stroke (width 0) (type default)) (uuid "439142ee-6871-54b1-94d9-d7cf61bb14ae"))
+(global_label "3V3_D" (shape passive) (at 36.83 82.55 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a85a08e4-ae2a-5a1a-b687-7bbe1d41e9a8"))
+(text "Backlight low-side PWM switch (GPIO21)" (exclude_from_sim no) (at 70 30 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "c4f9ffb4-7ff1-542e-bf52-33ac0c06eb45"))
+(symbol (lib_id "Device:R") (at 74.93 44.45 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d7a5a9b3-18ad-57b7-be0d-38390aa28a7b")
+(property "Reference" "R70" (at 77.0 43.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100R" (at 77.0 46.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 74.93 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 74.93 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 74.93 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C22775" (at 74.93 44.45 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3ba5c282-fa1e-5c09-96fb-64ad52f3b2b8")) (pin "2" (uuid "dd9dd955-df74-55f2-9c9e-17a20867980e"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R70") (unit 1)))))
+(wire (pts (xy 74.93 40.64) (xy 74.93 38.1)) (stroke (width 0) (type default)) (uuid "c7889dcd-6ce1-5b18-9e61-d471a217f02e"))
+(global_label "LCD_BL" (shape passive) (at 74.93 38.1 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e7bcd01c-748e-5cc4-b3cc-e1c0d27b6396"))
+(wire (pts (xy 74.93 48.26) (xy 74.93 50.8)) (stroke (width 0) (type default)) (uuid "d6a474a0-4caa-52d9-a955-4b67e0beb4ee"))
+(global_label "BL_G" (shape passive) (at 74.93 50.8 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "21b21dc3-cf34-5ebd-8d2c-1193760e2175"))
+(symbol (lib_id "Transistor_FET:AO3400A") (at 90.17 52.07 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "479a4dd4-e760-577a-8e57-bfa5c42661ff")
+(property "Reference" "Q27" (at 95.0 48.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "AO3400A" (at 95.0 51.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 90.17 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 90.17 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 90.17 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C20917" (at 90.17 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8f46a957-2d27-5b12-8c8b-33a1661c12d2")) (pin "3" (uuid "91a6fe00-e5c9-5b47-b7cc-ca5489b0dee8")) (pin "2" (uuid "42912fc1-f6f0-5053-ac0b-db7f92e0f122"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "Q27") (unit 1)))))
+(wire (pts (xy 85.09 52.07) (xy 87.63 52.07)) (stroke (width 0) (type default)) (uuid "16288848-3c1f-5267-a553-02189f1ca75c"))
+(global_label "BL_G" (shape passive) (at 87.63 52.07 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7f1b59fc-00a6-5c6f-9843-aae9f2cdd67f"))
+(wire (pts (xy 92.71 46.99) (xy 92.71 44.45)) (stroke (width 0) (type default)) (uuid "e7f66c1f-7d05-5c4d-ad30-4f0d9a79fe02"))
+(global_label "LCD_LED_K" (shape passive) (at 92.71 44.45 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c748db3e-4512-5fb3-9317-bff5a4f3b1d9"))
+(wire (pts (xy 92.71 57.15) (xy 92.71 59.69)) (stroke (width 0) (type default)) (uuid "0eb31df2-5c14-5a13-ab43-19f96ecaa3dc"))
+(global_label "GND" (shape passive) (at 92.71 59.69 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "593461a3-d050-5557-a03f-d6ad49c7c49c"))
+(symbol (lib_id "Device:R") (at 74.93 59.69 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f1ea3885-b7fd-57ea-acef-1a4741aade91")
+(property "Reference" "R71" (at 77.0 58.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100k" (at 77.0 61.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 74.93 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 74.93 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 74.93 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25803" (at 74.93 59.69 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d6f89d9c-e7d8-5a27-a54d-2438b214cdae")) (pin "2" (uuid "9debd1c1-845d-5bee-be60-28f446687bbe"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R71") (unit 1)))))
+(wire (pts (xy 74.93 55.88) (xy 74.93 53.34)) (stroke (width 0) (type default)) (uuid "7783a5d2-f18e-58db-ba7d-c0bc0257f4f5"))
+(global_label "BL_G" (shape passive) (at 74.93 53.34 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2b20d556-294c-5129-89d2-02b9894b4d32"))
+(wire (pts (xy 74.93 63.5) (xy 74.93 66.04)) (stroke (width 0) (type default)) (uuid "0aa6cb20-fa1b-520a-a46d-da8d7d337704"))
+(global_label "GND" (shape passive) (at 74.93 66.04 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b3222ab8-361b-53b9-8a70-a9e01d47a547"))
+(text "3x 10k linear 9 mm PCB pots (RV09) -> ADC1" (exclude_from_sim no) (at 120 30 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "951eb47b-3470-5e93-b96d-ea8584737a35"))
+(symbol (lib_id "Device:R_Potentiometer") (at 129.54 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "64f71464-608a-5638-99af-cbcb730a4131")
+(property "Reference" "RV1" (at 135.0 45.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k lin 9mm" (at 135.0 56.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" (at 129.54 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 129.54 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 129.54 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ee62bc21-9c8f-52b9-97df-c58424141b39")) (pin "3" (uuid "6c17b62c-bd5e-5c05-84e0-aa8b933c3439")) (pin "2" (uuid "ac3c5ece-5182-5b97-bee5-6c8847ca5280"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "RV1") (unit 1)))))
+(wire (pts (xy 129.54 45.72) (xy 129.54 43.18)) (stroke (width 0) (type default)) (uuid "757d1db3-678b-52e6-a943-9b1414d6847b"))
+(global_label "3V3_D" (shape passive) (at 129.54 43.18 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0dc713d6-8614-5130-9415-7f1f05f3df4d"))
+(wire (pts (xy 129.54 53.34) (xy 129.54 55.88)) (stroke (width 0) (type default)) (uuid "fbf58a8f-a6de-5cc9-b2be-8e36b5bb78b7"))
+(global_label "GND" (shape passive) (at 129.54 55.88 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "31c38f91-6558-572e-a1fb-92c7fa992cdf"))
+(wire (pts (xy 133.35 49.53) (xy 130.81 49.53)) (stroke (width 0) (type default)) (uuid "4f63246b-6c98-5388-b3ff-ec21c53c1969"))
+(global_label "POT1" (shape passive) (at 130.81 49.53 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "edba9257-3be0-56e5-8bfd-841c87bb7d70"))
+(symbol (lib_id "Device:C") (at 142.24 58.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0d1762b1-4f56-5af7-af60-21047516263c")
+(property "Reference" "C51" (at 144.2 56.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 144.2 59.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 142.24 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 142.24 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 142.24 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 142.24 58.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "05398c5f-bfb9-57fa-8d08-72589828920e")) (pin "2" (uuid "de74f144-a8c1-5d14-9565-f04d74b07f23"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C51") (unit 1)))))
+(wire (pts (xy 142.24 54.61) (xy 142.24 52.07)) (stroke (width 0) (type default)) (uuid "cf6e446d-fe18-5463-977d-e33e5c0dcaa8"))
+(global_label "POT1" (shape passive) (at 142.24 52.07 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5a619b51-24a6-54bd-b87f-2b2bba4e8013"))
+(wire (pts (xy 142.24 62.23) (xy 142.24 64.77)) (stroke (width 0) (type default)) (uuid "02fc1e87-b396-5e53-8b6e-11d23597f7b1"))
+(global_label "GND" (shape passive) (at 142.24 64.77 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7e3828b9-0467-5f1a-998a-5e58536e105a"))
+(symbol (lib_id "Device:R_Potentiometer") (at 160.02 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5a4e7431-b67e-5279-b38f-23219ce17596")
+(property "Reference" "RV2" (at 165.0 45.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k lin 9mm" (at 165.0 56.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" (at 160.02 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 160.02 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 160.02 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5a8a30cf-4f4c-5040-8cf5-ae13bda5dbe4")) (pin "3" (uuid "ee8580b2-320f-5de2-b297-1f4c6386f97a")) (pin "2" (uuid "6fdc68c2-eee6-51cf-8978-40498ea3482c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "RV2") (unit 1)))))
+(wire (pts (xy 160.02 45.72) (xy 160.02 43.18)) (stroke (width 0) (type default)) (uuid "725c7e49-1840-5dcb-b07c-8c7777b51016"))
+(global_label "3V3_D" (shape passive) (at 160.02 43.18 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d518ab28-7842-5a8f-8863-0449c12087e0"))
+(wire (pts (xy 160.02 53.34) (xy 160.02 55.88)) (stroke (width 0) (type default)) (uuid "ace4ac70-aa27-5d1e-a8fd-d7f91da666bf"))
+(global_label "GND" (shape passive) (at 160.02 55.88 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "bc614c9a-90ae-5917-9864-234d746284c3"))
+(wire (pts (xy 163.83 49.53) (xy 161.29 49.53)) (stroke (width 0) (type default)) (uuid "dd7d1591-4e02-54cf-a92e-ab801e8f9057"))
+(global_label "POT2" (shape passive) (at 161.29 49.53 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "82d82cd0-386f-5a23-9788-e6df56bed357"))
+(symbol (lib_id "Device:C") (at 171.45 58.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6e286e3c-0a54-5bf0-9754-e6cff5136fd4")
+(property "Reference" "C52" (at 174.2 56.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 174.2 59.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 171.45 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 171.45 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 171.45 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 171.45 58.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "929e1a69-9e08-50ae-9422-c1c30caaa05a")) (pin "2" (uuid "4faffb3e-4c4d-5e1a-98e6-0e4e4c9c0de0"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C52") (unit 1)))))
+(wire (pts (xy 171.45 54.61) (xy 171.45 52.07)) (stroke (width 0) (type default)) (uuid "17ee938a-0547-5921-b47c-3e1c909344a1"))
+(global_label "POT2" (shape passive) (at 171.45 52.07 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "72a18136-923e-5044-8e84-14e3fdcb6107"))
+(wire (pts (xy 171.45 62.23) (xy 171.45 64.77)) (stroke (width 0) (type default)) (uuid "33b72441-9a1b-5b2c-9e2b-9e9eb449602f"))
+(global_label "GND" (shape passive) (at 171.45 64.77 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e8f307e0-612c-53a2-a3c4-2c31bd0e069c"))
+(symbol (lib_id "Device:R_Potentiometer") (at 190.5 49.53 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d63923b7-10c3-55e5-8240-ade4cf0a5386")
+(property "Reference" "RV3" (at 195.0 45.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k lin 9mm" (at 195.0 56.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" (at 190.5 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 190.5 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 190.5 49.53 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "72da45f2-33ee-5129-847e-98227257baa5")) (pin "3" (uuid "23af0492-0b98-54e7-8411-7009cda1f33b")) (pin "2" (uuid "45b185c7-7a50-5e78-a91a-58ce274d778f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "RV3") (unit 1)))))
+(wire (pts (xy 190.5 45.72) (xy 190.5 43.18)) (stroke (width 0) (type default)) (uuid "d8e7ee11-7411-595f-a2bc-bbb6724ee576"))
+(global_label "3V3_D" (shape passive) (at 190.5 43.18 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ad9e8fd7-1c30-590c-a22f-532375b171db"))
+(wire (pts (xy 190.5 53.34) (xy 190.5 55.88)) (stroke (width 0) (type default)) (uuid "8cc350ff-45f4-5b56-b670-387316ae03a5"))
+(global_label "GND" (shape passive) (at 190.5 55.88 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6895c8ef-5e2f-533b-9c56-c42af3ed859a"))
+(wire (pts (xy 194.31 49.53) (xy 191.77 49.53)) (stroke (width 0) (type default)) (uuid "a9476059-fffc-56c6-850b-8468a7f5d8cf"))
+(global_label "POT3" (shape passive) (at 191.77 49.53 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "e204cb83-aea8-5138-b5b8-222a09d95665"))
+(symbol (lib_id "Device:C") (at 201.93 58.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f2b723e3-1221-55a2-a361-5605c6e59923")
+(property "Reference" "C53" (at 204.2 56.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 204.2 59.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 201.93 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 201.93 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 201.93 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 201.93 58.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "46ed81c6-e5a0-5463-a91c-98a9e508ab12")) (pin "2" (uuid "8ca71921-8843-5823-a09d-ac1a024ce157"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C53") (unit 1)))))
+(wire (pts (xy 201.93 54.61) (xy 201.93 52.07)) (stroke (width 0) (type default)) (uuid "91bfa4e8-b4ca-5402-a234-ed52d40fde20"))
+(global_label "POT3" (shape passive) (at 201.93 52.07 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "32cabbcd-0bd4-562d-afc5-3e3e0727b03e"))
+(wire (pts (xy 201.93 62.23) (xy 201.93 64.77)) (stroke (width 0) (type default)) (uuid "16d23caa-a911-598f-a307-f52b218405ff"))
+(global_label "GND" (shape passive) (at 201.93 64.77 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "64e4736a-6280-59f9-b95e-e7d29a9889ca"))
+(text "Footswitches FS_BYPASS / FS_LEFT / FS_RIGHT and SW_LED_MODE (GPIO48): 10k pull-up, 1k + 100n RC debounce, ESD" (exclude_from_sim no) (at 20 105 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "5be6d4a8-5fa9-505d-a381-62c5a5d76e6b"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 30.48 124.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2503946-21a5-5aa3-a831-480193432e79")
+(property "Reference" "J8" (at 25.0 118.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "FS_BYPASS hdr" (at 25.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 30.48 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 30.48 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 30.48 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c0b0409d-1e6c-519e-8935-ccd406580286")) (pin "2" (uuid "4a07f68d-6ade-5392-85e1-f0a379c73f9e"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "J8") (unit 1)))))
+(wire (pts (xy 25.4 124.46) (xy 27.94 124.46)) (stroke (width 0) (type default)) (uuid "aaa41f72-c9a0-51e7-8495-aee34bfd5445"))
+(global_label "FS_BYP_SW" (shape passive) (at 27.94 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2dfbd507-0ed3-5ef4-befb-b143bffc00ac"))
+(wire (pts (xy 25.4 127.0) (xy 27.94 127.0)) (stroke (width 0) (type default)) (uuid "712ad7e9-0e51-5e98-8966-a8ebe708b5c3"))
+(global_label "GND" (shape passive) (at 27.94 127.0 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1a93d21b-b3a3-5a0a-bc06-d0665a3cc16f"))
+(symbol (lib_id "Device:R") (at 44.45 119.38 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2d453fe9-5fab-5db9-92d4-3fdb92f4f1fd")
+(property "Reference" "R72" (at 47.0 117.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 47.0 120.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 44.45 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 44.45 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 44.45 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 44.45 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "45d95043-dc65-554a-905a-771f36fd0bf3")) (pin "2" (uuid "0cc859ab-031c-5fbe-adfb-bfb90dea8cd2"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R72") (unit 1)))))
+(wire (pts (xy 44.45 115.57) (xy 44.45 113.03)) (stroke (width 0) (type default)) (uuid "653a8f1c-cbf6-59f3-82d5-6c7922d4adbf"))
+(global_label "3V3_D" (shape passive) (at 44.45 113.03 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2717b115-a03e-5af6-ae10-62553e277944"))
+(wire (pts (xy 44.45 123.19) (xy 44.45 125.73)) (stroke (width 0) (type default)) (uuid "6b2296ba-915e-5bfa-9bdc-6500bd2248b0"))
+(global_label "FS_BYP_SW" (shape passive) (at 44.45 125.73 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "537ae522-6352-5a00-ad8f-5eea6d77bc34"))
+(symbol (lib_id "Device:R") (at 54.61 124.46 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fec5d1f6-55e9-5f89-9f77-6e7f5a95c7c9")
+(property "Reference" "R73" (at 53.73 123.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1k" (at 56.6 127.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C21190" (at 54.61 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bbde6ea1-36e9-5975-8d7c-129958863de6")) (pin "2" (uuid "63641354-b345-5c2b-8fa1-3a42ff68f21f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R73") (unit 1)))))
+(wire (pts (xy 50.8 124.46) (xy 48.26 124.46)) (stroke (width 0) (type default)) (uuid "23e30f89-b5b7-5d02-ae47-b3a14e864f3b"))
+(global_label "FS_BYP_SW" (shape passive) (at 48.26 124.46 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "e6836cbf-438d-5fe9-9125-3894e400f20d"))
+(wire (pts (xy 58.42 124.46) (xy 60.96 124.46)) (stroke (width 0) (type default)) (uuid "27b121f5-d6cd-5ff3-a434-b27185f44ded"))
+(global_label "FS_BYPASS" (shape passive) (at 60.96 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0082c796-2d8f-5a44-a576-aade76e428f5"))
+(symbol (lib_id "Device:C") (at 64.77 130.81 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "41e88cbf-a659-5b65-8735-d5a1bf781f88")
+(property "Reference" "C54" (at 67.2 129.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 67.2 132.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 64.77 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 64.77 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 64.77 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 64.77 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "83ba856a-3020-50e2-9703-f14fe36d4136")) (pin "2" (uuid "ef1f38bb-18bb-5217-9b50-e93df2c59c59"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C54") (unit 1)))))
+(wire (pts (xy 64.77 127.0) (xy 64.77 124.46)) (stroke (width 0) (type default)) (uuid "3b92257a-fd34-5013-8716-f452be16df7e"))
+(global_label "FS_BYPASS" (shape passive) (at 64.77 124.46 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "520a770a-c4e9-5912-b277-2c799d286bbc"))
+(wire (pts (xy 64.77 134.62) (xy 64.77 137.16)) (stroke (width 0) (type default)) (uuid "a826c79d-5e6b-5316-87ab-21c6677ee627"))
+(global_label "GND" (shape passive) (at 64.77 137.16 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "03e4e3ef-91a0-50e3-91d0-27d62aa67e83"))
+(symbol (lib_id "Device:D_Zener") (at 38.1 134.62 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16db769f-5a87-51d1-a621-6b20163c5544")
+(property "Reference" "D5" (at 41.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PESD3V3S1BA" (at 41.0 137.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SOD-323" (at 38.1 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 38.1 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 38.1 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7472904" (at 38.1 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7475ea8e-592b-5dd0-aacd-247392f78754")) (pin "2" (uuid "66ecd9e2-1cc3-5a8c-8f30-9c780ce2a81a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D5") (unit 1)))))
+(wire (pts (xy 38.1 138.43) (xy 38.1 135.89)) (stroke (width 0) (type default)) (uuid "4f16d5c3-f2d1-5a7f-9286-43ad7c37c867"))
+(global_label "FS_BYP_SW" (shape passive) (at 38.1 135.89 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "aa73d4fe-e704-5f09-9eef-e5e4d8de9cb1"))
+(wire (pts (xy 38.1 130.81) (xy 38.1 133.35)) (stroke (width 0) (type default)) (uuid "d726e487-951e-5995-a65c-10ffd0a13f36"))
+(global_label "GND" (shape passive) (at 38.1 133.35 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3d3d2faf-483d-543f-b19f-6abf18ce6a05"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 80.01 124.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2a12e04a-f5a2-574d-856f-91ec3dd5ac03")
+(property "Reference" "J9" (at 75.0 118.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "FS_LEFT hdr" (at 75.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 80.01 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 80.01 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 80.01 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d6221042-a754-5cac-b01e-3eba68f1d1fc")) (pin "2" (uuid "c8a882e9-5ff1-5fe5-8cf8-7e4d0e7857b1"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "J9") (unit 1)))))
+(wire (pts (xy 74.93 124.46) (xy 77.47 124.46)) (stroke (width 0) (type default)) (uuid "355227d7-e385-512c-b72a-7c344f1470f4"))
+(global_label "FS_LEFT_SW" (shape passive) (at 77.47 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "8d432d06-0572-5c51-b196-5caaccbc86a9"))
+(wire (pts (xy 74.93 127.0) (xy 77.47 127.0)) (stroke (width 0) (type default)) (uuid "93390493-08cb-53b1-abb2-1d68755602db"))
+(global_label "GND" (shape passive) (at 77.47 127.0 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0af2d916-d7a8-562f-9333-c6dbbd21c40e"))
+(symbol (lib_id "Device:R") (at 95.25 119.38 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "45410431-ee75-51b6-a134-40e9d7e20826")
+(property "Reference" "R74" (at 97.0 117.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 97.0 120.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 95.25 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 95.25 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 95.25 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 95.25 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "74bba23a-12f6-5b43-afce-2ded537d11b1")) (pin "2" (uuid "ad624f5b-38c9-5853-92db-1dc6c980394e"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R74") (unit 1)))))
+(wire (pts (xy 95.25 115.57) (xy 95.25 113.03)) (stroke (width 0) (type default)) (uuid "0d593216-86d1-5c3c-9475-56d759ea9a17"))
+(global_label "3V3_D" (shape passive) (at 95.25 113.03 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e149e300-10e8-5288-946e-1cedefc6ec5a"))
+(wire (pts (xy 95.25 123.19) (xy 95.25 125.73)) (stroke (width 0) (type default)) (uuid "c0313b8b-e554-539c-a275-38adf0866b37"))
+(global_label "FS_LEFT_SW" (shape passive) (at 95.25 125.73 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a313e331-7c23-519b-8eff-8cc928e749aa"))
+(symbol (lib_id "Device:R") (at 105.41 124.46 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fb41ec64-8524-5bca-9c04-5a46e6c7fa5a")
+(property "Reference" "R75" (at 103.73 123.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1k" (at 106.6 127.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 105.41 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 105.41 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 105.41 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C21190" (at 105.41 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "724313f1-0148-58b5-9f60-c1c4023f3e2f")) (pin "2" (uuid "dd575adf-da75-5d0d-9781-27328e6f5ebf"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R75") (unit 1)))))
+(wire (pts (xy 101.6 124.46) (xy 99.06 124.46)) (stroke (width 0) (type default)) (uuid "043b0ee2-c2a2-55da-99be-e4a047242a3d"))
+(global_label "FS_LEFT_SW" (shape passive) (at 99.06 124.46 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "de08880c-e6d1-58f1-89cf-540e472f7ec9"))
+(wire (pts (xy 109.22 124.46) (xy 111.76 124.46)) (stroke (width 0) (type default)) (uuid "cca70487-6b89-5dd6-b0d7-cc98b2f21b9c"))
+(global_label "FS_LEFT" (shape passive) (at 111.76 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e1464ed3-1341-5a88-bc3d-863ff495d24b"))
+(symbol (lib_id "Device:C") (at 115.57 130.81 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "da387a27-ce5b-522e-a749-134bc6f8d59d")
+(property "Reference" "C55" (at 117.2 129.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 117.2 132.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 115.57 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 115.57 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 115.57 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 115.57 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3c215457-48d6-5011-acbe-699cd8b004e9")) (pin "2" (uuid "0b4cb88b-d0d2-5828-a821-8bb94cd41fff"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C55") (unit 1)))))
+(wire (pts (xy 115.57 127.0) (xy 115.57 124.46)) (stroke (width 0) (type default)) (uuid "80e1beef-21af-5345-842e-a0541c8ffe24"))
+(global_label "FS_LEFT" (shape passive) (at 115.57 124.46 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d8d67560-6617-557c-8183-0c50ecd9abde"))
+(wire (pts (xy 115.57 134.62) (xy 115.57 137.16)) (stroke (width 0) (type default)) (uuid "408af837-80f5-5415-a714-742f9a4da57d"))
+(global_label "GND" (shape passive) (at 115.57 137.16 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "65ba82cd-7aa1-569c-acdf-2ca1fcc59a7e"))
+(symbol (lib_id "Device:D_Zener") (at 87.63 134.62 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bf4fa3f9-e86b-5287-8860-bcfa281c0a0b")
+(property "Reference" "D6" (at 91.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PESD3V3S1BA" (at 91.0 137.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SOD-323" (at 87.63 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 87.63 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 87.63 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7472904" (at 87.63 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6419b2df-f2d8-5982-9160-b9427e5f9d3d")) (pin "2" (uuid "8af06917-6c7f-5041-afc6-b6c9525f815f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D6") (unit 1)))))
+(wire (pts (xy 87.63 138.43) (xy 87.63 135.89)) (stroke (width 0) (type default)) (uuid "89223ca6-e27f-5abf-97f6-d699af54b2e3"))
+(global_label "FS_LEFT_SW" (shape passive) (at 87.63 135.89 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e3a14dd9-d4e9-564d-ae36-cc35535061ce"))
+(wire (pts (xy 87.63 130.81) (xy 87.63 133.35)) (stroke (width 0) (type default)) (uuid "a3231424-b59f-5bb0-a254-c147977106ce"))
+(global_label "GND" (shape passive) (at 87.63 133.35 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1c4c55eb-6533-5158-bd02-ab69f672e422"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 129.54 124.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ce8dddb8-a3db-51b5-92fd-7b1e081bd331")
+(property "Reference" "J10" (at 125.0 118.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "FS_RIGHT hdr" (at 125.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 129.54 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 129.54 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 129.54 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a13d46b4-5299-5dac-8521-04f97429198e")) (pin "2" (uuid "f09d1e40-c4fc-5145-ba83-258e9f77e678"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "J10") (unit 1)))))
+(wire (pts (xy 124.46 124.46) (xy 127.0 124.46)) (stroke (width 0) (type default)) (uuid "0b965b04-2f88-57cd-a0a0-042642ae0906"))
+(global_label "FS_RIGHT_SW" (shape passive) (at 127.0 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "fff1e39a-8f2d-589d-a73b-8c55cb3b1d5b"))
+(wire (pts (xy 124.46 127.0) (xy 127.0 127.0)) (stroke (width 0) (type default)) (uuid "266d401f-bd98-53ef-b736-69103d7a3a93"))
+(global_label "GND" (shape passive) (at 127.0 127.0 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c6de9bd7-a046-594d-b254-ccbfcd7ab730"))
+(symbol (lib_id "Device:R") (at 144.78 119.38 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b0487c01-f70d-5a53-ba0d-c60de7850d2f")
+(property "Reference" "R76" (at 147.0 117.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 147.0 120.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 144.78 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "512468e4-5de0-5e64-9914-903a68237478")) (pin "2" (uuid "2b2fb3a5-afeb-5617-acae-eebc26a02972"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R76") (unit 1)))))
+(wire (pts (xy 144.78 115.57) (xy 144.78 113.03)) (stroke (width 0) (type default)) (uuid "697d641f-9c8e-5cb2-8b30-c5c33f3e477e"))
+(global_label "3V3_D" (shape passive) (at 144.78 113.03 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "82df37ad-97a4-5411-a095-b2400adab867"))
+(wire (pts (xy 144.78 123.19) (xy 144.78 125.73)) (stroke (width 0) (type default)) (uuid "927fa4a5-a56f-5f1c-a2b6-9930c08f0414"))
+(global_label "FS_RIGHT_SW" (shape passive) (at 144.78 125.73 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b4864060-a3cb-5251-bca0-48f515660d0b"))
+(symbol (lib_id "Device:R") (at 154.94 124.46 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5f408125-906d-5158-800f-712a3093f9df")
+(property "Reference" "R77" (at 153.73 123.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1k" (at 156.6 127.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 154.94 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 154.94 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 154.94 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C21190" (at 154.94 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f4eca0a9-9922-59d3-8c46-7cb5153f7cd4")) (pin "2" (uuid "e448e05a-e4cc-5b75-b3fe-73611cf1b997"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R77") (unit 1)))))
+(wire (pts (xy 151.13 124.46) (xy 148.59 124.46)) (stroke (width 0) (type default)) (uuid "1edd5552-80b2-5384-826a-4043eb5395cf"))
+(global_label "FS_RIGHT_SW" (shape passive) (at 148.59 124.46 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "2ff78312-14e1-57c9-98c9-a56f9865a347"))
+(wire (pts (xy 158.75 124.46) (xy 161.29 124.46)) (stroke (width 0) (type default)) (uuid "74b71ca3-7d33-5b16-abd8-43ebae3560a4"))
+(global_label "FS_RIGHT" (shape passive) (at 161.29 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f3d59663-cfc5-55e3-a4a6-bab44b89f526"))
+(symbol (lib_id "Device:C") (at 165.1 130.81 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac6ecdfd-4733-5553-bdb1-35584b4639a8")
+(property "Reference" "C56" (at 167.2 129.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 167.2 132.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 165.1 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 165.1 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 165.1 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 165.1 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bea3d28f-9398-5f7e-ba77-e47e4b8e37a1")) (pin "2" (uuid "3ad99860-9db8-5f00-807e-86b61bba9d4b"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C56") (unit 1)))))
+(wire (pts (xy 165.1 127.0) (xy 165.1 124.46)) (stroke (width 0) (type default)) (uuid "93c9a26d-1be4-5615-a06a-2354de93aac3"))
+(global_label "FS_RIGHT" (shape passive) (at 165.1 124.46 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "73578e47-0dc9-5410-835d-4cfe77e4848c"))
+(wire (pts (xy 165.1 134.62) (xy 165.1 137.16)) (stroke (width 0) (type default)) (uuid "297e78f9-2667-53eb-8731-db32ed663387"))
+(global_label "GND" (shape passive) (at 165.1 137.16 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "614b527e-f7b5-5ffd-a27a-5dc1ce6f99e4"))
+(symbol (lib_id "Device:D_Zener") (at 138.43 134.62 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aa9edd52-9390-58dd-a857-dededa5c0619")
+(property "Reference" "D7" (at 141.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PESD3V3S1BA" (at 141.0 137.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SOD-323" (at 138.43 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 138.43 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 138.43 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7472904" (at 138.43 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fb2d5d55-374e-5386-8a07-557fd401e06e")) (pin "2" (uuid "e28fb769-e0fc-596a-88fe-b5c5760c6ee6"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D7") (unit 1)))))
+(wire (pts (xy 138.43 138.43) (xy 138.43 135.89)) (stroke (width 0) (type default)) (uuid "694af639-5faf-5497-a9f2-1c97b5f78573"))
+(global_label "FS_RIGHT_SW" (shape passive) (at 138.43 135.89 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "02317e0e-50fb-54f4-aba3-16f9b020eddc"))
+(wire (pts (xy 138.43 130.81) (xy 138.43 133.35)) (stroke (width 0) (type default)) (uuid "28928792-f3f8-5c27-9858-905ae57da8a9"))
+(global_label "GND" (shape passive) (at 138.43 133.35 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d8a05728-d2c1-52ac-853f-3fc60d00b17e"))
+(symbol (lib_id "Switch:SW_Push") (at 180.34 124.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "defa1bc1-60ae-59f4-b077-18df4cbc83e2")
+(property "Reference" "SW3" (at 180.0 119.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "SW_LED_MODE" (at 180.0 131.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Button_Switch_SMD:SW_SPST_TL3342" (at 180.34 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 180.34 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 180.34 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C318884" (at 180.34 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d9acc6de-d829-5aa4-ad2a-8a8cee05fac3")) (pin "2" (uuid "ef13684b-297b-5c8e-8f79-ce18d8bc3a5f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "SW3") (unit 1)))))
+(wire (pts (xy 175.26 124.46) (xy 177.8 124.46)) (stroke (width 0) (type default)) (uuid "89fcc641-3669-5570-9d7c-10f488ef69b1"))
+(global_label "BTN_LED_SW" (shape passive) (at 177.8 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2785da4c-0db0-5427-bd5b-14d94eb03246"))
+(wire (pts (xy 185.42 124.46) (xy 182.88 124.46)) (stroke (width 0) (type default)) (uuid "4d98ab20-4e3b-5926-b093-5c4ce044a466"))
+(global_label "GND" (shape passive) (at 182.88 124.46 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "e9e7a598-7fce-54d5-a328-e0b47aef9ac5"))
+(symbol (lib_id "Device:R") (at 195.58 119.38 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "605f2dfd-273e-566a-9208-dd641abf97d9")
+(property "Reference" "R78" (at 197.0 117.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 197.0 120.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 195.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 195.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 195.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 195.58 119.38 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2133897a-b8a7-5d12-9b6b-a865d19142e1")) (pin "2" (uuid "016917e3-02ea-5231-bbea-b88d9b366d3f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R78") (unit 1)))))
+(wire (pts (xy 195.58 115.57) (xy 195.58 113.03)) (stroke (width 0) (type default)) (uuid "8a68a865-9544-56d1-a9c7-8aa76473c0f2"))
+(global_label "3V3_D" (shape passive) (at 195.58 113.03 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "583a79b8-5d69-5cf8-b0b2-cee891fa0b16"))
+(wire (pts (xy 195.58 123.19) (xy 195.58 125.73)) (stroke (width 0) (type default)) (uuid "a9c78914-d18e-586c-af30-fe31add1f0bb"))
+(global_label "BTN_LED_SW" (shape passive) (at 195.58 125.73 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7df44095-8693-543c-824d-bb6b61e307b9"))
+(symbol (lib_id "Device:R") (at 204.47 124.46 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7aaeca21-6504-5d38-9236-27fca9b18f2f")
+(property "Reference" "R79" (at 203.73 123.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1k" (at 206.6 127.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 204.47 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 204.47 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 204.47 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C21190" (at 204.47 124.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1a653dc6-4081-52e3-8799-a1c05c280c3e")) (pin "2" (uuid "83914b9f-d74b-5304-a824-eeb6e4994a6e"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R79") (unit 1)))))
+(wire (pts (xy 200.66 124.46) (xy 198.12 124.46)) (stroke (width 0) (type default)) (uuid "098a6511-543d-5c34-afbe-7b0444ce6d0f"))
+(global_label "BTN_LED_SW" (shape passive) (at 198.12 124.46 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "38ae4581-a994-5a2b-8dad-57e208e91893"))
+(wire (pts (xy 208.28 124.46) (xy 210.82 124.46)) (stroke (width 0) (type default)) (uuid "1199b9e4-0372-508c-8709-63b7d65adcf5"))
+(global_label "BTN_LED_MODE" (shape passive) (at 210.82 124.46 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "68f1f15a-d2a7-54e4-a11d-f4d30aef8898"))
+(symbol (lib_id "Device:C") (at 214.63 130.81 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "987d73a4-c52a-5a2f-91dd-daff7fb83f37")
+(property "Reference" "C57" (at 217.2 129.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 217.2 132.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 214.63 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 214.63 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 214.63 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 214.63 130.81 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1889d37a-0735-5227-bb0d-8278fc9a0a66")) (pin "2" (uuid "5e40611a-25e0-5b9d-aa5e-177c50967565"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C57") (unit 1)))))
+(wire (pts (xy 214.63 127.0) (xy 214.63 124.46)) (stroke (width 0) (type default)) (uuid "5566254b-a2b6-5a0c-b8ac-9d726211124a"))
+(global_label "BTN_LED_MODE" (shape passive) (at 214.63 124.46 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "102e442e-477f-5e6c-8aa5-f42e5fae71ad"))
+(wire (pts (xy 214.63 134.62) (xy 214.63 137.16)) (stroke (width 0) (type default)) (uuid "732c036e-7e3d-56ea-97c0-de70ba8db194"))
+(global_label "GND" (shape passive) (at 214.63 137.16 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0e066dd9-49c7-5464-8676-2a8439e31963"))
+(symbol (lib_id "Device:D_Zener") (at 187.96 134.62 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6b419727-700a-53d0-9070-e6cf47c69473")
+(property "Reference" "D8" (at 191.0 133.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PESD3V3S1BA" (at 191.0 137.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SOD-323" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7472904" (at 187.96 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "72a8dcac-7852-5547-8456-55feea887dd8")) (pin "2" (uuid "68c49d41-9639-555f-b225-250fea728c2f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D8") (unit 1)))))
+(wire (pts (xy 187.96 138.43) (xy 187.96 135.89)) (stroke (width 0) (type default)) (uuid "0b976904-3c74-5e6c-bf8e-cc740bf4a66e"))
+(global_label "BTN_LED_SW" (shape passive) (at 187.96 135.89 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "703675e1-103d-59fa-a815-0ad617565c83"))
+(wire (pts (xy 187.96 130.81) (xy 187.96 133.35)) (stroke (width 0) (type default)) (uuid "c370b9e3-e77e-55fd-b26e-b4f87e1ac714"))
+(global_label "GND" (shape passive) (at 187.96 133.35 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6ae00434-3e33-5a45-9733-3dd58d7286db"))
+(text "24-segment RGB LED bar: SN74AHCT1G125 level shifter (3.3 V -> 5 V) + 24x WS2812B-2020 (2.0x2.0 mm) + 12x 100n + 22u bulk" (exclude_from_sim no) (at 20 158 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "12add309-561c-5a77-b6b0-acfedb9c2d2e"))
+(symbol (lib_id "74xGxx:74AHCT1G125") (at 39.37 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8ad9f80b-ae6e-5fa7-ae1d-30dced7f4947")
+(property "Reference" "U12" (at 37.0 170.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "SN74AHCT1G125" (at 37.0 200.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 39.37 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 39.37 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 39.37 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C7484" (at 39.37 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "2" (uuid "aed23093-da10-5bcf-90f7-49c2363b6e2f")) (pin "5" (uuid "45cdde91-ed87-5256-883b-22077f240d42")) (pin "3" (uuid "cbcb9b6e-59d0-5215-8c5a-cf5c216722ca")) (pin "1" (uuid "fbbe18b2-3e74-55cf-8acc-1eb5469d10d1")) (pin "4" (uuid "b3d5a2fd-c97b-5f31-a64c-c32b486b7e4f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "U12") (unit 1)))))
+(wire (pts (xy 24.13 185.42) (xy 26.67 185.42)) (stroke (width 0) (type default)) (uuid "7a90db54-1370-5152-80c2-08b8c9902a76"))
+(global_label "LED_DATA" (shape passive) (at 26.67 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "72ab2e14-dbd3-5d54-8e4b-554b2b109315"))
+(wire (pts (xy 34.29 175.26) (xy 34.29 172.72)) (stroke (width 0) (type default)) (uuid "4ad3a0a4-ae7e-54e9-9c48-f87df13a91a7"))
+(global_label "5V_LED" (shape passive) (at 34.29 172.72 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a934329e-feae-5307-95bc-55ea7d2ce2cc"))
+(wire (pts (xy 34.29 195.58) (xy 34.29 198.12)) (stroke (width 0) (type default)) (uuid "dcdfd070-4ca6-5cc7-8910-65f751d8f522"))
+(global_label "GND" (shape passive) (at 34.29 198.12 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "91435e61-4780-5d03-9de9-bdf770e55fb6"))
+(wire (pts (xy 39.37 175.26) (xy 39.37 172.72)) (stroke (width 0) (type default)) (uuid "bda1b8d0-b90f-553f-b6e5-290b9dcaa4c2"))
+(global_label "GND" (shape passive) (at 39.37 172.72 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "96c89b43-2899-54e5-a9bb-908bd4a64eb0"))
+(wire (pts (xy 52.07 185.42) (xy 49.53 185.42)) (stroke (width 0) (type default)) (uuid "1003a2c3-2ff8-5da8-8d50-6ced5e31cba0"))
+(global_label "LED_DIN1" (shape passive) (at 49.53 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "4967ac32-6b93-57b8-960d-3ad914e33211"))
+(symbol (lib_id "Device:C") (at 25.4 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3fbd0430-d3ef-544d-911d-be7297999584")
+(property "Reference" "C58" (at 27.2 183.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 27.2 186.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 25.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 25.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 25.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 25.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a75bfb25-4580-5231-b6c5-d820d9752827")) (pin "2" (uuid "2c6d013d-9652-5187-a404-b4d592d70bcd"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C58") (unit 1)))))
+(wire (pts (xy 25.4 181.61) (xy 25.4 179.07)) (stroke (width 0) (type default)) (uuid "247d6f53-cbeb-548b-9309-724e7475d3ef"))
+(global_label "5V_LED" (shape passive) (at 25.4 179.07 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e7286aef-158a-54f1-aaa4-d5430c5c624d"))
+(wire (pts (xy 25.4 189.23) (xy 25.4 191.77)) (stroke (width 0) (type default)) (uuid "91e91fcc-74ed-52ff-b893-6178089f2dd9"))
+(global_label "GND" (shape passive) (at 25.4 191.77 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4bbcf015-1197-5731-9fa0-88a1e1ab4565"))
+(symbol (lib_id "Device:C") (at 25.4 201.93 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8ebc43a1-4017-5eb8-9fe5-ff2a17a368ea")
+(property "Reference" "C71" (at 27.2 200.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "22u/25V" (at 27.2 203.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 25.4 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 25.4 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 25.4 201.93 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C45783" (at 25.4 201.93 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4b9931e2-24c7-5c48-9cee-6fbf5fcf0784")) (pin "2" (uuid "3fc166c0-2ed6-50ed-9a18-2a9c27bb05c1"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C71") (unit 1)))))
+(wire (pts (xy 25.4 198.12) (xy 25.4 195.58)) (stroke (width 0) (type default)) (uuid "21ea751d-57a3-5de4-a404-54c8401dbd20"))
+(global_label "5V_LED" (shape passive) (at 25.4 195.58 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3e1f67eb-8e0e-55a8-96f4-815d93fc6046"))
+(wire (pts (xy 25.4 205.74) (xy 25.4 208.28)) (stroke (width 0) (type default)) (uuid "9fd81ddb-105a-5cb6-877c-30311bdd91a3"))
+(global_label "GND" (shape passive) (at 25.4 208.28 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "bc55cda1-a3dd-5c35-aea1-cb36eaf8b412"))
+(symbol (lib_id "Device:R") (at 59.69 185.42 90)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2f22a572-7fc1-5c15-9781-589b4c3374bf")
+(property "Reference" "R80" (at 58.73 183.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "330R" (at 61.6 187.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 59.69 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 59.69 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 59.69 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C23138" (at 59.69 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "60859d96-35d0-58c8-b3b5-bf0481e27c5a")) (pin "2" (uuid "6bfd03b4-6eab-505a-bdcc-cef0fb50942a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "R80") (unit 1)))))
+(wire (pts (xy 55.88 185.42) (xy 53.34 185.42)) (stroke (width 0) (type default)) (uuid "3db3a040-e647-5553-ad42-cf4b8b1a6804"))
+(global_label "LED_DIN1" (shape passive) (at 53.34 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "d274e751-2274-5220-a621-41b433f32d28"))
+(wire (pts (xy 63.5 185.42) (xy 66.04 185.42)) (stroke (width 0) (type default)) (uuid "cc4e39e0-4975-5044-9420-204039c58a9f"))
+(global_label "LED_D1" (shape passive) (at 66.04 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3377e0a7-0bfe-50a2-b753-670d9076862f"))
+(symbol (lib_id "LED:WS2812B-2020") (at 80.01 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0c222a95-2b25-5f7f-b3f0-83aabbf35f99")
+(property "Reference" "D9" (at 80.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 80.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 80.01 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 80.01 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 80.01 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 80.01 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "753bba93-80cb-5e78-bc34-c7ffe5b2d4e5")) (pin "4" (uuid "b2387b79-f022-5040-80b0-84712cd8a19c")) (pin "2" (uuid "b9cdc8db-081d-53d8-98ca-050ac4f82f09")) (pin "1" (uuid "be6f2ea0-bea7-5c8b-8d41-6d23b17dc4b6"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D9") (unit 1)))))
+(wire (pts (xy 72.39 185.42) (xy 74.93 185.42)) (stroke (width 0) (type default)) (uuid "403d3d84-8e91-52fe-a02e-335a1f1cc1e2"))
+(global_label "LED_D1" (shape passive) (at 74.93 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2213a3d8-d90e-5efe-ba94-e6c93592dd27"))
+(wire (pts (xy 80.01 177.8) (xy 80.01 175.26)) (stroke (width 0) (type default)) (uuid "95bcd23a-8afd-52cc-821e-29dba6c4ebc8"))
+(global_label "5V_LED" (shape passive) (at 80.01 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "aa375764-0c1d-5575-a91c-4342f5ff3db7"))
+(wire (pts (xy 80.01 193.04) (xy 80.01 195.58)) (stroke (width 0) (type default)) (uuid "632c3bfc-6e2e-57e0-b347-582049c79369"))
+(global_label "GND" (shape passive) (at 80.01 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2164c3af-e627-55fb-9489-78efa37f3a8f"))
+(wire (pts (xy 87.63 185.42) (xy 85.09 185.42)) (stroke (width 0) (type default)) (uuid "57e8a434-940c-5feb-aa6a-c7ee727ee496"))
+(global_label "LED_D2" (shape passive) (at 85.09 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "18ecb85b-5ade-5bcb-8f1b-8e0439fb90fa"))
+(symbol (lib_id "Device:C") (at 90.17 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31df878f-a488-5b52-8b6f-624a7becdddf")
+(property "Reference" "C59" (at 92.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 92.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 90.17 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 90.17 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 90.17 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 90.17 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7f1b6177-669f-5552-a8e2-450fc3f662b5")) (pin "2" (uuid "1a2280e2-e2fd-5d58-811c-d5a553d4d779"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C59") (unit 1)))))
+(wire (pts (xy 90.17 199.39) (xy 90.17 196.85)) (stroke (width 0) (type default)) (uuid "55a1dcaa-89a0-5ac0-9eea-669b291f04d9"))
+(global_label "5V_LED" (shape passive) (at 90.17 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "211c5f9d-af79-523f-bfb4-4336c1664b7d"))
+(wire (pts (xy 90.17 207.01) (xy 90.17 209.55)) (stroke (width 0) (type default)) (uuid "33c66b24-d6fb-5fc6-9308-b287a204fd2d"))
+(global_label "GND" (shape passive) (at 90.17 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "342f69ea-a90f-52ca-97a9-df7f76eb39a4"))
+(symbol (lib_id "LED:WS2812B-2020") (at 104.14 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "122332dc-32c3-5069-9cc6-3bc48711dd81")
+(property "Reference" "D10" (at 104.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 104.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 104.14 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 104.14 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 104.14 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 104.14 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "6030b158-5841-5282-b2b4-423f16d9a2eb")) (pin "4" (uuid "85fddb39-e751-5931-9525-38919d83a413")) (pin "2" (uuid "e3e12c24-3fce-5233-9513-d9817c94c595")) (pin "1" (uuid "6ff99b3a-234a-5eb2-92d0-109f0f2990db"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D10") (unit 1)))))
+(wire (pts (xy 96.52 185.42) (xy 99.06 185.42)) (stroke (width 0) (type default)) (uuid "ecdef3d7-57e9-5d2c-b187-0300f07e06b1"))
+(global_label "LED_D2" (shape passive) (at 99.06 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1bed5d33-edf3-5d41-9436-4982c3a25001"))
+(wire (pts (xy 104.14 177.8) (xy 104.14 175.26)) (stroke (width 0) (type default)) (uuid "c41bb6c9-53b6-5d9c-92be-c2fa3a242fd5"))
+(global_label "5V_LED" (shape passive) (at 104.14 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f7dc024d-e8d0-53ea-9f76-4fdee09b5b28"))
+(wire (pts (xy 104.14 193.04) (xy 104.14 195.58)) (stroke (width 0) (type default)) (uuid "c758f6cf-58db-587b-a25b-a86941d0a29a"))
+(global_label "GND" (shape passive) (at 104.14 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d1892bed-41a9-5fef-b278-18a493e9ab2b"))
+(wire (pts (xy 111.76 185.42) (xy 109.22 185.42)) (stroke (width 0) (type default)) (uuid "6cdf2be8-7100-5c3c-89d2-9e1e331622ff"))
+(global_label "LED_D3" (shape passive) (at 109.22 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "5140a15a-2238-5ae9-82d5-932a5fe3f9b7"))
+(symbol (lib_id "LED:WS2812B-2020") (at 128.27 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2ff5c74f-fd3f-5c09-9e6d-95c92a41a8b7")
+(property "Reference" "D11" (at 128.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 128.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 128.27 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 128.27 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 128.27 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 128.27 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "1ef30883-a23a-5775-8251-7ce798d10d1e")) (pin "4" (uuid "44e966e4-0877-544a-9ca3-bbd51a80a621")) (pin "2" (uuid "d584c5d0-6ae5-5bea-a149-cc68f0f8fb5d")) (pin "1" (uuid "d4ac3265-3744-5af9-90e1-9146529de8b3"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D11") (unit 1)))))
+(wire (pts (xy 120.65 185.42) (xy 123.19 185.42)) (stroke (width 0) (type default)) (uuid "fc45e879-f7f1-5ed6-b967-400fa8a22e16"))
+(global_label "LED_D3" (shape passive) (at 123.19 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "bd62a058-a3b5-53cc-acb7-1d5b0d2639f9"))
+(wire (pts (xy 128.27 177.8) (xy 128.27 175.26)) (stroke (width 0) (type default)) (uuid "d287d3b7-eea6-58de-afc5-ee7c0e8d0bff"))
+(global_label "5V_LED" (shape passive) (at 128.27 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "132aec09-52e3-56ea-beed-4f246656b226"))
+(wire (pts (xy 128.27 193.04) (xy 128.27 195.58)) (stroke (width 0) (type default)) (uuid "d04e48e4-f66a-5719-99e6-c9d960166aa6"))
+(global_label "GND" (shape passive) (at 128.27 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4f6179b5-870a-51e0-a708-caf566435d8e"))
+(wire (pts (xy 135.89 185.42) (xy 133.35 185.42)) (stroke (width 0) (type default)) (uuid "5b311172-0b62-5a04-8044-6f631623a921"))
+(global_label "LED_D4" (shape passive) (at 133.35 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "51f087b3-9ad4-5065-8086-9006013ea27e"))
+(symbol (lib_id "Device:C") (at 138.43 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e101b07b-c13b-5c33-b41a-eedf89f956ed")
+(property "Reference" "C60" (at 140.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 140.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 138.43 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 138.43 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 138.43 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 138.43 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "27852d97-d204-549f-a459-3d7a7451b3c8")) (pin "2" (uuid "fcf546e4-275d-506b-b5e1-71b92b45166a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C60") (unit 1)))))
+(wire (pts (xy 138.43 199.39) (xy 138.43 196.85)) (stroke (width 0) (type default)) (uuid "15d45eb5-9964-5651-ad48-6c2f46895ff1"))
+(global_label "5V_LED" (shape passive) (at 138.43 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0962eeb9-2cad-58ac-a0e8-04afa48646d7"))
+(wire (pts (xy 138.43 207.01) (xy 138.43 209.55)) (stroke (width 0) (type default)) (uuid "cc19ada5-4399-5761-8fa9-bb081bd47df5"))
+(global_label "GND" (shape passive) (at 138.43 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a38f029a-1b18-5aee-84b3-b60008b3c0bc"))
+(symbol (lib_id "LED:WS2812B-2020") (at 152.4 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c70cd5fa-eefb-598c-b227-2df8358dbdd4")
+(property "Reference" "D12" (at 152.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 152.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 152.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 152.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 152.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 152.4 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "529dcd58-c001-5ba4-b77e-beeddbdd1223")) (pin "4" (uuid "715a92b7-4c65-5007-9b50-bef6f93a0c33")) (pin "2" (uuid "5a576a7e-45e1-5c71-a631-d90abf396f6a")) (pin "1" (uuid "eab51e83-e40a-55f3-8c80-61c1f924bd5e"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D12") (unit 1)))))
+(wire (pts (xy 144.78 185.42) (xy 147.32 185.42)) (stroke (width 0) (type default)) (uuid "56495f0d-c650-5495-976d-fd778fd67b44"))
+(global_label "LED_D4" (shape passive) (at 147.32 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "127a8c0e-3bd3-5fb0-aa33-ff98733cc089"))
+(wire (pts (xy 152.4 177.8) (xy 152.4 175.26)) (stroke (width 0) (type default)) (uuid "d14d2845-5aad-59ad-a3f5-804f21e68b42"))
+(global_label "5V_LED" (shape passive) (at 152.4 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "07edbf41-aa20-5108-bfde-96b5c07fecb7"))
+(wire (pts (xy 152.4 193.04) (xy 152.4 195.58)) (stroke (width 0) (type default)) (uuid "369b3012-4101-5797-912d-bcf6ebb796cc"))
+(global_label "GND" (shape passive) (at 152.4 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2fc15551-c8ce-55a9-b32e-7a993913a44d"))
+(wire (pts (xy 160.02 185.42) (xy 157.48 185.42)) (stroke (width 0) (type default)) (uuid "a32fbff7-5189-5d5c-848d-087b7720fed3"))
+(global_label "LED_D5" (shape passive) (at 157.48 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "3221addc-6cba-5866-b2d5-675386c4e37e"))
+(symbol (lib_id "LED:WS2812B-2020") (at 176.53 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2f7e8f1b-7bb0-554a-a5ae-0f90ffdffb6e")
+(property "Reference" "D13" (at 176.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 176.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 176.53 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 176.53 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 176.53 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 176.53 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "6b025fa5-b829-5bdd-a709-b3166f0001c9")) (pin "4" (uuid "62cf96fe-6cc2-5d48-bee6-d83b9fa524a9")) (pin "2" (uuid "56aeb7b4-dc64-5cee-befb-32de0b31b733")) (pin "1" (uuid "e7786d61-ef18-54c5-92a4-fccaee47f1d1"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D13") (unit 1)))))
+(wire (pts (xy 168.91 185.42) (xy 171.45 185.42)) (stroke (width 0) (type default)) (uuid "acce1d0c-b0c7-51cb-a35d-04eff4d05c94"))
+(global_label "LED_D5" (shape passive) (at 171.45 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "62a00bd8-2239-51ee-a4f4-191ba6b7b9a1"))
+(wire (pts (xy 176.53 177.8) (xy 176.53 175.26)) (stroke (width 0) (type default)) (uuid "d7524548-0f87-52fb-a02a-2d6ec473a4f5"))
+(global_label "5V_LED" (shape passive) (at 176.53 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "aa67c13e-68ce-5c6d-ab58-44e9f6b47e7b"))
+(wire (pts (xy 176.53 193.04) (xy 176.53 195.58)) (stroke (width 0) (type default)) (uuid "86b9b663-695c-52c4-828a-f7e347d4cecc"))
+(global_label "GND" (shape passive) (at 176.53 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e5d207f4-152b-5b9b-972a-9e9ac0ba12d8"))
+(wire (pts (xy 184.15 185.42) (xy 181.61 185.42)) (stroke (width 0) (type default)) (uuid "4a00136f-99e3-5946-a9fe-8bcf74cabe7f"))
+(global_label "LED_D6" (shape passive) (at 181.61 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "224a43b6-6d2d-53ae-b185-55b8bbee872d"))
+(symbol (lib_id "Device:C") (at 185.42 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "63132994-3c9d-5154-b9da-5aad9945945f")
+(property "Reference" "C61" (at 188.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 188.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.42 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 185.42 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 185.42 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 185.42 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "48782e95-557c-54f8-85ab-fc071dacd332")) (pin "2" (uuid "77df4b5b-0bf9-560a-8eed-977e59d57ae6"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C61") (unit 1)))))
+(wire (pts (xy 185.42 199.39) (xy 185.42 196.85)) (stroke (width 0) (type default)) (uuid "21fd6065-fdcd-5478-833a-c05c80d2318f"))
+(global_label "5V_LED" (shape passive) (at 185.42 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "5568f938-e7a9-5fec-9f22-f574df1d4c58"))
+(wire (pts (xy 185.42 207.01) (xy 185.42 209.55)) (stroke (width 0) (type default)) (uuid "18b22172-1d78-5533-95ba-e254cd73e42c"))
+(global_label "GND" (shape passive) (at 185.42 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "bcdd546f-79e6-5c75-b985-7dbf988e2561"))
+(symbol (lib_id "LED:WS2812B-2020") (at 199.39 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "98240b52-dc74-567d-98c0-a5c20815a8b3")
+(property "Reference" "D14" (at 200.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 200.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 199.39 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 199.39 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 199.39 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 199.39 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "e7b86c3e-96a6-56be-b4b8-f677c68cf9f8")) (pin "4" (uuid "5325317f-225a-5b3c-91d9-c8a88d1ab55f")) (pin "2" (uuid "a597a895-5c86-534b-a8d6-d741342074c7")) (pin "1" (uuid "0f345373-d2c8-5be2-93ed-561f3f604dda"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D14") (unit 1)))))
+(wire (pts (xy 191.77 185.42) (xy 194.31 185.42)) (stroke (width 0) (type default)) (uuid "6704a7ae-ed6e-5f43-a6c8-663a6d6b73d6"))
+(global_label "LED_D6" (shape passive) (at 194.31 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2aecc322-aeab-5155-902a-950cbf6674b0"))
+(wire (pts (xy 199.39 177.8) (xy 199.39 175.26)) (stroke (width 0) (type default)) (uuid "f3d166d3-7ea9-5a47-b27b-3fc521f27c2f"))
+(global_label "5V_LED" (shape passive) (at 199.39 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d8cf2444-8722-5902-9044-d4a8252ad1e3"))
+(wire (pts (xy 199.39 193.04) (xy 199.39 195.58)) (stroke (width 0) (type default)) (uuid "d039742b-d946-595a-9077-e78ee6a5073e"))
+(global_label "GND" (shape passive) (at 199.39 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "be665657-0200-5e1e-a292-01e8c966cdfd"))
+(wire (pts (xy 207.01 185.42) (xy 204.47 185.42)) (stroke (width 0) (type default)) (uuid "9349e427-a1bb-5c91-8f83-546876b34bf9"))
+(global_label "LED_D7" (shape passive) (at 204.47 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "c2856353-df4d-5844-b1f4-d8a01c032e25"))
+(symbol (lib_id "LED:WS2812B-2020") (at 223.52 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eb1b66c2-d98a-5793-a225-25a5f7f3a438")
+(property "Reference" "D15" (at 224.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 224.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 223.52 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 223.52 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 223.52 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 223.52 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "33fb3387-51c0-5dc8-8851-ec3f4211f490")) (pin "4" (uuid "c482782d-5fd4-5691-8494-7d1f942f6b94")) (pin "2" (uuid "ed764d3b-9384-560f-9efc-e8f9ed1c80c4")) (pin "1" (uuid "158ab27e-ec5f-5fc4-b643-1c5a23fbe89c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D15") (unit 1)))))
+(wire (pts (xy 215.9 185.42) (xy 218.44 185.42)) (stroke (width 0) (type default)) (uuid "3a275eb3-fb63-5498-afd5-6b7a743fed7b"))
+(global_label "LED_D7" (shape passive) (at 218.44 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c75001e5-bc09-5cb0-95cb-5b26b667c386"))
+(wire (pts (xy 223.52 177.8) (xy 223.52 175.26)) (stroke (width 0) (type default)) (uuid "8250a5b9-1cd4-590e-bbb2-7a5b21da5a38"))
+(global_label "5V_LED" (shape passive) (at 223.52 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c1cdff90-9d0f-5e2b-9def-c05c36d872a6"))
+(wire (pts (xy 223.52 193.04) (xy 223.52 195.58)) (stroke (width 0) (type default)) (uuid "c296f8a9-1c86-5727-bf14-3f691a0c4a86"))
+(global_label "GND" (shape passive) (at 223.52 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "39f8dbb5-450a-501c-9dac-ba82d1d62bec"))
+(wire (pts (xy 231.14 185.42) (xy 228.6 185.42)) (stroke (width 0) (type default)) (uuid "79c56c41-22ee-5083-8b48-61194b1a50f3"))
+(global_label "LED_D8" (shape passive) (at 228.6 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "9bf0b729-39dc-55c6-b13e-46c26b03e1ad"))
+(symbol (lib_id "Device:C") (at 233.68 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "61eb31c7-4c75-5b94-a503-4380fc73faf1")
+(property "Reference" "C62" (at 236.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 236.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 233.68 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 233.68 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 233.68 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 233.68 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4e47b294-1544-5678-81e4-75e62fa5150e")) (pin "2" (uuid "c2fb56ab-2c30-55a9-96da-bf57bcdfa3c2"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C62") (unit 1)))))
+(wire (pts (xy 233.68 199.39) (xy 233.68 196.85)) (stroke (width 0) (type default)) (uuid "a236a387-6420-5eeb-a608-7a208bd71dcc"))
+(global_label "5V_LED" (shape passive) (at 233.68 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b7f39a15-39fb-5ff9-a445-126a8a096764"))
+(wire (pts (xy 233.68 207.01) (xy 233.68 209.55)) (stroke (width 0) (type default)) (uuid "a921548a-f023-5d10-84a5-952f46534786"))
+(global_label "GND" (shape passive) (at 233.68 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ca3b7489-f6f6-5d09-9001-3684848c4a12"))
+(symbol (lib_id "LED:WS2812B-2020") (at 247.65 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "58ba3253-541b-5d09-ae69-ecf29ebc12ec")
+(property "Reference" "D16" (at 248.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 248.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 247.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 247.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 247.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 247.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "e7d13586-be8f-510f-98ee-aa3b98e403f9")) (pin "4" (uuid "19347e85-83bf-51e8-971a-590b16565aae")) (pin "2" (uuid "72b1d210-1495-559f-8d21-e6f0d727fd77")) (pin "1" (uuid "675948a7-b960-5ced-91a3-2941bb534e71"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D16") (unit 1)))))
+(wire (pts (xy 240.03 185.42) (xy 242.57 185.42)) (stroke (width 0) (type default)) (uuid "f0e8d0a2-3238-5c77-a452-60f32bdd4156"))
+(global_label "LED_D8" (shape passive) (at 242.57 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "485ed581-e71c-5f8d-9cc2-545d3f28a10b"))
+(wire (pts (xy 247.65 177.8) (xy 247.65 175.26)) (stroke (width 0) (type default)) (uuid "9d80abdf-2d04-52e0-bccb-9ceff53d2845"))
+(global_label "5V_LED" (shape passive) (at 247.65 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b509d918-291a-58ae-8bf6-4da1d3dad15d"))
+(wire (pts (xy 247.65 193.04) (xy 247.65 195.58)) (stroke (width 0) (type default)) (uuid "3d160c65-1a12-574e-ad73-5b458f715676"))
+(global_label "GND" (shape passive) (at 247.65 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "95e3927f-abf8-52d0-9828-e70053378dd2"))
+(wire (pts (xy 255.27 185.42) (xy 252.73 185.42)) (stroke (width 0) (type default)) (uuid "ff1fa838-dfb4-5e53-9122-b0b265309c62"))
+(global_label "LED_D9" (shape passive) (at 252.73 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "a26ad37b-dccf-5318-9210-3441649c010d"))
+(symbol (lib_id "LED:WS2812B-2020") (at 271.78 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3a99e7b4-d733-5a57-b95d-63bf475a1871")
+(property "Reference" "D17" (at 272.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 272.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 271.78 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 271.78 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 271.78 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 271.78 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "b41f21d6-46d6-5adb-9ca6-785f5fdb5403")) (pin "4" (uuid "830dabb6-4cbe-538a-a0ae-c23046e296e8")) (pin "2" (uuid "77ce586e-ea0f-56e9-b000-67946a6f3bc8")) (pin "1" (uuid "5dd7d926-b34d-5d0a-8bb0-fd648d5df062"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D17") (unit 1)))))
+(wire (pts (xy 264.16 185.42) (xy 266.7 185.42)) (stroke (width 0) (type default)) (uuid "f5cbd1b0-4db9-59ab-b8b2-28d9aa8a64a7"))
+(global_label "LED_D9" (shape passive) (at 266.7 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "24a111a8-0e23-5edf-85b3-dd0d82f43f76"))
+(wire (pts (xy 271.78 177.8) (xy 271.78 175.26)) (stroke (width 0) (type default)) (uuid "cbe4d1a1-c842-56e9-976b-a9676d353f45"))
+(global_label "5V_LED" (shape passive) (at 271.78 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c1dcdde4-c6ae-5674-a6b1-da035ced5ef9"))
+(wire (pts (xy 271.78 193.04) (xy 271.78 195.58)) (stroke (width 0) (type default)) (uuid "1fe9de0e-3cd0-55f2-a2d6-caa8611ee62a"))
+(global_label "GND" (shape passive) (at 271.78 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e9a79115-31e0-5ea0-8cdd-1401ec1da216"))
+(wire (pts (xy 279.4 185.42) (xy 276.86 185.42)) (stroke (width 0) (type default)) (uuid "b12a311b-527b-5dbc-b9f9-e756cd8540da"))
+(global_label "LED_D10" (shape passive) (at 276.86 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "2a0124ce-f1c5-50fd-bc41-8fa7841d974b"))
+(symbol (lib_id "Device:C") (at 281.94 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "51a5fd63-5b50-5afe-9a48-1ce9c955af1a")
+(property "Reference" "C63" (at 284.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 284.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 281.94 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 281.94 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 281.94 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 281.94 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1b8593bd-afbe-54da-824b-a6a0cec5b353")) (pin "2" (uuid "c97f7f67-fcea-54d6-8f58-b6c51e42d608"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C63") (unit 1)))))
+(wire (pts (xy 281.94 199.39) (xy 281.94 196.85)) (stroke (width 0) (type default)) (uuid "728dfb93-5b24-5a0d-adfc-ab76d3448d3e"))
+(global_label "5V_LED" (shape passive) (at 281.94 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "0abadbad-beb9-5275-aac6-3b9be7c67079"))
+(wire (pts (xy 281.94 207.01) (xy 281.94 209.55)) (stroke (width 0) (type default)) (uuid "7623c9f5-f60f-5630-86b3-3b61ed7398dc"))
+(global_label "GND" (shape passive) (at 281.94 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9bedcfe9-221f-5b18-889f-e7f93ef07ba8"))
+(symbol (lib_id "LED:WS2812B-2020") (at 295.91 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "588d6904-8794-5b8f-bfdd-5623f00ab649")
+(property "Reference" "D18" (at 296.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 296.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 295.91 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 295.91 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 295.91 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 295.91 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "d2d1e81f-390b-5229-851d-4f0de3fefba9")) (pin "4" (uuid "e10a1350-5ec4-531a-b69b-4398d36e1404")) (pin "2" (uuid "88204858-2008-55c8-b168-713bb831946e")) (pin "1" (uuid "1d0ea531-3f1b-53d6-a956-1516e641c752"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D18") (unit 1)))))
+(wire (pts (xy 288.29 185.42) (xy 290.83 185.42)) (stroke (width 0) (type default)) (uuid "14962476-633b-54f2-8898-770280f709bd"))
+(global_label "LED_D10" (shape passive) (at 290.83 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "43ac85c7-9db9-5fc9-ac34-699487316db7"))
+(wire (pts (xy 295.91 177.8) (xy 295.91 175.26)) (stroke (width 0) (type default)) (uuid "ea45d9b4-20f8-5d45-abeb-6801eddfbde2"))
+(global_label "5V_LED" (shape passive) (at 295.91 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "81e24442-db5b-5cd2-8704-b7680637256b"))
+(wire (pts (xy 295.91 193.04) (xy 295.91 195.58)) (stroke (width 0) (type default)) (uuid "cf42887c-bd3e-5220-9a9a-7fe39c8c19a8"))
+(global_label "GND" (shape passive) (at 295.91 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4e422ac7-c842-5d26-84b1-2dfead944a78"))
+(wire (pts (xy 303.53 185.42) (xy 300.99 185.42)) (stroke (width 0) (type default)) (uuid "e7c716b5-c4bb-5d37-a552-b149afa3ddc9"))
+(global_label "LED_D11" (shape passive) (at 300.99 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "831a8196-fd06-5854-bc92-2ea485aec739"))
+(symbol (lib_id "LED:WS2812B-2020") (at 320.04 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "78b4210d-8dd1-5913-8382-8fe1003b42d4")
+(property "Reference" "D19" (at 320.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 320.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 320.04 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 320.04 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 320.04 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 320.04 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "54049335-2689-5391-b220-46dc0fd2e4f1")) (pin "4" (uuid "117ab193-208e-54e4-8a31-63dc42427326")) (pin "2" (uuid "f57690da-8065-5218-af17-ce67ec8372a0")) (pin "1" (uuid "8733665f-a599-532f-8c2c-37efc1332a55"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D19") (unit 1)))))
+(wire (pts (xy 312.42 185.42) (xy 314.96 185.42)) (stroke (width 0) (type default)) (uuid "aa1ce75f-15eb-5108-ba1b-9f76e46fc07e"))
+(global_label "LED_D11" (shape passive) (at 314.96 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1c70e1ef-2bca-5ab4-978d-78e3267d148c"))
+(wire (pts (xy 320.04 177.8) (xy 320.04 175.26)) (stroke (width 0) (type default)) (uuid "c6071172-0ef8-56f3-8fa4-c56ff93f40ba"))
+(global_label "5V_LED" (shape passive) (at 320.04 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b5635082-9124-5bd9-8de0-47aa0c052e40"))
+(wire (pts (xy 320.04 193.04) (xy 320.04 195.58)) (stroke (width 0) (type default)) (uuid "92bf8cdd-bced-51fc-8a4d-0286482ad1ac"))
+(global_label "GND" (shape passive) (at 320.04 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9f861e43-28d4-55d0-a7c5-f28be4e9577a"))
+(wire (pts (xy 327.66 185.42) (xy 325.12 185.42)) (stroke (width 0) (type default)) (uuid "93426b97-ab97-5964-93a3-344f53162099"))
+(global_label "LED_D12" (shape passive) (at 325.12 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "5ad09c63-cb00-533b-8387-efde76cd1d55"))
+(symbol (lib_id "Device:C") (at 330.2 203.2 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "13a678fa-c01d-523e-8015-3778b2034f76")
+(property "Reference" "C64" (at 332.2 201.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 332.2 204.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 330.2 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 330.2 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 330.2 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 330.2 203.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "05dfc7f5-ef19-589b-98df-b1a3f2cf3d60")) (pin "2" (uuid "861da2b4-3726-5216-9516-ae063c776727"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C64") (unit 1)))))
+(wire (pts (xy 330.2 199.39) (xy 330.2 196.85)) (stroke (width 0) (type default)) (uuid "b6f3a6be-8817-5719-881d-d5e02baaef0f"))
+(global_label "5V_LED" (shape passive) (at 330.2 196.85 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ac2f000a-addb-5fbe-a716-01b95a5ae3c4"))
+(wire (pts (xy 330.2 207.01) (xy 330.2 209.55)) (stroke (width 0) (type default)) (uuid "625ea5c2-a6ec-5a4f-a83a-6de9ecc39cc4"))
+(global_label "GND" (shape passive) (at 330.2 209.55 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c2915bb2-fa74-5ca6-829e-2966165e9d36"))
+(symbol (lib_id "LED:WS2812B-2020") (at 344.17 185.42 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fef03a2f-0c9a-56eb-a8e2-a318a314e277")
+(property "Reference" "D20" (at 344.0 173.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 344.0 197.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 344.17 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 344.17 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 344.17 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 344.17 185.42 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "611598f2-8189-5101-884a-a4d0871cec2b")) (pin "4" (uuid "92c2a997-f173-5a80-b666-7f22d672ed35")) (pin "2" (uuid "c1466819-2d1b-5349-aa8a-f0a5f9a1785d")) (pin "1" (uuid "f46f0a96-d61d-5fb4-a068-32c9e840a68c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D20") (unit 1)))))
+(wire (pts (xy 336.55 185.42) (xy 339.09 185.42)) (stroke (width 0) (type default)) (uuid "db9a7b2a-005b-5718-b069-7ee8c35ee498"))
+(global_label "LED_D12" (shape passive) (at 339.09 185.42 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c99d998e-1d75-5c95-a08f-f9e9e231e28b"))
+(wire (pts (xy 344.17 177.8) (xy 344.17 175.26)) (stroke (width 0) (type default)) (uuid "bc2f239d-42d4-5708-b4bf-f17d14f26b39"))
+(global_label "5V_LED" (shape passive) (at 344.17 175.26 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "42960fc1-4324-59be-b742-93ae2f48e887"))
+(wire (pts (xy 344.17 193.04) (xy 344.17 195.58)) (stroke (width 0) (type default)) (uuid "2da7a67b-401e-5021-8442-7691ac8ac4b2"))
+(global_label "GND" (shape passive) (at 344.17 195.58 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "c92b1458-25b7-533f-b323-9a6f4a0b450b"))
+(wire (pts (xy 351.79 185.42) (xy 349.25 185.42)) (stroke (width 0) (type default)) (uuid "bbc97992-8a2b-5c17-be9f-9c936f3dff79"))
+(global_label "LED_D13" (shape passive) (at 349.25 185.42 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "02a93e8e-2f32-53cf-a079-79e995c8c68f"))
+(symbol (lib_id "LED:WS2812B-2020") (at 80.01 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "24bdc708-6fab-5548-8600-b4110e26b9fe")
+(property "Reference" "D21" (at 80.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 80.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 80.01 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 80.01 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 80.01 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 80.01 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "ff533a59-3337-515c-8554-e413f87932f4")) (pin "4" (uuid "3743246e-d5c7-58bd-a9c2-d404ca316773")) (pin "2" (uuid "cc3e1c99-6428-5097-acd7-1fc889b95fde")) (pin "1" (uuid "151c8b67-fd18-56c1-b21e-fdf15e34529b"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D21") (unit 1)))))
+(wire (pts (xy 72.39 232.41) (xy 74.93 232.41)) (stroke (width 0) (type default)) (uuid "d1e00e7f-68b1-5b3c-93c7-82a3c99f37a7"))
+(global_label "LED_D13" (shape passive) (at 74.93 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "97c483ef-e581-506c-bd39-9246b390e3ce"))
+(wire (pts (xy 80.01 224.79) (xy 80.01 222.25)) (stroke (width 0) (type default)) (uuid "20f76f9a-124d-565c-af80-472121b1db39"))
+(global_label "5V_LED" (shape passive) (at 80.01 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "2e3d2990-4977-5fae-92ad-179148116292"))
+(wire (pts (xy 80.01 240.03) (xy 80.01 242.57)) (stroke (width 0) (type default)) (uuid "807a74b2-72d7-5521-a8f8-6ed5c3a50444"))
+(global_label "GND" (shape passive) (at 80.01 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6abba6aa-bf57-5bb6-9bd9-fd8f642994b3"))
+(wire (pts (xy 87.63 232.41) (xy 85.09 232.41)) (stroke (width 0) (type default)) (uuid "946a933f-f482-5f49-a2ba-404b69cabb2b"))
+(global_label "LED_D14" (shape passive) (at 85.09 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "1b1ff086-f449-5649-8470-b36a7742a1a2"))
+(symbol (lib_id "Device:C") (at 90.17 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a09ba49b-40da-5fe4-9a33-d893d6a54f72")
+(property "Reference" "C65" (at 92.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 92.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 90.17 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 90.17 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 90.17 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 90.17 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ee4c9c35-d54c-52b9-8295-1c10d746b7fe")) (pin "2" (uuid "96d78c63-e266-57ef-9832-4db5267dbbe5"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C65") (unit 1)))))
+(wire (pts (xy 90.17 247.65) (xy 90.17 245.11)) (stroke (width 0) (type default)) (uuid "c69be2f7-cdb7-5794-9507-497b0d89eba2"))
+(global_label "5V_LED" (shape passive) (at 90.17 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "230f8a6f-4b91-5d14-a70d-86df45be3c08"))
+(wire (pts (xy 90.17 255.27) (xy 90.17 257.81)) (stroke (width 0) (type default)) (uuid "3dd865d4-d890-53e2-9b6c-e4492fc01162"))
+(global_label "GND" (shape passive) (at 90.17 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "67541a71-a4af-5101-ba7f-f14a7fe30ec5"))
+(symbol (lib_id "LED:WS2812B-2020") (at 104.14 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "20f0f597-aaed-5057-bc0d-0859c81627bd")
+(property "Reference" "D22" (at 104.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 104.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 104.14 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 104.14 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 104.14 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 104.14 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "1def3a73-e9e7-5116-ad18-a15bb6adbef7")) (pin "4" (uuid "3d0fec3a-48e8-5ff9-95f1-86ecbcf95c48")) (pin "2" (uuid "71ac777e-771a-515b-a926-ea5076978ed7")) (pin "1" (uuid "47daae54-5de1-55a1-811f-2e435d8f65cf"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D22") (unit 1)))))
+(wire (pts (xy 96.52 232.41) (xy 99.06 232.41)) (stroke (width 0) (type default)) (uuid "4a682019-c5cc-5a47-8d30-ef17b65bedfd"))
+(global_label "LED_D14" (shape passive) (at 99.06 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "6cefa8ec-587a-59c6-8be1-20d173e25f08"))
+(wire (pts (xy 104.14 224.79) (xy 104.14 222.25)) (stroke (width 0) (type default)) (uuid "434d656b-6f7a-5c98-abfb-9bc41222db5b"))
+(global_label "5V_LED" (shape passive) (at 104.14 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1b934f7c-8ee3-513e-bab5-4e20c84aefd1"))
+(wire (pts (xy 104.14 240.03) (xy 104.14 242.57)) (stroke (width 0) (type default)) (uuid "60e4f562-aa28-5278-85f9-7ec220c76afd"))
+(global_label "GND" (shape passive) (at 104.14 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "dedb639b-4dd1-5326-a35c-b19832da4c40"))
+(wire (pts (xy 111.76 232.41) (xy 109.22 232.41)) (stroke (width 0) (type default)) (uuid "49e56ed9-f273-5b56-808c-d3344eb32cf0"))
+(global_label "LED_D15" (shape passive) (at 109.22 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "b9e2ba57-7951-5041-994b-438032dc52d7"))
+(symbol (lib_id "LED:WS2812B-2020") (at 128.27 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72a177f8-20bd-5d73-9448-5f2ab627d312")
+(property "Reference" "D23" (at 128.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 128.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 128.27 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 128.27 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 128.27 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 128.27 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "0e9a3dc9-c838-52cf-b45e-0f5e67d71afa")) (pin "4" (uuid "97776bf7-a05b-5a2c-9e2f-c7e0f1d22b27")) (pin "2" (uuid "c16202b3-9bc6-5b51-aeab-129a15bf7754")) (pin "1" (uuid "10237fef-3c1b-5c53-be26-8b3babb6577f"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D23") (unit 1)))))
+(wire (pts (xy 120.65 232.41) (xy 123.19 232.41)) (stroke (width 0) (type default)) (uuid "14262729-4ffb-5f48-915b-3cec308e8250"))
+(global_label "LED_D15" (shape passive) (at 123.19 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "51848647-69ac-50c0-aae0-df2d8bea3cd0"))
+(wire (pts (xy 128.27 224.79) (xy 128.27 222.25)) (stroke (width 0) (type default)) (uuid "23b0079c-ba87-55b4-910f-f210ce5f84a5"))
+(global_label "5V_LED" (shape passive) (at 128.27 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "1ecc3e55-e86c-57e9-afe9-7157362f7de9"))
+(wire (pts (xy 128.27 240.03) (xy 128.27 242.57)) (stroke (width 0) (type default)) (uuid "f832e442-5fcc-5b25-93b7-77d0b98b5a52"))
+(global_label "GND" (shape passive) (at 128.27 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4cf682e8-38de-56f3-ad19-88a3a41d0ca4"))
+(wire (pts (xy 135.89 232.41) (xy 133.35 232.41)) (stroke (width 0) (type default)) (uuid "9b817d6b-40ba-534c-bded-e334449042b3"))
+(global_label "LED_D16" (shape passive) (at 133.35 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "f6f34d9b-7830-5cb9-aeba-71cb4db4ad1e"))
+(symbol (lib_id "Device:C") (at 138.43 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "91a20e5b-09a3-5b18-a572-12925dc4237c")
+(property "Reference" "C66" (at 140.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 140.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 138.43 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 138.43 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 138.43 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 138.43 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e6df6d05-a2a2-567e-bb99-a0d8de2f3357")) (pin "2" (uuid "59b0a878-556f-5bb9-b2b1-cb8571923d25"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C66") (unit 1)))))
+(wire (pts (xy 138.43 247.65) (xy 138.43 245.11)) (stroke (width 0) (type default)) (uuid "09703784-041d-567d-8e1e-02ced64d6362"))
+(global_label "5V_LED" (shape passive) (at 138.43 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4086e479-59db-5caf-98f3-d3da1761ee62"))
+(wire (pts (xy 138.43 255.27) (xy 138.43 257.81)) (stroke (width 0) (type default)) (uuid "b8671887-b873-502f-aaff-9bcf8f0b1078"))
+(global_label "GND" (shape passive) (at 138.43 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "022508bb-1201-5714-ad9e-92bd926b8647"))
+(symbol (lib_id "LED:WS2812B-2020") (at 152.4 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fccded60-7c7f-5128-8768-94d8b7e58766")
+(property "Reference" "D24" (at 152.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 152.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 152.4 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 152.4 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 152.4 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 152.4 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "59fdc653-cf9f-58f8-b054-4938a0dc1a4e")) (pin "4" (uuid "1b73f9cc-a37d-52d3-8c9e-43701c6a8755")) (pin "2" (uuid "c8f76c3b-f3d6-524e-ab02-b8ca72e2c06a")) (pin "1" (uuid "adcae664-f284-52cc-80c9-fee9dd8ea725"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D24") (unit 1)))))
+(wire (pts (xy 144.78 232.41) (xy 147.32 232.41)) (stroke (width 0) (type default)) (uuid "ba8cf323-e551-5045-be15-a3e349b7794e"))
+(global_label "LED_D16" (shape passive) (at 147.32 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "21a47ffe-7c28-58de-b8dc-cb73e7626798"))
+(wire (pts (xy 152.4 224.79) (xy 152.4 222.25)) (stroke (width 0) (type default)) (uuid "136ed793-13de-55e3-9e6a-5d944a8ce25b"))
+(global_label "5V_LED" (shape passive) (at 152.4 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "bfb5e4be-041f-5a09-ac23-1e8dd9f2bff0"))
+(wire (pts (xy 152.4 240.03) (xy 152.4 242.57)) (stroke (width 0) (type default)) (uuid "89ed9428-8b25-52a1-affe-e34151d031bd"))
+(global_label "GND" (shape passive) (at 152.4 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "05b29775-8662-5849-b7fd-82a78f855f9f"))
+(wire (pts (xy 160.02 232.41) (xy 157.48 232.41)) (stroke (width 0) (type default)) (uuid "b1facb8a-d081-52d0-9297-0426457e248c"))
+(global_label "LED_D17" (shape passive) (at 157.48 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "4af09789-13ed-5372-8754-0eba91c89020"))
+(symbol (lib_id "LED:WS2812B-2020") (at 176.53 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "76df37d1-90e1-5ebe-8bfe-baf5b2cba9e5")
+(property "Reference" "D25" (at 176.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 176.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 176.53 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 176.53 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 176.53 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 176.53 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "274ca658-64bf-552c-afc1-8bdc1973194c")) (pin "4" (uuid "daa662a4-242b-5fda-9b4d-9a081a4b0f8c")) (pin "2" (uuid "692cbae1-0834-5144-8ddd-49bbc51cb84a")) (pin "1" (uuid "6687e5d8-f9f2-5034-a9bd-610348b2d092"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D25") (unit 1)))))
+(wire (pts (xy 168.91 232.41) (xy 171.45 232.41)) (stroke (width 0) (type default)) (uuid "af7f5e73-5282-52e8-823f-f7711f078f49"))
+(global_label "LED_D17" (shape passive) (at 171.45 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "62adcf50-e3b7-5bb3-a22f-3375d2087843"))
+(wire (pts (xy 176.53 224.79) (xy 176.53 222.25)) (stroke (width 0) (type default)) (uuid "613cb24d-0179-5dde-9e32-7c9784ec4918"))
+(global_label "5V_LED" (shape passive) (at 176.53 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a0b50880-dea0-5365-955a-fc1b9c5f7b2f"))
+(wire (pts (xy 176.53 240.03) (xy 176.53 242.57)) (stroke (width 0) (type default)) (uuid "bc418f2d-b9b5-50f1-ad03-7e42b5c653c3"))
+(global_label "GND" (shape passive) (at 176.53 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "cac41ac0-50f0-5c0b-a93d-cb50c2517d0a"))
+(wire (pts (xy 184.15 232.41) (xy 181.61 232.41)) (stroke (width 0) (type default)) (uuid "87189de7-3e32-53d1-8701-be120221dd4d"))
+(global_label "LED_D18" (shape passive) (at 181.61 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "8d3171d4-a8cb-5f76-83ef-cadce345166c"))
+(symbol (lib_id "Device:C") (at 185.42 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b80cc813-c703-5bd5-ac7e-ef06db77fac7")
+(property "Reference" "C67" (at 188.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 188.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.42 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 185.42 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 185.42 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 185.42 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e1da961c-794d-53c3-9955-3a7df4dd4121")) (pin "2" (uuid "6b00c4f7-87e9-516a-a310-2c0177ae1b32"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C67") (unit 1)))))
+(wire (pts (xy 185.42 247.65) (xy 185.42 245.11)) (stroke (width 0) (type default)) (uuid "8bf5d762-312c-5c0d-8686-081128f924dc"))
+(global_label "5V_LED" (shape passive) (at 185.42 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "8d123117-e7e4-504c-b1e1-279831d17230"))
+(wire (pts (xy 185.42 255.27) (xy 185.42 257.81)) (stroke (width 0) (type default)) (uuid "70d61a46-c043-5e54-a9d7-830e96c7f521"))
+(global_label "GND" (shape passive) (at 185.42 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9773e9c0-de36-5ad0-8f55-b90ce25c0239"))
+(symbol (lib_id "LED:WS2812B-2020") (at 199.39 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f911e7e5-6fbc-503a-8d88-0be898f1068b")
+(property "Reference" "D26" (at 200.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 200.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 199.39 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 199.39 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 199.39 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 199.39 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "d7b75320-efef-559e-9434-a90fa74a4225")) (pin "4" (uuid "9cad7dae-37c2-5d60-b72d-796c27905298")) (pin "2" (uuid "0ef4eac0-90ec-505d-a441-68f4c5dd5ae5")) (pin "1" (uuid "d195c37b-4d92-5ad4-8042-e35eb9651b1a"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D26") (unit 1)))))
+(wire (pts (xy 191.77 232.41) (xy 194.31 232.41)) (stroke (width 0) (type default)) (uuid "0ea5742d-323f-51d2-bc98-4a0e1217e03d"))
+(global_label "LED_D18" (shape passive) (at 194.31 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a91b8157-4abf-5ce2-ba54-8f265613e91f"))
+(wire (pts (xy 199.39 224.79) (xy 199.39 222.25)) (stroke (width 0) (type default)) (uuid "241c7c40-31a1-504b-bc04-80a08692bd5f"))
+(global_label "5V_LED" (shape passive) (at 199.39 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "9f4aab9b-0f5b-5638-8318-f5710c058483"))
+(wire (pts (xy 199.39 240.03) (xy 199.39 242.57)) (stroke (width 0) (type default)) (uuid "4df2de05-5636-5ea4-b7fa-525c8a031dd1"))
+(global_label "GND" (shape passive) (at 199.39 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "d05eaeb0-b2ec-565f-b1ff-770054d296a7"))
+(wire (pts (xy 207.01 232.41) (xy 204.47 232.41)) (stroke (width 0) (type default)) (uuid "0115f8ce-0ca0-5271-818d-7ab640bd4ac0"))
+(global_label "LED_D19" (shape passive) (at 204.47 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "a2d12ed6-8580-5b96-aad6-15c06257e27a"))
+(symbol (lib_id "LED:WS2812B-2020") (at 223.52 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "339a5a45-b972-5eca-bc41-b773501378d0")
+(property "Reference" "D27" (at 224.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 224.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 223.52 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 223.52 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 223.52 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 223.52 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "07b4b2e6-6205-5bf9-bab4-2c0b0384ce87")) (pin "4" (uuid "e1608adf-3040-574b-9945-ff71506d5bf8")) (pin "2" (uuid "0d106da7-c175-5721-ac3f-35028b66c7d6")) (pin "1" (uuid "d26791d9-1747-5fe7-97d5-9c65f6ef58ae"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D27") (unit 1)))))
+(wire (pts (xy 215.9 232.41) (xy 218.44 232.41)) (stroke (width 0) (type default)) (uuid "d12507a9-88ef-5178-84c2-2ce1f601dd9b"))
+(global_label "LED_D19" (shape passive) (at 218.44 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "e8efcf91-f46c-5169-8875-fd12d2e18b54"))
+(wire (pts (xy 223.52 224.79) (xy 223.52 222.25)) (stroke (width 0) (type default)) (uuid "c0079296-68b3-56c6-91c2-128b389787e6"))
+(global_label "5V_LED" (shape passive) (at 223.52 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "91953377-021c-5384-87b2-bb00de7340b6"))
+(wire (pts (xy 223.52 240.03) (xy 223.52 242.57)) (stroke (width 0) (type default)) (uuid "dd3ec891-07e3-5dc0-bb9a-94047fea1afa"))
+(global_label "GND" (shape passive) (at 223.52 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "b56e23dd-ef26-558c-b2ca-242872fbee6f"))
+(wire (pts (xy 231.14 232.41) (xy 228.6 232.41)) (stroke (width 0) (type default)) (uuid "14b10ec4-f43b-5ac0-8119-bc4cf7bb0d9d"))
+(global_label "LED_D20" (shape passive) (at 228.6 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "7bb6465a-a2c1-5df1-b426-3b00bd9a6a77"))
+(symbol (lib_id "Device:C") (at 233.68 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "718a5230-bace-53b5-b018-389a0f067e4f")
+(property "Reference" "C68" (at 236.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 236.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 233.68 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 233.68 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 233.68 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 233.68 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3b4419f4-3636-5d46-b3bb-d7869d85bbd4")) (pin "2" (uuid "7c666d34-6e02-5a25-aa9e-09ee15f0ce20"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C68") (unit 1)))))
+(wire (pts (xy 233.68 247.65) (xy 233.68 245.11)) (stroke (width 0) (type default)) (uuid "40d5718b-9a77-559f-b7d4-c6d7c502f0c2"))
+(global_label "5V_LED" (shape passive) (at 233.68 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "f90e821b-1142-5fd3-b733-d9c21b9efd82"))
+(wire (pts (xy 233.68 255.27) (xy 233.68 257.81)) (stroke (width 0) (type default)) (uuid "2b683784-2c80-54a8-96b4-e0c9f8ddd300"))
+(global_label "GND" (shape passive) (at 233.68 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "8e696247-b0bf-5494-a504-718408da5a82"))
+(symbol (lib_id "LED:WS2812B-2020") (at 247.65 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1e92d223-ccba-529a-bdca-14bb4d5b9046")
+(property "Reference" "D28" (at 248.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 248.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 247.65 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 247.65 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 247.65 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 247.65 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "48bc9971-2393-5e99-b245-20e238f4496c")) (pin "4" (uuid "0d2c6b6b-5027-5b78-8893-b456df0a063b")) (pin "2" (uuid "cd919cc9-e6b5-5bfe-9a1b-a0f234dc8a2e")) (pin "1" (uuid "1ed2bcfe-08c2-54c1-873c-e73baf32bd00"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D28") (unit 1)))))
+(wire (pts (xy 240.03 232.41) (xy 242.57 232.41)) (stroke (width 0) (type default)) (uuid "354df27b-4ef4-597a-b913-fde146c46dfb"))
+(global_label "LED_D20" (shape passive) (at 242.57 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "7edf7da9-8f5d-59e2-bc49-3c6da3301b86"))
+(wire (pts (xy 247.65 224.79) (xy 247.65 222.25)) (stroke (width 0) (type default)) (uuid "69e6e633-bc26-5aa1-9f3a-afed1a219d3b"))
+(global_label "5V_LED" (shape passive) (at 247.65 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "68df63d8-193c-505f-82b8-78ea6db5c7b0"))
+(wire (pts (xy 247.65 240.03) (xy 247.65 242.57)) (stroke (width 0) (type default)) (uuid "82e04967-92c3-583e-ae43-4a621faa5b15"))
+(global_label "GND" (shape passive) (at 247.65 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "afbd4f4e-fcae-5470-ba75-bab28ab38fbc"))
+(wire (pts (xy 255.27 232.41) (xy 252.73 232.41)) (stroke (width 0) (type default)) (uuid "f38c3ea0-0121-56a0-b594-1684be582063"))
+(global_label "LED_D21" (shape passive) (at 252.73 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "9d38c9ec-d3e9-5bc3-9e37-0d02b69cc7c3"))
+(symbol (lib_id "LED:WS2812B-2020") (at 271.78 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ffd98ebf-8919-5420-9622-7a96147dd1da")
+(property "Reference" "D29" (at 272.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 272.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 271.78 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 271.78 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 271.78 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 271.78 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "07f0ac9f-2a4e-5094-99bb-85f7d82d493a")) (pin "4" (uuid "05595a31-e5f8-51e2-9aa1-e4e3c365b608")) (pin "2" (uuid "2d2319e8-fe04-5283-bba3-66bdf438a7b6")) (pin "1" (uuid "15f0d2b9-c7c9-57e3-9fcc-9cced04b7913"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D29") (unit 1)))))
+(wire (pts (xy 264.16 232.41) (xy 266.7 232.41)) (stroke (width 0) (type default)) (uuid "8259d7db-3109-5f7c-96fe-196c12fc0348"))
+(global_label "LED_D21" (shape passive) (at 266.7 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "939ffb34-b2b7-5c88-85c7-c3712b32181b"))
+(wire (pts (xy 271.78 224.79) (xy 271.78 222.25)) (stroke (width 0) (type default)) (uuid "f4ba917b-503a-5367-8c85-29191b8dda0e"))
+(global_label "5V_LED" (shape passive) (at 271.78 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "365de273-6c40-5bee-8c71-1cda6f0e853b"))
+(wire (pts (xy 271.78 240.03) (xy 271.78 242.57)) (stroke (width 0) (type default)) (uuid "dc9e7113-d207-5f10-98d3-24c677bdeab1"))
+(global_label "GND" (shape passive) (at 271.78 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "62af3eee-ee54-5692-9c5c-0d53e0e1c39b"))
+(wire (pts (xy 279.4 232.41) (xy 276.86 232.41)) (stroke (width 0) (type default)) (uuid "f91a9ac1-68d8-544c-9537-12717f28282c"))
+(global_label "LED_D22" (shape passive) (at 276.86 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "a478a877-8d45-5c3c-ab5c-8d72f6b6600f"))
+(symbol (lib_id "Device:C") (at 281.94 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b7c896ea-c8de-5680-b6f1-bef8aa92b6cd")
+(property "Reference" "C69" (at 284.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 284.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 281.94 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 281.94 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 281.94 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 281.94 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "968974f0-2bf2-5a79-8d2a-0f5e102a8826")) (pin "2" (uuid "3e7a06fa-ddc6-5a4a-bb6e-08e4634e7eb7"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C69") (unit 1)))))
+(wire (pts (xy 281.94 247.65) (xy 281.94 245.11)) (stroke (width 0) (type default)) (uuid "232137cc-66e1-5f45-9608-ac88d3ac6dac"))
+(global_label "5V_LED" (shape passive) (at 281.94 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "06075a1b-de33-56c3-852a-6b426943a42a"))
+(wire (pts (xy 281.94 255.27) (xy 281.94 257.81)) (stroke (width 0) (type default)) (uuid "0286a7c6-633c-5520-ab45-4b02633012d1"))
+(global_label "GND" (shape passive) (at 281.94 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "3d25e4d8-f32f-57a3-9be9-1578db6476e8"))
+(symbol (lib_id "LED:WS2812B-2020") (at 295.91 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b9263e86-2382-5335-85f7-0abf76b4622c")
+(property "Reference" "D30" (at 296.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 296.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 295.91 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 295.91 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 295.91 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 295.91 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "98eef134-d048-5141-8e92-6b01106f3b8a")) (pin "4" (uuid "555d0472-a29b-50c5-b1ea-c59bc965bce1")) (pin "2" (uuid "5ed00572-c2c4-5756-bf05-c9d052a10162")) (pin "1" (uuid "45e48047-5194-514a-b2bd-1919164851fc"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D30") (unit 1)))))
+(wire (pts (xy 288.29 232.41) (xy 290.83 232.41)) (stroke (width 0) (type default)) (uuid "eacd3bff-3384-55a5-8e74-e63dcc3ed984"))
+(global_label "LED_D22" (shape passive) (at 290.83 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "ec97e3af-efd4-5132-b99c-7043431cc673"))
+(wire (pts (xy 295.91 224.79) (xy 295.91 222.25)) (stroke (width 0) (type default)) (uuid "5beec8a6-957d-59d1-8632-cc5de17bc281"))
+(global_label "5V_LED" (shape passive) (at 295.91 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "046f75f5-01f8-509a-957e-20e3e99942d1"))
+(wire (pts (xy 295.91 240.03) (xy 295.91 242.57)) (stroke (width 0) (type default)) (uuid "8cf6b039-5913-5cab-b7b5-eca9f3fc9dbd"))
+(global_label "GND" (shape passive) (at 295.91 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4deceac3-1ca0-55ab-b7ce-9d9ed5e0501a"))
+(wire (pts (xy 303.53 232.41) (xy 300.99 232.41)) (stroke (width 0) (type default)) (uuid "99e37fe8-3f3d-5397-8c11-f6fd65edbec7"))
+(global_label "LED_D23" (shape passive) (at 300.99 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "a0d19bae-11a6-5e04-95d6-4ddee54fe2d0"))
+(symbol (lib_id "LED:WS2812B-2020") (at 320.04 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "da227549-ddaa-5781-a26d-13557a538808")
+(property "Reference" "D31" (at 320.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 320.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 320.04 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 320.04 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 320.04 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 320.04 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "93f1e465-ab77-5975-94ff-3f38e6e94518")) (pin "4" (uuid "f5a35a5a-245a-5613-951e-c3940b8e4f25")) (pin "2" (uuid "1b61c197-251f-5e4c-903a-c8d6abe4b0dd")) (pin "1" (uuid "d3cb9dad-d796-5cd4-b2f7-a84e13c6a524"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D31") (unit 1)))))
+(wire (pts (xy 312.42 232.41) (xy 314.96 232.41)) (stroke (width 0) (type default)) (uuid "e1155ef3-a6ed-5db5-9920-4e95a050c6e2"))
+(global_label "LED_D23" (shape passive) (at 314.96 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "57887268-b530-507f-ae04-70160fa6148c"))
+(wire (pts (xy 320.04 224.79) (xy 320.04 222.25)) (stroke (width 0) (type default)) (uuid "14f42c4d-8e4b-5ed5-8dea-ecc0ea67c57d"))
+(global_label "5V_LED" (shape passive) (at 320.04 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "4c7a6ca3-5ab5-53f3-819f-35bfd35b19da"))
+(wire (pts (xy 320.04 240.03) (xy 320.04 242.57)) (stroke (width 0) (type default)) (uuid "ad9c9743-6180-581f-934c-e2a7d643b2df"))
+(global_label "GND" (shape passive) (at 320.04 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "eb7ad50e-d527-5b72-b859-b0efbb46c2ed"))
+(wire (pts (xy 327.66 232.41) (xy 325.12 232.41)) (stroke (width 0) (type default)) (uuid "254ae303-bdf3-5e4a-bba0-eb830359c24f"))
+(global_label "LED_D24" (shape passive) (at 325.12 232.41 180) (effects (font (size 1.0 1.0)) (justify right)) (uuid "d3cae29a-de55-5d50-aaa8-27ec3f8ffa3e"))
+(symbol (lib_id "Device:C") (at 330.2 251.46 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a6dd4632-82c7-5c94-a383-afb9b1ace8a3")
+(property "Reference" "C70" (at 332.2 249.73 0) (effects (font (size 1.27 1.27))))
+(property "Value" "100n" (at 332.2 252.27 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 330.2 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 330.2 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 330.2 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 330.2 251.46 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d8c16974-4c38-5c3a-83da-7f91db5d87e6")) (pin "2" (uuid "7d7b52bd-abd5-5b64-ab02-14bb687fc83c"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "C70") (unit 1)))))
+(wire (pts (xy 330.2 247.65) (xy 330.2 245.11)) (stroke (width 0) (type default)) (uuid "107968b0-3a30-5d87-b9e1-f8b1e57e2e4e"))
+(global_label "5V_LED" (shape passive) (at 330.2 245.11 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "da4e17a7-1ea8-5db5-a272-ea16b0db108b"))
+(wire (pts (xy 330.2 255.27) (xy 330.2 257.81)) (stroke (width 0) (type default)) (uuid "ef6636a1-baa1-5464-9a4a-f0d4c0383241"))
+(global_label "GND" (shape passive) (at 330.2 257.81 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "79849b3c-6d8a-5ba6-90ba-d2158bac4972"))
+(symbol (lib_id "LED:WS2812B-2020") (at 344.17 232.41 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2b6b8f83-3626-55a5-9727-34ce7ddf60d7")
+(property "Reference" "D32" (at 344.0 221.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "WS2812B-2020" (at 344.0 245.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm" (at 344.17 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 344.17 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 344.17 232.41 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2976072" (at 344.17 232.41 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "3" (uuid "621352f5-991d-53a3-9d8f-63b2a20690db")) (pin "4" (uuid "881afccc-b364-5abe-a49a-1c2a94a21e77")) (pin "2" (uuid "8c6e10ab-c52e-5bb7-ba75-48f41eeb79bf")) (pin "1" (uuid "6f55b51c-4d64-537c-8c48-acab6e97c191"))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "D32") (unit 1)))))
+(wire (pts (xy 336.55 232.41) (xy 339.09 232.41)) (stroke (width 0) (type default)) (uuid "105ba66e-be0d-5390-9798-2c30ec73cabb"))
+(global_label "LED_D24" (shape passive) (at 339.09 232.41 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "a07e0073-2c84-5b53-9f82-190c8b0c258b"))
+(wire (pts (xy 344.17 224.79) (xy 344.17 222.25)) (stroke (width 0) (type default)) (uuid "3fdbdbdd-9974-5204-bc86-08c5c44c098f"))
+(global_label "5V_LED" (shape passive) (at 344.17 222.25 90) (effects (font (size 1.0 1.0)) (justify left)) (uuid "988f69cd-daa3-5d01-9e30-c459df569ed3"))
+(wire (pts (xy 344.17 240.03) (xy 344.17 242.57)) (stroke (width 0) (type default)) (uuid "9ca78523-0007-5409-8228-0cd4ef304df1"))
+(global_label "GND" (shape passive) (at 344.17 242.57 270) (effects (font (size 1.0 1.0)) (justify left)) (uuid "25c01079-c0b8-552b-bae5-a0a408c49b7b"))
+(no_connect (at 351.79 232.41) (uuid "b836a9b1-a793-5b85-ae33-b69ebcbc79dc"))
+(symbol (lib_id "Mechanical:MountingHole") (at 250.19 59.69 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4ac6a8ee-d3ff-5e0a-98bb-a0751096eeef")
+(property "Reference" "H1" (at 250.0 55.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MountingHole_M3" (at 250.0 64.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 250.19 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 250.19 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 250.19 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 265.43 59.69 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "268f2091-c262-55b1-86a7-89fbb1e42e93")
+(property "Reference" "H2" (at 265.0 55.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MountingHole_M3" (at 265.0 64.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 265.43 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 265.43 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 265.43 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "H2") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 279.4 59.69 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b4829219-dd96-534d-8af2-d6c6c2258ce4")
+(property "Reference" "H3" (at 280.0 55.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MountingHole_M3" (at 280.0 64.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 279.4 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 279.4 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 279.4 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "H3") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 294.64 59.69 0)  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72cb9ca4-098b-5488-a4a6-82849785e087")
+(property "Reference" "H4" (at 295.0 55.0 0) (effects (font (size 1.27 1.27))))
+(property "Value" "MountingHole_M3" (at 295.0 64.0 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 294.64 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 294.64 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 294.64 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1" (reference "H4") (unit 1)))))
+
+(embedded_fonts no))

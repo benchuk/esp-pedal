@@ -1,0 +1,174 @@
+/* esp-pedal simulator UI v2 - compact retro-modern light-grey stompbox.
+ * Front panel order (top -> bottom):
+ *   8-segment square LED strip (+ LED MODE button) | LCD | 3 knobs | 3 footswitches
+ * The chassis carries only static silkscreen; dynamic pot labels are on the LCD. */
+:root {
+  --case: #d9d8d3;
+  --case-dark: #b9b8b2;
+  --ink: #1b1b1d;
+  --orange: #f26a1b;
+  /* geometry: LCD bezel and LED strip share the same left edge and width */
+  --lcd-left: 100px;
+  --lcd-w: 620px;
+  --bezel-pad: 14px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  color: #e8e6e1;
+  background:
+    radial-gradient(ellipse at 50% 20%, #3a3632 0%, #262320 55%, #171513 100%);
+  min-height: 100vh;
+}
+#app { padding: 14px 18px 24px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.brand { font-size: 20px; font-weight: 700; letter-spacing: .5px; }
+.brand .logo { background: var(--orange); color: #fff; padding: 2px 7px; border-radius: 5px; margin-right: 6px; }
+.brand .sub { font-weight: 400; font-size: 13px; opacity: .65; margin-left: 8px; }
+.transport { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tb { background: #3a3733; color: #eee; border: 1px solid #55504a; border-radius: 7px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
+.tb.primary { background: var(--orange); border-color: #ff8a45; color: #fff; font-weight: 600; }
+.tb.file { display: inline-block; }
+.tb.chk { cursor: default; }
+.tb input[type=range] { vertical-align: middle; width: 90px; }
+.drop { font-size: 12px; opacity: .5; margin-bottom: 8px; }
+body.dragging .drop { opacity: 1; color: var(--orange); }
+
+.stage { margin-top: 22px; display: flex; gap: 22px; align-items: flex-start; justify-content: center; flex-wrap: wrap; }
+
+/* ---------------- pedal enclosure ---------------- */
+.pedal {
+  position: relative;
+  width: 880px; height: 800px;
+  border-radius: 22px;
+  background:
+    linear-gradient(160deg, #e6e5e0 0%, #d6d5d0 40%, #c9c8c2 100%);
+  box-shadow:
+    0 30px 60px rgba(0,0,0,.6), 0 6px 14px rgba(0,0,0,.45),
+    inset 0 2px 1px rgba(255,255,255,.9), inset 0 -3px 6px rgba(0,0,0,.18),
+    inset 2px 0 3px rgba(255,255,255,.5), inset -2px 0 3px rgba(0,0,0,.12);
+  border: 1px solid #a9a8a2;
+  color: #222;
+}
+.pedal::after { /* subtle plastic grain */
+  content: ""; position: absolute; inset: 0; border-radius: 22px; pointer-events: none;
+  background-image: radial-gradient(rgba(0,0,0,.035) 1px, transparent 1px); background-size: 3px 3px;
+}
+.silk { position: absolute; font-weight: 800; letter-spacing: 2px; color: #3b3b3d; }
+.brand-silk { left: 30px; top: 250px; transform: rotate(-90deg); transform-origin: left top; font-size: 16px; }
+.brand-sub { left: 50px; top: 250px; transform: rotate(-90deg); transform-origin: left top; font-size: 9px; letter-spacing: 1.5px; opacity: .7; }
+
+.jack { position: absolute; top: -14px; height: 26px; border-radius: 5px 5px 3px 3px; padding: 3px 12px; font-size: 12px; font-weight: 700;
+  box-shadow: 0 3px 5px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.35); color: #fff; }
+.jack.out { left: 110px; background: linear-gradient(#f3f1ea, #d6d3c8); color: #222; }
+.jack.in { left: 205px; background: linear-gradient(#ff7a2a, #d9550d); }
+.jack.dc { left: 520px; background: linear-gradient(#3a3a3c, #151517); }
+.jack.usb { left: 640px; background: linear-gradient(#3a3a3c, #151517); }
+
+/* ---- rigid 8-segment square LED strip (above the LCD) ---- */
+.ledstick {
+  position: absolute; left: var(--lcd-left); top: 22px; width: var(--lcd-w); height: 46px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 9px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #1d1d20 0%, #0c0c0e 100%);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.9), 0 1px 0 rgba(255,255,255,.75), 0 4px 8px rgba(0,0,0,.25);
+  border: 1px solid #050506;
+}
+.ledstick::before { /* tiny PCB silkscreen marks at the strip ends */
+  content: ""; position: absolute; inset: 3px; border-radius: 4px; pointer-events: none;
+  border: 1px solid rgba(255,255,255,.05);
+}
+.ledstick .led {
+  width: 64px; height: 32px; border-radius: 3px;
+  background: linear-gradient(160deg, #e9e7df, #bdbbb2);
+  box-shadow: inset 0 1px 2px rgba(0,0,0,.35), 0 0 0 1px #2a2a2d;
+  transition: background .04s linear, box-shadow .04s linear;
+}
+
+/* ---- physical LED MODE tactile button (top right, beside the strip) ---- */
+.ledmode {
+  position: absolute; left: 740px; top: 14px; width: 112px; height: 62px;
+  background: none; border: none; cursor: pointer; padding: 0; color: #2a2a2c;
+}
+.ledmode .cap {
+  display: block; width: 46px; height: 34px; margin: 0 auto; border-radius: 7px;
+  background: linear-gradient(180deg, #4a4a4e, #1a1a1c);
+  box-shadow: 0 4px 0 #070708, 0 6px 8px rgba(0,0,0,.45), inset 0 1px 1px rgba(255,255,255,.3),
+              0 0 0 5px #cfcec8, 0 0 0 6px #8f8e88;
+  position: relative;
+}
+.ledmode .cap-top {
+  position: absolute; left: 7px; right: 7px; top: 5px; bottom: 7px; border-radius: 4px;
+  background: radial-gradient(ellipse at 40% 30%, #ff8a45, #f26a1b 60%, #b8460a);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.45);
+}
+.ledmode:active .cap { transform: translateY(3px); box-shadow: 0 1px 0 #070708, 0 2px 3px rgba(0,0,0,.45), 0 0 0 5px #cfcec8, 0 0 0 6px #8f8e88; }
+.ledmode .lbl { display: block; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; margin-top: 9px; }
+.ledmode .sub { display: block; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; opacity: .75; margin-top: 1px; }
+
+/* ---- LCD ---- */
+.screen-bezel {
+  position: absolute; left: var(--lcd-left); top: 84px; width: var(--lcd-w); height: 493px;
+  background: linear-gradient(180deg, #1c1c1f, #0b0b0d);
+  border-radius: 12px; padding: var(--bezel-pad);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.9), 0 1px 0 rgba(255,255,255,.7), 0 6px 14px rgba(0,0,0,.35);
+}
+#lcd { width: 100%; height: 100%; border-radius: 4px; display: block; background: #05070c; }
+
+/* ---- knobs directly below the LCD; centres on the 3 LCD pot-bar columns ---- */
+.knobs { position: absolute; left: 0; right: 0; top: 590px; height: 104px; }
+.knob-wrap { position: absolute; width: 120px; text-align: center; top: 0; margin-left: -60px; }
+.knob-wrap[data-pot="0"] { left: calc(var(--lcd-left) + var(--bezel-pad) + (var(--lcd-w) - 2 * var(--bezel-pad)) / 6); }
+.knob-wrap[data-pot="1"] { left: calc(var(--lcd-left) + var(--lcd-w) / 2); }
+.knob-wrap[data-pot="2"] { left: calc(var(--lcd-left) + var(--lcd-w) - var(--bezel-pad) - (var(--lcd-w) - 2 * var(--bezel-pad)) / 6); }
+.knob { position: relative; width: 76px; height: 76px; margin: 0 auto; border-radius: 50%; cursor: ns-resize;
+  box-shadow: 0 8px 12px rgba(0,0,0,.4), inset 0 2px 2px rgba(255,255,255,.5), inset 0 -4px 6px rgba(0,0,0,.35); }
+.knob .ptr { position: absolute; left: 50%; top: 6px; width: 4px; height: 24px; margin-left: -2px; border-radius: 2px; background: #222; transform-origin: 2px 32px; }
+.k-cream { background: radial-gradient(circle at 35% 30%, #fbf8ee, #e3dcc8 55%, #bdb39b 100%); }
+.k-orange { background: radial-gradient(circle at 35% 30%, #ff9a52, #f26a1b 55%, #b8460a 100%); }
+.k-orange .ptr { background: #fff; }
+.k-black { background: radial-gradient(circle at 35% 30%, #555, #262628 55%, #0c0c0d 100%); }
+.k-black .ptr { background: #eee; }
+.knum { margin-top: 7px; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: #4a4a4c; font-family: Menlo, monospace; }
+
+/* ---- footswitches ---- */
+.footswitches { position: absolute; left: 0; right: 0; bottom: 8px; height: 92px; }
+.fs { position: absolute; width: 120px; text-align: center; cursor: pointer; user-select: none; margin-left: -60px; }
+#fsPrev { left: calc(var(--lcd-left) + var(--bezel-pad) + (var(--lcd-w) - 2 * var(--bezel-pad)) / 6); }
+#fsBypass { left: calc(var(--lcd-left) + var(--lcd-w) / 2); }
+#fsNext { left: calc(var(--lcd-left) + var(--lcd-w) - var(--bezel-pad) - (var(--lcd-w) - 2 * var(--bezel-pad)) / 6); }
+.fs-nut { width: 58px; height: 12px; margin: 14px auto 0; border-radius: 3px;
+  background: repeating-linear-gradient(90deg, #b5b5b8 0 3px, #8d8d91 3px 5px); }
+.fs-cap { width: 44px; height: 34px; margin: -4px auto 0; border-radius: 50% / 30%;
+  background: radial-gradient(ellipse at 40% 25%, #fafafa, #c9c9cc 45%, #7d7d82 100%);
+  box-shadow: 0 5px 8px rgba(0,0,0,.45), inset 0 -3px 5px rgba(0,0,0,.3); position: relative; top: -8px; }
+.fs:active .fs-cap, .fs.pressed .fs-cap { top: -5px; box-shadow: 0 2px 3px rgba(0,0,0,.45); }
+.fs-lbl { font-size: 11px; font-weight: 800; letter-spacing: 1px; color: #333; margin-top: -4px; }
+.fs-led { width: 10px; height: 10px; border-radius: 50%; margin: 3px auto 0; background: #3a0d0d; box-shadow: inset 0 1px 2px #000; }
+.fs-led.on { background: #ff3b1f; box-shadow: 0 0 10px #ff3b1f; }
+
+/* ---------------- monitor ---------------- */
+.monitor { width: 330px; display: flex; flex-direction: column; gap: 12px; }
+.monitor h2 { margin: 0; font-size: 16px; letter-spacing: .5px; }
+.mon-card { background: rgba(20,20,22,.75); border: 1px solid #3b3833; border-radius: 12px; padding: 12px 14px; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.mon-title { font-size: 13px; font-weight: 700; letter-spacing: 1px; margin-bottom: 6px; }
+.mon-title small { font-weight: 400; opacity: .6; letter-spacing: 0; margin-left: 4px; }
+.mon-note { font-size: 56px; font-weight: 800; text-align: center; color: #7dff9a; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.mon-cents-track { position: relative; height: 12px; background: #111; border-radius: 6px; margin: 8px 0; overflow: hidden; }
+.mon-center { position: absolute; left: 50%; top: 0; width: 2px; height: 100%; background: #666; }
+.mon-cents-needle { position: absolute; top: 0; width: 6px; height: 100%; margin-left: -3px; left: 50%; background: #7dff9a; border-radius: 3px; transition: left .08s linear; }
+.mon-row { display: flex; justify-content: space-between; font-size: 13px; gap: 8px; font-variant-numeric: tabular-nums; }
+.meter { position: relative; height: 16px; background: #0c0c0c; border-radius: 4px; overflow: hidden; }
+.meter-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0%; background: linear-gradient(90deg, #19d24b 0 62%, #ffd400 62% 87%, #ff2a1a 87% 100%); transition: width .05s linear; }
+.meter-peak { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; left: 0; }
+.meter-scale { display: flex; justify-content: space-between; font-size: 10px; opacity: .6; margin-top: 2px; }
+.clip { color: #551111; font-weight: 800; }
+.clip.on { color: #ff2a1a; text-shadow: 0 0 6px #ff2a1a; }
+.mini-leds { display: flex; gap: 8px; margin-top: 6px; }
+.mini-leds .led { width: 16px; height: 16px; }
+.keys { font-size: 12px; line-height: 1.7; opacity: .9; }
+kbd { background: #333; border: 1px solid #555; border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-size: 11px; }
+#toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: #111; color: #fff; padding: 10px 16px; border-radius: 8px; opacity: 0; transition: opacity .3s; pointer-events: none; border: 1px solid #444; }
+#toast.show { opacity: 1; }

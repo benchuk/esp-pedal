@@ -1,0 +1,285 @@
+{
+  "revision": "Rev 2.0",
+  "outer_mm": [
+    158.0,
+    122.0,
+    38.0
+  ],
+  "enc_y_min": -71.8,
+  "enc_y_max": 50.2,
+  "enc_y_ctr": -10.799999999999997,
+  "z_stack": {
+    "lid_top": 3.0,
+    "pcb_bot": 13.4,
+    "pcb_top": 15.0,
+    "j1_top": 26.0,
+    "lcd_bot": 28.5,
+    "lcd_glass_top": 33.8,
+    "ceil": 34.0,
+    "top": 38.0
+  },
+  "clearances_mm": {
+    "lcd_over_pcb": 13.5,
+    "lcd_over_j1": 2.5,
+    "lipo_under_pcb": 10.4
+  },
+  "coords_cad": {
+    "mount_holes": [
+      [
+        -65.0,
+        41.0
+      ],
+      [
+        65.0,
+        41.0
+      ],
+      [
+        -65.0,
+        -41.0
+      ],
+      [
+        65.0,
+        -41.0
+      ]
+    ],
+    "pots": [
+      [
+        -34.0,
+        -24.0
+      ],
+      [
+        -6.0,
+        -24.0
+      ],
+      [
+        22.0,
+        -24.0
+      ]
+    ],
+    "leds": [
+      [
+        -46.25,
+        26.0
+      ],
+      [
+        -42.75,
+        26.0
+      ],
+      [
+        -39.25,
+        26.0
+      ],
+      [
+        -35.75,
+        26.0
+      ],
+      [
+        -32.25,
+        26.0
+      ],
+      [
+        -28.75,
+        26.0
+      ],
+      [
+        -25.25,
+        26.0
+      ],
+      [
+        -21.75,
+        26.0
+      ],
+      [
+        -18.25,
+        26.0
+      ],
+      [
+        -14.75,
+        26.0
+      ],
+      [
+        -11.25,
+        26.0
+      ],
+      [
+        -7.75,
+        26.0
+      ],
+      [
+        -4.25,
+        26.0
+      ],
+      [
+        -0.75,
+        26.0
+      ],
+      [
+        2.75,
+        26.0
+      ],
+      [
+        6.25,
+        26.0
+      ],
+      [
+        9.75,
+        26.0
+      ],
+      [
+        13.25,
+        26.0
+      ],
+      [
+        16.75,
+        26.0
+      ],
+      [
+        20.25,
+        26.0
+      ],
+      [
+        23.75,
+        26.0
+      ],
+      [
+        27.25,
+        26.0
+      ],
+      [
+        30.75,
+        26.0
+      ],
+      [
+        34.25,
+        26.0
+      ]
+    ],
+    "led_center": [
+      -6.0,
+      26.0
+    ],
+    "led_span_w": 84.0,
+    "btn_sw3": [
+      42.5,
+      26.0
+    ],
+    "footswitches": [
+      [
+        -42.0,
+        -57.0
+      ],
+      [
+        -6.0,
+        -57.0
+      ],
+      [
+        30.0,
+        -57.0
+      ]
+    ],
+    "lcd_center": [
+      -6.0,
+      6.5
+    ],
+    "lcd_mod_size": [
+      96.0,
+      30.0
+    ],
+    "lcd_win_size": [
+      84.0,
+      22.6
+    ],
+    "io_x": {
+      "out": -54.0,
+      "in": -38.0,
+      "9v": 14.0,
+      "usbc": 36.0
+    },
+    "lid_bosses": [
+      [
+        -73.5,
+        43.5
+      ],
+      [
+        73.5,
+        43.5
+      ],
+      [
+        -73.5,
+        -64.5
+      ],
+      [
+        73.5,
+        -64.5
+      ]
+    ]
+  },
+  "stls": [
+    {
+      "file": "top_shell.stl",
+      "watertight": true,
+      "is_volume": true,
+      "faces": 56054,
+      "vertices": 28003,
+      "bbox_mm": [
+        158.0,
+        122.0,
+        35.0
+      ],
+      "volume_cm3": 137.57
+    },
+    {
+      "file": "bottom_lid.stl",
+      "watertight": true,
+      "is_volume": true,
+      "faces": 53262,
+      "vertices": 26625,
+      "bbox_mm": [
+        158.0,
+        122.0,
+        11.0
+      ],
+      "volume_cm3": 60.8
+    },
+    {
+      "file": "led_diffuser.stl",
+      "watertight": true,
+      "is_volume": true,
+      "faces": 13724,
+      "vertices": 6864,
+      "bbox_mm": [
+        88.0,
+        5.8,
+        20.5
+      ],
+      "volume_cm3": 4.51
+    },
+    {
+      "file": "btn_led_mode_cap.stl",
+      "watertight": true,
+      "is_volume": true,
+      "faces": 2516,
+      "vertices": 1260,
+      "bbox_mm": [
+        10.6,
+        10.6,
+        20.0
+      ],
+      "volume_cm3": 0.6
+    },
+    {
+      "file": "knob_fluted.stl",
+      "watertight": true,
+      "is_volume": true,
+      "faces": 4040,
+      "vertices": 2022,
+      "bbox_mm": [
+        15.0,
+        15.0,
+        14.0
+      ],
+      "volume_cm3": 2.12
+    }
+  ],
+  "step_file": "/workspace/esp-pedal/enclosure/step/esp-pedal-enclosure.step"
+}

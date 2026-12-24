@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>esp-pedal Simulator</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand"><span class="logo">2bit</span> esp-pedal <span class="sub">Desktop Simulator · C11 DSP engine · 48 kHz · programmable LCD apps</span></div>
+    <div class="transport">
+      <button id="btnPlay" class="tb primary">▶ Play</button>
+      <button id="btnStop" class="tb">■ Stop</button>
+      <label class="tb file">Load WAV…<input id="fileInput" type="file" accept=".wav,audio/wav" hidden></label>
+      <select id="sampleSel" class="tb"></select>
+      <label class="tb chk"><input id="loopChk" type="checkbox" checked> Loop</label>
+      <button id="btnExport" class="tb">⤓ Export Processed WAV</button>
+      <span id="volWrap" class="tb">Vol <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8"></span>
+    </div>
+  </header>
+
+  <div class="drop" id="dropHint">Drop a WAV file anywhere to load it</div>
+
+  <div class="stage">
+    <!-- Front panel, top to bottom: LED strip + LED MODE | LCD | 3 knobs | 3 footswitches.
+         The chassis only carries STATIC silkscreen; all dynamic labels live on the LCD. -->
+    <div class="pedal" id="pedal">
+      <div class="jack out"><span>OUT</span></div>
+      <div class="jack in"><span>IN</span></div>
+      <div class="jack dc"><span>9V</span></div>
+      <div class="jack usb"><span>USB-C</span></div>
+
+      <div class="silk brand-silk">ESP-PEDAL</div>
+      <div class="silk brand-sub">2BIT · OPEN DSP</div>
+
+      <!-- rigid 8-segment square LED strip, same width as the LCD bezel -->
+      <div class="ledstick" id="ledbar" title="8-segment square RGB LED strip (WS2812B/SK6812 stick)"></div>
+
+      <!-- physical tactile LED MODE button (static silkscreen) -->
+      <button class="ledmode" id="btnLedMode" title="BTN_LED_MODE (SW3): toggles the LED strip between LEVEL and TUNER (key L)">
+        <span class="cap"><span class="cap-top"></span></span>
+        <span class="lbl">LED MODE</span>
+        <span class="sub">LVL / TUN</span>
+      </button>
+
+      <div class="screen-bezel">
+        <canvas id="lcd" width="960" height="720"></canvas>
+      </div>
+
+      <!-- 3 physical knobs directly below the LCD, aligned with the 3 LCD pot-bar columns -->
+      <div class="knobs">
+        <div class="knob-wrap" data-pot="0"><div class="knob k-cream" id="knob0"><div class="ptr"></div></div><div class="knum">1</div></div>
+        <div class="knob-wrap" data-pot="1"><div class="knob k-orange" id="knob1"><div class="ptr"></div></div><div class="knum">2</div></div>
+        <div class="knob-wrap" data-pot="2"><div class="knob k-black" id="knob2"><div class="ptr"></div></div><div class="knum">3</div></div>
+      </div>
+
+      <div class="footswitches">
+        <div class="fs" id="fsPrev"><div class="fs-nut"></div><div class="fs-cap"></div><div class="fs-lbl">◀ PREV</div></div>
+        <div class="fs" id="fsBypass"><div class="fs-nut"></div><div class="fs-cap"></div><div class="fs-lbl">TRUE BYPASS</div><div class="fs-led" id="bypassLed"></div></div>
+        <div class="fs" id="fsNext"><div class="fs-nut"></div><div class="fs-cap"></div><div class="fs-lbl">NEXT ▶</div></div>
+      </div>
+    </div>
+
+    <aside class="monitor">
+      <h2>Live Parallel Monitor</h2>
+      <div class="mon-card tuner">
+        <div class="mon-title">TUNER <small>pre-FX · dry input · always on</small></div>
+        <div class="mon-note" id="mNote">--</div>
+        <div class="mon-cents-track"><div class="mon-cents-needle" id="mNeedle"></div><div class="mon-center"></div></div>
+        <div class="mon-row"><span id="mHz">-- Hz</span><span id="mCents">-- cents</span></div>
+      </div>
+      <div class="mon-card level">
+        <div class="mon-title">LEVEL <small>post-FX · output after all effects</small></div>
+        <div class="meter"><div class="meter-fill" id="mRms"></div><div class="meter-peak" id="mPeak"></div></div>
+        <div class="meter-scale"><span>-48</span><span>-36</span><span>-24</span><span>-12</span><span>0 dBFS</span></div>
+        <div class="mon-row"><span>RMS <b id="mRmsTxt">-∞</b> dBFS</span><span>Peak <b id="mPeakTxt">-∞</b> dBFS</span><span class="clip" id="mClip">CLIP</span></div>
+      </div>
+      <div class="mon-card ledinfo">
+        <div class="mon-title">LED STRIP shows: <b id="ledShows">LEVEL</b> <small>(LED MODE button)</small></div>
+        <div class="mini-leds" id="miniLeds"></div>
+      </div>
+      <div class="mon-card pots">
+        <div class="mon-title">KNOBS <small>labels shown on the LCD pot bar</small></div>
+        <div class="mon-row" id="monPots"><span id="mp0">1</span><span id="mp1">2</span><span id="mp2">3</span></div>
+      </div>
+      <div class="mon-card info">
+        <div class="mon-row"><span>Source</span><b id="srcName">-</b></div>
+        <div class="mon-row"><span>Position</span><b id="posTxt">0.00 / 0.00 s</b></div>
+        <div class="mon-row"><span>DSP load</span><b id="cpuTxt">-</b></div>
+        <div class="mon-row"><span>NaN/Inf</span><b id="nanTxt">0</b></div>
+        <div class="mon-row"><span>Engine</span><b id="verTxt">-</b></div>
+      </div>
+      <div class="mon-card keys">
+        <div class="mon-title">Keyboard</div>
+        <div><kbd>Space</kbd> play/pause · <kbd>B</kbd> bypass · <kbd>←</kbd>/<kbd>→</kbd> prev/next effect · <kbd>L</kbd> LED mode</div>
+        <div>Knobs: drag up/down or scroll · double-click = 50 %</div>
+      </div>
+    </aside>
+  </div>
+  <div id="toast"></div>
+</div>
+<script src="/web/lcd_screens.js"></script>
+<script src="/web/app.js"></script>
+</body>
+</html>
