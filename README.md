@@ -76,6 +76,8 @@ alone with the SOLO button.
 | `firmware/mac_sim/` | Browser-based simulator, engine, tests and audio samples |
 | `docs/` | Design notes for each step of the project |
 | `media/` | Renders, PCB plots, SPICE plots and simulator screenshots |
+| `.cursor/skills/esp-pedal-effect/` | AI agent skill and C11 template for building new effect apps |
+| `AGENTS.md` | Cross-tool AI coding agent entry point |
 
 ## Build the native simulator
 
@@ -105,6 +107,17 @@ On macOS, `firmware/native_sim/run_mac.sh` builds and launches the simulator
 - Bottom bars: drag to change the three parameters, or turn the encoders below.
 - `VOICE` loops speech clips for testing the voice effect. `LIVE IN` uses a live
   audio input (guitar interface or microphone).
+
+## Developing new effects with AI
+
+The repository ships a ready-to-use AI agent skill at
+[`.cursor/skills/esp-pedal-effect/SKILL.md`](.cursor/skills/esp-pedal-effect/SKILL.md)
+(plus a compilable C11 starter template at
+[`effect-template.c`](.cursor/skills/esp-pedal-effect/effect-template.c) and
+[`AGENTS.md`](AGENTS.md) for cross-tool discovery). Point Cursor, Claude Code,
+Codex, or another AI coding assistant at the repo and ask it to build a new
+effect — it covers the real-time C11 SDK, Multi-FX chain registration, custom
+640×106 panoramic LCD visualization, and headless self-test verification.
 
 ## Audio samples
 
