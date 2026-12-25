@@ -3,9 +3,10 @@
 Open-source, low-cost digital guitar multi-effects pedal built around the ESP32-S3,
 by [2BitOrNot2Bit](https://2bitornot2bit.com).
 
-Blog post: [Designing a DIY Multi-FX Guitar Pedal on ESP32-S3](https://2bitornot2bit.com/blog/esp-pedal-open-source-esp32-s3-guitar-effects-pedal/)
+- Blog post: [Designing a DIY Multi-FX Guitar Pedal on ESP32-S3](https://2bitornot2bit.com/blog/esp-pedal-open-source-esp32-s3-guitar-effects-pedal/)
+- YouTube walkthrough: [Designing a DIY Multi-FX Guitar Pedal on ESP32-S3](https://youtu.be/58zi7oZO4vc)
 
-![Native simulator](media/simulator/mac_front.png)
+![esp-pedal native simulator](media/simulator/mac_front.png)
 
 ## Features
 
@@ -22,6 +23,35 @@ Blog post: [Designing a DIY Multi-FX Guitar Pedal on ESP32-S3](https://2bitornot
 - 3D-printable stompbox enclosure.
 - 17 real-time DSP effects written in portable C11, shared by the firmware and the
   desktop simulator.
+
+## Gallery
+
+### Simulator
+
+| All effect screens | Multi-FX Chain Rack |
+|:---:|:---:|
+| ![All panoramic DSP effect screens](media/simulator/mac_grid.png) | ![Multi-FX Chain Rack and live routing editor](media/simulator/editor.png) |
+| All custom panoramic DSP effect screens | Multi-FX Chain Rack and live routing editor |
+
+### Hardware — Rev 2.0 4-layer PCB
+
+| Top | Bottom |
+|:---:|:---:|
+| ![Rev 2.0 PCB top](media/pcb/pcb_top.png) | ![Rev 2.0 PCB bottom](media/pcb/pcb_bottom.png) |
+| Top side | Bottom side |
+
+### Schematic
+
+![Top-level system schematic](media/schematic/sheet-1.png)
+
+Top-level system schematic: power, MCU, codec, analog front end, and UI controls.
+
+### Analog front-end simulations (ngspice)
+
+| Frequency response | Input impedance |
+|:---:|:---:|
+| ![AFE frequency response](media/afe_frequency_response.png) | ![AFE input impedance](media/afe_input_impedance.png) |
+| Loop, input-stage and output-stage gain vs frequency | Input impedance vs frequency |
 
 ## Effects
 
