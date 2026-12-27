@@ -9,32 +9,36 @@ lcd = {
     '6':'LCD_D0', '7':'LCD_D1', '8':'LCD_D2', '9':'LCD_D3', '10':'LCD_LED_K',
     '11':'I2C_SDA', '12':'I2C_SCL', '13':'TOUCH_INT', '14':'3V3_D'
 }
-W.place(L['J14'], 'J7', 'LCD/Touch 3.49in QSPI', 40, 65, lcd, footprint='Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical', ref_at=(34, 42, 0), val_at=(34, 90, 0), populate='DNP (off-board module)')
+W.place(L['J14'], 'J7', 'LCD/Touch 3.49in QSPI (1x14F)', 40, 65, lcd, footprint='Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Vertical', lcsc='C2905420', ref_at=(34, 42, 0), val_at=(34, 90, 0), populate='Yes (THT)')
 W.text('Backlight low-side PWM switch (GPIO21)', 70, 30, 1.8, True)
 R(W, 'R70', '100R', 75, 45, 'LCD_BL', 'BL_G', LCSC['100R'])
 W.place(L['NMOS'], 'Q27', 'AO3400A', 90, 52, {'1':'BL_G', '3':'LCD_LED_K', '2':'GND'}, footprint=FP['SOT23'], lcsc='C20917', ref_at=(95, 48, 0), val_at=(95, 51, 0))
 R(W, 'R71', '100k', 75, 60, 'BL_G', 'GND', LCSC['100k'])
 
 # 3x EC11E endless rotary encoders with push-button (A/B -> ESP32-S3 PCNT, SW -> U13 TCA9555)
-W.text('3x EC11E endless rotary encoders w/ push switch (A/B -> ESP32-S3 PCNT, SW -> U13 TCA9555; 10k pull-up + 100n debounce)', 115, 30, 1.8, True)
+W.text('3x EC11E endless rotary encoders w/ push switch (A/B -> ESP32-S3 PCNT, SW -> U13 TCA9555; 10k pull-up + 1k series + 10n debounce)', 115, 30, 1.8, True)
 for i in range(3):
     idx = i + 1
     x = 125 + i * 52
     na, nb, nsw = f'ENC{idx}_A', f'ENC{idx}_B', f'ENC{idx}_SW'
+    na_s, nb_s, nsw_s = f'ENC{idx}_A_SW', f'ENC{idx}_B_SW', f'ENC{idx}_SW_IN'
     W.place(
         L['ENC'], f'ENC{idx}', 'EC11E153440D', x, 54,
-        {'A': na, 'B': nb, 'C': 'GND', 'S1': nsw, 'S2': 'GND', 'MP': 'GND'},
+        {'A': na_s, 'B': nb_s, 'C': 'GND', 'S1': nsw_s, 'S2': 'GND', 'MP': 'GND'},
         footprint='Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm',
         ref_at=(x+6, 44, 0), val_at=(x+6, 65, 0),
         populate='Yes (THT)', lcsc='C370992'
     )
-    # 10k pull-ups & 100n debounce caps on A, B, SW
-    R(W, f'R{83 + i*3}', '10k', x+18, 44, '3V3_D', na,  LCSC['10k'])
-    R(W, f'R{84 + i*3}', '10k', x+28, 44, '3V3_D', nb,  LCSC['10k'])
-    R(W, f'R{85 + i*3}', '10k', x+38, 44, '3V3_D', nsw, LCSC['10k'])
-    C(W, f'C{51 + i}',   '100n', x+18, 66, na,  'GND', LCSC['100n'])
-    C(W, f'C{73 + i}',   '100n', x+28, 66, nb,  'GND', LCSC['100n'])
-    C(W, f'C{76 + i}',   '100n', x+38, 66, nsw, 'GND', LCSC['100n'])
+    # 10k pull-ups at contacts, 1k series current-limit resistors, 10nF debounce caps at MCU/U13
+    R(W, f'R{83 + i*3}', '10k', x+16, 42, '3V3_D', na_s,  LCSC['10k'])
+    R(W, f'R{84 + i*3}', '10k', x+26, 42, '3V3_D', nb_s,  LCSC['10k'])
+    R(W, f'R{85 + i*3}', '10k', x+36, 42, '3V3_D', nsw_s, LCSC['10k'])
+    R(W, f'R{93 + i*3}', '1k',  x+16, 54, na_s,  na,  LCSC['1k'])
+    R(W, f'R{94 + i*3}', '1k',  x+26, 54, nb_s,  nb,  LCSC['1k'])
+    R(W, f'R{95 + i*3}', '1k',  x+36, 54, nsw_s, nsw, LCSC['1k'])
+    C(W, f'C{51 + i}',   '10n', x+16, 68, na,  'GND', LCSC['10n'])
+    C(W, f'C{73 + i}',   '10n', x+26, 68, nb,  'GND', LCSC['10n'])
+    C(W, f'C{76 + i}',   '10n', x+36, 68, nsw, 'GND', LCSC['10n'])
 
 # U13: TCA9555PWR 16-bit I2C GPIO expander (addr 0x20, ~INT -> GPIO48 EXP_INT)
 W.text('U13 TCA9555PWR 16-bit I2C GPIO expander (addr 0x20) for footswitches, SW_LED_MODE, and ENC1..3 push switches', 290, 30, 1.8, True)
@@ -57,14 +61,14 @@ def button(jref, jval, swref, swval, net_conn, net_gpio, x, y, refs, esd, offboa
     if swref:
         W.place(L['SW'], swref, swval, x, y, {'1':net_conn, '2':'GND'}, footprint='Button_Switch_SMD:SW_SPST_TL3342', lcsc='C318884', ref_at=(x, y-6, 0), val_at=(x, y+6, 0))
     else:
-        W.place(L['J2'], jref, jval, x, y, {'1':net_conn, '2':'GND'}, footprint='Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical', ref_at=(x-5, y-7, 0), val_at=(x-5, y+8, 0), populate='DNP (off-board)')
+        W.place(L['J2'], jref, jval, x, y, {'1':net_conn, '2':'GND'}, footprint='Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical', lcsc='C158012', ref_at=(x-5, y-7, 0), val_at=(x-5, y+8, 0), populate='Yes (THT)')
     R(W, rj_pu, '10k', x+15, y-6, '3V3_D', net_conn, LCSC['10k'])
     R(W, rj_s, '1k', x+25, y, net_conn, net_gpio, LCSC['1k'], rot=90)
     C(W, cj, '100n', x+35, y+6, net_gpio, 'GND', LCSC['100n'])
     W.place(L['DZ'], dj, 'PESD3V3S1BA', x+8, y+10, {'1':net_conn, '2':'GND'}, rot=90, footprint='Diode_SMD:D_SOD-323', lcsc='C7472904', ref_at=(x+11, y+8, 0), val_at=(x+11, y+12, 0))
-button('J8', 'FS_BYPASS hdr', None, None, 'FS_BYP_SW', 'FS_BYPASS', 30, 125, ('R72','R73','C54','D5'), None)
-button('J9', 'FS_LEFT hdr', None, None, 'FS_LEFT_SW', 'FS_LEFT', 80, 125, ('R74','R75','C55','D6'), None)
-button('J10', 'FS_RIGHT hdr', None, None, 'FS_RIGHT_SW', 'FS_RIGHT', 130, 125, ('R76','R77','C56','D7'), None)
+button('J8', 'JST-XH 2P FS_BYPASS', None, None, 'FS_BYP_SW', 'FS_BYPASS', 30, 125, ('R72','R73','C54','D5'), None)
+button('J9', 'JST-XH 2P FS_LEFT', None, None, 'FS_LEFT_SW', 'FS_LEFT', 80, 125, ('R74','R75','C55','D6'), None)
+button('J10', 'JST-XH 2P FS_RIGHT', None, None, 'FS_RIGHT_SW', 'FS_RIGHT', 130, 125, ('R76','R77','C56','D7'), None)
 button(None, None, 'SW3', 'SW_LED_MODE', 'BTN_LED_SW', 'BTN_LED_MODE', 180, 125, ('R78','R79','C57','D8'), None)
 
 # 24x WS2812B-2020 slim RGB LED meter bar (84.0 mm span, 3.50 mm pitch)

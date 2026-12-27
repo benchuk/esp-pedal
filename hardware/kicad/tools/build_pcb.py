@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rev 2.0: Build 4-layer KiCad 9 PCB for esp-pedal (140 x 92 mm, panoramic layout).
+Rev 2.2: Build 4-layer KiCad 9 PCB for esp-pedal (140 x 92 mm, panoramic layout).
 - 3.49" 640x172 AXS15231B QSPI touch LCD (96 x 30 mm bezel, 84 x 22.6 mm active window)
 - 24x WS2812B-2020 slim RGB LED bar (84.0 mm span, 3.50 mm pitch) ABOVE the LCD
 - Dedicated SW_LED_MODE tactile button (SW3) right beside the LED bar (clear of bezel)
@@ -191,17 +191,25 @@ def main():
     nc_default.SetViaDiameter(mm(0.60))
     nc_default.SetViaDrill(mm(0.30))
 
+    nc_power = pcbnew.NETCLASS("Power")
+    nc_power.SetClearance(mm(0.14))
+    nc_power.SetTrackWidth(mm(0.55))
+    nc_power.SetViaDiameter(mm(0.60))
+    nc_power.SetViaDrill(mm(0.30))
+    ds.m_NetSettings.SetNetclass("Power", nc_power)
+
+    POWER_NETS = {"SYS", "V5_BUCK", "VBUS", "CHG_IN", "VBAT", "V9_JACK", "V9_RP", "V9_PROT", "V9_OR", "BUCK_SW", "LED_SW", "BST_SW", "BATT_NEG", "SYS_3V3A_IN"}
     net_objs = {}
     for nname, ndata in sorted(nets.items(), key=lambda kv: kv[1]["code"]):
         ni = pcbnew.NETINFO_ITEM(board, nname)
+        if nname in POWER_NETS:
+            ni.SetNetClass(nc_power)
         board.Add(ni)
         net_objs[nname] = ni
 
     pin_to_net = {}
     for nname, ndata in nets.items():
         for ref, pin in ndata["nodes"]:
-            if ref == "J1" and pin == "4":
-                pin = "1"
             pin_to_net[(ref, pin)] = nname
 
     add_board_outline(board)
@@ -221,8 +229,8 @@ def main():
         "H4": (135.0, 87.0, 0),
 
         # Top edge I/O
-        "J6": (16.0, 7.0, 90),      # OUT 1/4" jack header
-        "J5": (32.0, 7.0, 90),      # IN 1/4" jack header
+        "J6": (14.75, 7.5, 0),      # OUT 1/4" jack JST-XH 2P (centered x=16)
+        "J5": (30.75, 7.5, 0),      # IN 1/4" jack JST-XH 2P (centered x=32)
         "J1": (84.0, 14.3, -90),    # 9V DC center-neg barrel jack (opening y=0.3)
         "J2": (106.0, 4.3, 180),    # USB-C receptacle (opening y=0.6)
 
@@ -243,9 +251,9 @@ def main():
         "U13":  (115.5, 62.5, 0),
 
         # Bottom edge: 3x stompbox footswitch headers
-        "J9":  (29.27, 85.0, 90),   # FS_LEFT centered at x=28.0
-        "J8":  (65.27, 85.0, 90),   # FS_BYPASS centered at x=64.0
-        "J10": (101.27, 85.0, 90),  # FS_RIGHT centered at x=100.0
+        "J9":  (29.25, 85.5, 180),  # FS_LEFT JST-XH 2P centered at x=28.0
+        "J8":  (65.25, 85.5, 180),  # FS_BYPASS JST-XH 2P centered at x=64.0
+        "J10": (101.25, 85.5, 180), # FS_RIGHT JST-XH 2P centered at x=100.0
 
         # Analog Audio Zone (Left: x=6..52, y=25..56, under LCD standoff clearance)
         "K1":  (18.0, 31.0, 0),     # HFD4/5-LSR True Bypass relay
@@ -254,7 +262,6 @@ def main():
 
         # Power Zone (Center: x=54..112, y=25..54, under LCD standoff clearance)
         "D1":  (70.0, 9.0, 0),      # SMBJ12A TVS near 9V jack
-        "L1":  (68.0, 29.0, 0),     # 10uH 9V filter inductor
         "U1":  (58.0, 32.0, 0),     # TPS562201 9V->5V buck
         "L2":  (58.0, 39.0, 0),     # 4.7uH buck inductor
         "U5":  (70.0, 37.0, 0),     # TLV61046A 9V boost
@@ -267,7 +274,7 @@ def main():
         "U9":  (106.0, 12.0, 0),    # USBLC6 USB-C ESD below J2
         "U4":  (82.0, 36.0, 0),     # AP2112K-3.3 digital LDO
         "U7":  (82.0, 45.5, 0),     # TPS61023 5V LED boost
-        "L4":  (90.0, 45.5, 0),     # 2.2uH LED boost inductor
+        "L4":  (88.5, 45.5, 180),   # 2.2uH LED boost inductor (pad 2 LED_SW facing U7)
 
         # Digital / MCU Zone (Right: x=114..140)
         "U8":  (126.5, 48.0, -90),  # ESP32-S3-WROOM-1, antenna at x=133.25..140.0
@@ -290,6 +297,7 @@ def main():
         fp = pcbnew.FootprintLoad(os.path.join(FP_ROOT, f"{lib}.pretty"), name)
         if fp is None:
             raise RuntimeError(f"Failed to load footprint {c['footprint']} for {ref}")
+        fp.SetFPID(pcbnew.LIB_ID(lib, name))
         fp.SetReference(ref)
         fp.SetValue(c["value"])
         fp.Reference().SetTextSize(pcbnew.VECTOR2I(mm(0.80), mm(0.80)))
@@ -456,7 +464,7 @@ def main():
     )
 
     # Front-panel silkscreen & Fab annotations
-    add_silk_text(board, "esp-pedal Rev 2.1  |  4-Layer 140x92mm  |  2bitornot2bit.com", 70.0, 90.2, size=1.0, thickness=0.15)
+    add_silk_text(board, "esp-pedal Rev 2.2  |  4-Layer 140x92mm  |  2bitornot2bit.com", 70.0, 90.2, size=1.0, thickness=0.15)
     add_silk_text(board, "OUT 1/4\"", 16.0, 2.2, size=1.0)
     add_silk_text(board, "IN 1/4\"", 32.0, 2.2, size=1.0)
     add_silk_text(board, "9V DC (-)", 84.0, 2.2, size=1.0)

@@ -29,7 +29,7 @@ for n in range(2, 17):
     except Exception as e: print('no conn', n)
 
 # custom symbols
-L['DCJ'] = custom_symbol('esp-pedal', 'DC-005-A200', [('4','CENTER','passive','L'), ('3','SLEEVE','passive','L'), ('2','SW','passive','L')], 12.7, 10.16, ref='J', value='DC-005-A200')
+L['DCJ'] = custom_symbol('esp-pedal', 'PJ-002A', [('1','CENTER','passive','L'), ('2','SLEEVE','passive','L'), ('3','SW','passive','L')], 12.7, 10.16, ref='J', value='PJ-002A')
 L['FS8205'] = custom_symbol('esp-pedal', 'FS8205A', [('4','G1','input','L'), ('2','S1','passive','L'), ('3','S1','passive','L'), ('5','G2','input','R'), ('6','S2','passive','R'), ('7','S2','passive','R'), ('1','D12','passive','T'), ('8','D12','passive','B')], 15.24, 10.16, ref='Q')
 L['TPS61023'] = custom_symbol('esp-pedal', 'TPS61023', [('3','VIN','power_in','L'), ('2','EN','input','L'), ('6','VOUT','power_out','R'), ('5','SW','passive','R'), ('1','FB','input','R'), ('4','GND','power_in','B')], 15.24, 10.16, ref='U')
 L['HFD4'] = custom_symbol('esp-pedal', 'HFD4-5-LSR', [('1','COIL+','passive','L'), ('8','COIL-','passive','L'), ('3','P1_COM','passive','R'), ('2','P1_RST','passive','R'), ('4','P1_SET','passive','R'), ('6','P2_COM','passive','R'), ('7','P2_RST','passive','R'), ('5','P2_SET','passive','R')], 20.32, 20.32, ref='K')
@@ -62,19 +62,18 @@ LCSC = {
  '100n':'C14663','10u25':'C15850','1u':'C15849','22u25':'C45783','4u7':'C1779','47u10':'C22036','10uTant':'C7171','1nC0G':'C1588',
  '10k':'C25804','100k':'C25803','1k':'C21190','100R':'C22775','5k1':'C23186','4k7':'C23162','1k62':'C2933153',
  '56k2':'C2930117','1M2':'C2930140','750k':'C2907065','470k':'C114622','47k':'C25819','22k':'C22356459','2k2':'C4190',
- '3k3':'C22978','8k2':'C25981','330R':'C23138',
+ '3k3':'C22978','8k2':'C25981','330R':'C23138','15R':'C22810','1k8':'C4177','10n':'C1589','SS34':'C8678',
 }
 # ---- Block A: 9V input protection ----
 P.text('A. 9V DC input (center-negative): reverse-polarity P-FET, TVS, ferrite + pi filter', 20, 30, 2.0, True)
-P.place(L['DCJ'], 'J1', 'DC-005-A200 9V center-neg', 35, 50, {'4':'GND', '3':'V9_JACK', '2':'NC'}, footprint='Connector_BarrelJack:BarrelJack_Horizontal', lcsc='C720557', ref_at=(35, 40, 0), val_at=(35, 60, 0), populate='Yes (THT)')
+P.place(L['DCJ'], 'J1', 'PJ-002A 9V center-neg', 35, 50, {'1':'GND', '2':'V9_JACK', '3':'NC'}, footprint='Connector_BarrelJack:BarrelJack_Horizontal', lcsc='C3096082', ref_at=(35, 40, 0), val_at=(35, 60, 0), populate='Yes (THT)')
 # reverse protection: drain = V9_JACK (sleeve +), source = V9_RP, gate = GND
 P.place(L['PMOS'], 'Q1', 'AO3401A', 65, 50, {'1':'GND', '3':'V9_JACK', '2':'V9_RP'}, footprint=FP['SOT23'], lcsc='C15127', ref_at=(70, 46, 0), val_at=(70, 49, 0))
 P.place(L['DZ'], 'D1', 'SMBJ12A', 85, 55, {'1':'V9_RP', '2':'GND'}, rot=90, footprint='Diode_SMD:D_SMB', lcsc='C726821', ref_at=(88, 53, 0), val_at=(88, 57, 0))
 C(P, 'C1', '10u/25V', 95, 55, 'V9_RP', 'GND', LCSC['10u25'], FP['C0805'])
-P.place(L['FB'], 'FB1', 'MPZ2012S601A', 110, 46, {'1':'V9_RP', '2':'V9_FB'}, rot=90, footprint='Inductor_SMD:L_0805_2012Metric', lcsc='C21519', ref_at=(110, 41, 0), val_at=(110, 43.5, 0))
-P.place(L['L'], 'L1', '10uH', 125, 46, {'1':'V9_FB', '2':'V9_PROT'}, rot=90, footprint='Inductor_SMD:L_0805_2012Metric', lcsc='C95978', ref_at=(125, 41, 0), val_at=(125, 43.5, 0))
-C(P, 'C2', '10u/25V', 118, 57, 'V9_FB', 'GND', LCSC['10u25'], FP['C0805'])
-C(P, 'C3', '10u/25V', 136, 57, 'V9_PROT', 'GND', LCSC['10u25'], FP['C0805'])
+P.place(L['FB'], 'FB1', 'MPZ2012S601A', 110, 46, {'1':'V9_RP', '2':'V9_PROT'}, rot=90, footprint='Inductor_SMD:L_0805_2012Metric', lcsc='C21519', ref_at=(110, 41, 0), val_at=(110, 43.5, 0))
+C(P, 'C2', '10u/25V', 122, 57, 'V9_PROT', 'GND', LCSC['10u25'], FP['C0805'])
+C(P, 'C3', '10u/25V', 134, 57, 'V9_PROT', 'GND', LCSC['10u25'], FP['C0805'])
 
 # ---- Block B: buck 9V -> 5V ----
 P.text('B. TPS562201 buck 9V -> 5.0V (580 kHz)', 160, 30, 2.0, True)
@@ -94,34 +93,20 @@ R(P, 'R4', '5.1k', 65, 100, 'CC1', 'GND', LCSC['5k1'])
 R(P, 'R5', '5.1k', 75, 100, 'CC2', 'GND', LCSC['5k1'])
 C(P, 'C7', '10u/25V', 66, 115, 'VBUS', 'GND', LCSC['10u25'], FP['C0805'])
 
-# ---- Block D: ideal-diode OR of V5_BUCK and VBUS -> CHG_IN ----
-P.text('D. Ideal-diode OR #2 (back-to-back AO3401A + PNP/NPN gate drive): V5_BUCK / VBUS -> CHG_IN', 90, 80, 2.0, True)
-
-def ideal_or(s, q_a, q_b, qp, qn, refs_r, x, y, vin, vout, mid, gate, tag):
-    # Q_a: D=vin, S=mid ; Q_b: D=vout, S=mid ; gates = gate
-    s.place(L['PMOS'], q_a, 'AO3401A', x, y, {'3': vin, '2': mid, '1': gate}, footprint=FP['SOT23'], lcsc='C15127', ref_at=(x+5, y-4, 0), val_at=(x+5, y-1.5, 0))
-    s.place(L['PMOS'], q_b, 'AO3401A', x+18, y, {'3': vout, '2': mid, '1': gate}, footprint=FP['SOT23'], lcsc='C15127', ref_at=(x+23, y-4, 0), val_at=(x+23, y-1.5, 0))
-    r1, r2, r3, r4 = refs_r
-    R(s, r1, '100k', x+9, y+12, gate, mid, LCSC['100k'])
-    # PNP comparator: E=vin, B=vout via 47k, C -> NPN base via 10k
-    s.place(L['PNP'], qp, 'MMBT3906', x+34, y, {'2': vin, '1': f'{tag}_PB', '3': f'{tag}_PC'}, footprint=FP['SOT23'], lcsc='C2145', ref_at=(x+39, y-4, 0), val_at=(x+39, y-1.5, 0))
-    R(s, r2, '47k', x+46, y+2, f'{tag}_PB', vout, LCSC['47k'])
-    s.place(L['NPN'], qn, 'MMBT3904', x+34, y+22, {'1': f'{tag}_NB', '3': gate, '2': 'GND'}, footprint=FP['SOT23'], lcsc='C20526', ref_at=(x+39, y+12, 0), val_at=(x+39, y+14.5, 0))
-    R(s, r3, '10k', x+48, y+12, f'{tag}_PC', f'{tag}_NB', LCSC['10k'])
-    R(s, r4, '100k', x+48, y+28, f'{tag}_NB', 'GND', LCSC['100k'])
-
-ideal_or(P, 'Q2', 'Q3', 'Q4', 'Q5', ('R6','R7','R8','R9'), 105, 100, 'V5_BUCK', 'CHG_IN', 'OR2A_MID', 'OR2A_G', 'OR2A')
-ideal_or(P, 'Q6', 'Q7', 'Q8', 'Q9', ('R10','R11','R12','R13'), 185, 100, 'VBUS', 'CHG_IN', 'OR2B_MID', 'OR2B_G', 'OR2B')
+# ---- Block D: Schottky OR #2 (SS34 SMA 40V 3A): V5_BUCK / VBUS -> CHG_IN ----
+P.text('D. Schottky OR #2 (2x SS34 SMA, 40V 3A): V5_BUCK / VBUS -> CHG_IN', 90, 80, 2.0, True)
+P.place(L['D'], 'D33', 'SS34', 120, 100, {'2':'V5_BUCK', '1':'CHG_IN'}, footprint='Diode_SMD:D_SMA', lcsc=LCSC['SS34'], ref_at=(120, 94, 0), val_at=(120, 106, 0))
+P.place(L['D'], 'D34', 'SS34', 165, 100, {'2':'VBUS', '1':'CHG_IN'}, footprint='Diode_SMD:D_SMA', lcsc=LCSC['SS34'], ref_at=(165, 94, 0), val_at=(165, 106, 0))
 
 # ---- Block E: BQ24074 power-path charger + battery protection ----
-P.text('E. BQ24074 power-path charger (ICHG ~178 mA via R_ISET 4.99k, ILIM ~1 A) + DW01A/FS8205A battery protection + JST LiPo', 20, 150, 2.0, True)
+P.text('E. BQ24074 power-path charger (ICHG ~494 mA via R_ISET 1.8k, ILIM ~1 A) + DW01A/FS8205A battery protection + JST LiPo', 20, 150, 2.0, True)
 C(P, 'C8', '10u/25V', 150, 170, 'CHG_IN', 'GND', LCSC['10u25'], FP['C0805'])
 P.place(L['BQ'], 'U2', 'BQ24074RGTR', 175, 172, {'13':'CHG_IN', '10':'SYS', '11':'SYS', '2':'VBAT', '3':'VBAT', '8':'GND', '17':'GND',
     '4':'GND', '6':'GND', '5':'CHG_IN', '1':'BQ_TS', '12':'BQ_ILIM', '16':'BQ_ISET', '15':'NC', '14':'NC', '7':'NC', '9':'NC'},
     footprint='Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm', lcsc='C54313', ref_at=(175, 153, 0), val_at=(175, 192, 0))
 R(P, 'R14', '10k', 150, 185, 'BQ_TS', 'GND', LCSC['10k'])
 R(P, 'R15', '1.62k', 158, 185, 'BQ_ILIM', 'GND', LCSC['1k62'])
-R(P, 'R16', '4.7k', 196, 185, 'BQ_ISET', 'GND', LCSC['4k7'])
+R(P, 'R16', '1.8k', 196, 185, 'BQ_ISET', 'GND', LCSC['1k8'])
 C(P, 'C9', '10u/25V', 204, 170, 'SYS', 'GND', LCSC['10u25'], FP['C0805'])
 C(P, 'C10', '10u/25V', 212, 170, 'VBAT', 'GND', LCSC['10u25'], FP['C0805'])
 # protection
@@ -155,10 +140,10 @@ P.place(L['NMOS'], 'Q11', 'AO3400A', 55, 248, {'1':'Q11_G', '3':'BST_EN', '2':'G
 R(P, 'R24', '100k', 30, 252, 'V9_PROT', 'Q11_G', LCSC['100k'])
 R(P, 'R25', '47k', 40, 258, 'Q11_G', 'GND', LCSC['47k'])
 
-# ---- Block H: ideal OR #1 ----
-P.text('H. Ideal-diode OR #1: V9_PROT / VBOOST_10V -> V9_OR', 105, 205, 2.0, True)
-ideal_or(P, 'Q12', 'Q13', 'Q14', 'Q15', ('R26','R27','R28','R29'), 115, 228, 'V9_PROT', 'V9_OR', 'OR1A_MID', 'OR1A_G', 'OR1A')
-ideal_or(P, 'Q16', 'Q17', 'Q18', 'Q19', ('R30','R31','R32','R33'), 195, 228, 'VBOOST_10V', 'V9_OR', 'OR1B_MID', 'OR1B_G', 'OR1B')
+# ---- Block H: Schottky OR #1 (2x SS34 SMA): V9_PROT / VBOOST_10V -> V9_OR ----
+P.text('H. Schottky OR #1 (2x SS34 SMA, 40V 3A): V9_PROT / VBOOST_10V -> V9_OR', 105, 205, 2.0, True)
+P.place(L['D'], 'D35', 'SS34', 135, 228, {'2':'V9_PROT', '1':'V9_OR'}, footprint='Diode_SMD:D_SMA', lcsc=LCSC['SS34'], ref_at=(135, 222, 0), val_at=(135, 234, 0))
+P.place(L['D'], 'D36', 'SS34', 180, 228, {'2':'VBOOST_10V', '1':'V9_OR'}, footprint='Diode_SMD:D_SMA', lcsc=LCSC['SS34'], ref_at=(180, 222, 0), val_at=(180, 234, 0))
 
 # ---- Block I: analog filter + capacitance multiplier -> 9V_A ----
 P.text('I. Analog filter + NPN capacitance multiplier -> 9V_A (~8.7-9.0 V)', 275, 205, 2.0, True)
@@ -167,14 +152,17 @@ P.place(L['FB'], 'FB2', 'MPZ2012S601A', 292, 218, {'1':'V9_OR', '2':'V9_FB2'}, r
 C(P, 'C18', '10u/25V', 303, 225, 'V9_FB2', 'GND', LCSC['10u25'], FP['C0805'])
 P.place(L['NPN'], 'Q20', 'MMBT3904', 318, 218, {'3':'V9_FB2', '1':'CM_B', '2':'9V_A'}, footprint=FP['SOT23'], lcsc='C20526', ref_at=(323, 214, 0), val_at=(323, 217, 0))
 R(P, 'R34', '470R', 306, 212, 'V9_FB2', 'CM_B', 'C25117')
-C(P, 'C19', '47u/10V', 306, 232, 'CM_B', 'GND', LCSC['47u10'], 'Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B', key='CP')
+C(P, 'C19', '22u/25V', 302, 232, 'CM_B', 'GND', LCSC['22u25'], FP['C0805'])
+C(P, 'C79', '22u/25V', 314, 232, 'CM_B', 'GND', LCSC['22u25'], FP['C0805'])
 C(P, 'C20', '22u/25V', 332, 228, '9V_A', 'GND', LCSC['22u25'], FP['C0805'])
 
-# ---- Block J: 3V3_A ----
-P.text('J. ME6211C33 low-noise LDO -> 3V3_A (codec analog)', 350, 205, 2.0, True)
-C(P, 'C21', '1u', 352, 225, '9V_A', 'GND', LCSC['1u'])
-P.place(L['ME'], 'U6', 'ME6211C33M5G', 368, 225, {'1':'9V_A', '3':'9V_A', '2':'GND', '5':'3V3_A', '4':'NC'}, footprint=FP['SOT23_5'], lcsc='C82942', ref_at=(368, 214, 0), val_at=(368, 236, 0))
-C(P, 'C22', '10u/25V', 384, 225, '3V3_A', 'GND', LCSC['10u25'], FP['C0805'])
+# ---- Block J: 3V3_A (fed from SYS via FB4 ferrite + 10uF decoupler, safely <=4.4V) ----
+P.text('J. ME6211C33 low-noise LDO from SYS via FB4 -> 3V3_A (codec analog)', 340, 205, 2.0, True)
+P.place(L['FB'], 'FB4', 'MPZ2012S601A', 344, 225, {'1':'SYS', '2':'SYS_3V3A_IN'}, rot=90, footprint='Inductor_SMD:L_0805_2012Metric', lcsc='C21519', ref_at=(344, 220, 0), val_at=(344, 222.5, 0))
+C(P, 'C80', '10u/25V', 353, 225, 'SYS_3V3A_IN', 'GND', LCSC['10u25'], FP['C0805'])
+C(P, 'C21', '1u', 362, 225, 'SYS_3V3A_IN', 'GND', LCSC['1u'])
+P.place(L['ME'], 'U6', 'ME6211C33M5G', 376, 225, {'1':'SYS_3V3A_IN', '3':'SYS_3V3A_IN', '2':'GND', '5':'3V3_A', '4':'NC'}, footprint=FP['SOT23_5'], lcsc='C82942', ref_at=(376, 214, 0), val_at=(376, 236, 0))
+C(P, 'C22', '10u/25V', 392, 225, '3V3_A', 'GND', LCSC['10u25'], FP['C0805'])
 
 # ---- Block K: LED boost ----
 P.text('K. TPS61023 boost SYS -> 5V_LED (RGB LEDs + relay coil)', 20, 275, 2.0, True)
@@ -187,7 +175,7 @@ C(P, 'C24', '22u/25V', 92, 295, '5V_LED', 'GND', LCSC['22u25'], FP['C0805'])
 
 # power flags
 P.text('Power flags', 120, 275, 2.0, True)
-for i, net in enumerate(['GND', 'V9_JACK', 'VBUS', 'BATT_NEG', 'V9_PROT', 'CHG_IN', 'DW_VCC', '9V_A', 'BST_SW', 'LED_SW']):
+for i, net in enumerate(['GND', 'V9_JACK', 'VBUS', 'BATT_NEG', 'V9_PROT', 'CHG_IN', 'DW_VCC', '9V_A', 'BST_SW', 'LED_SW', 'SYS_3V3A_IN']):
     flag(P, i+1, net, 125 + i*15, 290)
 
 # ======================= 02_mcu =======================
@@ -219,7 +207,7 @@ M.text('USB-C D-/D+ ESD protection (USBLC6-2SC6)', 200, 100, 2.0, True)
 M.place(L['USBLC6'], 'U9', 'USBLC6-2SC6', 225, 118, {'1':'USB_CONN_DP', '6':'USB_DP', '3':'USB_CONN_DN', '4':'USB_DM', '5':'VBUS', '2':'GND'}, footprint=FP['SOT23_6'], lcsc='C7519', ref_at=(225, 108, 0), val_at=(225, 130, 0))
 # UART header
 M.text('UART0 debug header', 260, 100, 2.0, True)
-M.place(L['J4'], 'J4', 'UART0 1x4', 275, 115, {'1':'3V3_D', '2':'UART_TX', '3':'UART_RX', '4':'GND'}, footprint='Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical', ref_at=(270, 107, 0), val_at=(270, 126, 0), populate='DNP (optional)')
+M.place(L['J4'], 'J4', 'UART0 1x4', 275, 115, {'1':'3V3_D', '2':'UART_TX', '3':'UART_RX', '4':'GND'}, footprint='Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical', lcsc='C5116483', ref_at=(270, 107, 0), val_at=(270, 126, 0), populate='Yes (THT)')
 # (no PWR_FLAG on 3V3_D: it is driven by U4 VOUT, a power output)
 
 # ======================= 03_codec =======================
@@ -250,8 +238,8 @@ flag(K, 12, 'CDC_AVDD', 270, 58)
 # ======================= 04_analog =======================
 A = new_sheet('04_analog_afe_bypass', 'esp-pedal — 04 Analog front-end, output conditioning, true bypass relay', 5)
 A.text('04  ANALOG FRONT-END + TRUE BYPASS  —  TL074H on 9V_A, +4.5 V VREF, DPDT latching relay HFD4/5-LSR (reset = bypass)', 20, 18, 3.0, True)
-A.place(L['J2'], 'J5', 'IN jack 1/4in TS (hdr)', 30, 50, {'1':'IN_TIP', '2':'GND'}, footprint='Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical', ref_at=(24, 42, 0), val_at=(24, 60, 0), populate='DNP (off-board)')
-A.place(L['J2'], 'J6', 'OUT jack 1/4in TS (hdr)', 30, 80, {'1':'OUT_TIP', '2':'GND'}, footprint='Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical', ref_at=(24, 72, 0), val_at=(24, 90, 0), populate='DNP (off-board)')
+A.place(L['J2'], 'J5', 'JST-XH 2P IN jack', 30, 50, {'1':'IN_TIP', '2':'GND'}, footprint='Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical', lcsc='C158012', ref_at=(24, 42, 0), val_at=(24, 60, 0), populate='Yes (THT)')
+A.place(L['J2'], 'J6', 'JST-XH 2P OUT jack', 30, 80, {'1':'OUT_TIP', '2':'GND'}, footprint='Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical', lcsc='C158012', ref_at=(24, 72, 0), val_at=(24, 90, 0), populate='Yes (THT)')
 A.text('True-bypass relay K1: reset (default/unpowered) = bypass: P1 3-2 OUT-IN, P2 6-7 AFE input to GND; set = effect: P1 3-4, P2 6-5', 50, 32, 1.8, True)
 A.place(L['HFD4'], 'K1', 'HFD4/5-LSR', 80, 62, {'1':'RLY_COIL_A', '8':'RLY_COIL_B', '3':'OUT_TIP', '2':'IN_TIP', '4':'AFE_OUT', '6':'EFF_IN', '7':'GND', '5':'IN_TIP'}, footprint='Relay_SMD:Relay_DPDT_Omron_G6K-2F', lcsc='C5298146', ref_at=(80, 46, 0), val_at=(80, 78, 0))
 A.text('Relay H-bridge (5V_LED): RELAY_A/B -> NPN inverter -> P+N half bridges', 115, 32, 1.8, True)
@@ -260,12 +248,12 @@ def halfbridge(side, qn, qp, qnm, rbase, rpull, rpd, gpio, out, x, y):
     R(A, rbase, '10k', x, y+5, gpio, f'{tag}_NB', LCSC['10k'])
     A.place(L['NPN'], qn, 'MMBT3904', x+12, y+5, {'1':f'{tag}_NB', '3':f'{tag}_INV', '2':'GND'}, footprint=FP['SOT23'], lcsc='C20526', ref_at=(x+17, y+1, 0), val_at=(x+17, y+4, 0))
     R(A, rpull, '10k', x+24, y-3, '5V_LED', f'{tag}_INV', LCSC['10k'])
-    A.place(L['PMOS'], qp, 'AO3401A', x+38, y, {'1':f'{tag}_INV', '2':'5V_LED', '3':out}, footprint=FP['SOT23'], lcsc='C15127', ref_at=(x+43, y-4, 0), val_at=(x+43, y-1.5, 0))
+    A.place(L['PMOS'], qp, 'AO3401A', x+38, y, {'1':f'{tag}_INV', '2':'RLY_5V', '3':out}, footprint=FP['SOT23'], lcsc='C15127', ref_at=(x+43, y-4, 0), val_at=(x+43, y-1.5, 0))
     A.place(L['NMOS'], qnm, 'AO3400A', x+38, y+16, {'1':f'{tag}_INV', '3':out, '2':'GND'}, footprint=FP['SOT23'], lcsc='C20917', ref_at=(x+43, y+12, 0), val_at=(x+43, y+14.5, 0))
     R(A, rpd, '100k', x+5, y+14, f'{tag}_NB', 'GND', LCSC['100k'])
 halfbridge('A', 'Q21', 'Q22', 'Q23', 'R46', 'R47', 'R48', 'RELAY_A', 'RLY_COIL_A', 120, 50)
 halfbridge('B', 'Q24', 'Q25', 'Q26', 'R49', 'R50', 'R51', 'RELAY_B', 'RLY_COIL_B', 215, 50)
-A.place(L['DZ'], 'D2', '1N4148W', 300, 62, {'1':'RLY_COIL_A', '2':'RLY_COIL_B'}, rot=90, footprint='Diode_SMD:D_SOD-123', lcsc='C81598', ref_at=(198, 60, 0), val_at=(198, 64, 0))
+R(A, 'R92', '15R', 295, 50, '5V_LED', 'RLY_5V', LCSC['15R'], rot=90)
 
 A.text('U11 TL074HIDR: A = Hi-Z buffer, B = anti-alias SK LPF, C = reconstruction LPF + makeup gain, D = +4.5 V VREF buffer', 20, 115, 1.8, True)
 A.place(L['TL074'], 'U11', 'TL074HIDR', 70, 150, {'3':'INP', '2':'BUF', '1':'BUF'}, unit=1, footprint='Package_SO:SOIC-14_3.9x8.7mm_P1.27mm', lcsc='C2878713', ref_at=(70, 140, 0), val_at=(70, 158, 0))
@@ -285,10 +273,10 @@ C(A, 'C41', '2.2n C0G', 110, 136, 'SK_A', 'LPF_O', 'C107043')
 C(A, 'C42', '1n C0G', 128, 158, 'SK_B', 'VREF', LCSC['1nC0G'])
 R(A, 'R57', '4.7k', 175, 150, 'LPF_O', 'ATT', LCSC['4k7'], rot=90)
 R(A, 'R58', '4.7k', 185, 160, 'ATT', 'VREF', 'C23162')
-C(A, 'C43', '10uF tant', 195, 150, 'ATT', 'ADC_S', LCSC['10uTant'], 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A', key='CP', rot=90)
+C(A, 'C43', '10u/25V', 195, 150, 'ATT', 'ADC_S', LCSC['10u25'], FP['C0805'], rot=90)
 R(A, 'R59', '100R', 208, 150, 'ADC_S', 'CODEC_LIN1', LCSC['100R'], rot=90)
 A.place(L['BAV99'], 'D4', 'BAV99', 220, 165, {'1':'GND', '3':'CODEC_LIN1', '2':'3V3_A'}, footprint=FP['SOT23'], lcsc='C2500', ref_at=(220, 157, 0), val_at=(220, 174, 0))
-C(A, 'C44', '10uF tant', 200, 130, 'CODEC_LOUT1', 'OC_IN', LCSC['10uTant'], 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A', key='CP', rot=90)
+C(A, 'C44', '10u/25V', 200, 130, 'CODEC_LOUT1', 'OC_IN', LCSC['10u25'], FP['C0805'], rot=90)
 R(A, 'R60', '100k', 212, 122, 'OC_IN', 'VREF', LCSC['100k'])
 R(A, 'R61', '2.7k', 222, 130, 'OC_IN', 'OC_A', 'C13167', rot=90)
 R(A, 'R62', '8.2k', 236, 130, 'OC_A', 'OC_B', LCSC['8k2'], rot=90)
@@ -296,12 +284,12 @@ C(A, 'C45', '1n C0G', 230, 120, 'OC_A', 'REC_O', LCSC['1nC0G'])
 C(A, 'C46', '820p C0G', 244, 140, 'OC_B', 'VREF', 'C107057')
 R(A, 'R63', '5.1k', 262, 140, 'REC_O', 'OC_FB', LCSC['5k1'])
 R(A, 'R64', '4.7k', 262, 160, 'OC_FB', 'VREF', 'C23162')
-C(A, 'C47', '10uF tant', 275, 150, 'REC_O', 'OB', LCSC['10uTant'], 'Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A', key='CP', rot=90)
+C(A, 'C47', '10u/25V', 275, 150, 'REC_O', 'OB', LCSC['10u25'], FP['C0805'], rot=90)
 R(A, 'R65', '330R', 288, 150, 'OB', 'AFE_OUT', LCSC['330R'], rot=90)
 R(A, 'R66', '100k', 298, 160, 'AFE_OUT', 'GND', LCSC['100k'])
 R(A, 'R67', '10k', 40, 208, '9V_A', 'VDIV', LCSC['10k'])
 R(A, 'R68', '10k', 40, 224, 'VDIV', 'GND', LCSC['10k'])
-C(A, 'C48', '47u/10V', 50, 224, 'VDIV', 'GND', LCSC['47u10'], 'Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B', key='CP')
+C(A, 'C48', '22u/25V', 50, 224, 'VDIV', 'GND', LCSC['22u25'], FP['C0805'])
 R(A, 'R69', '100R', 88, 215, 'VBUF', 'VREF', LCSC['100R'], rot=90)
 C(A, 'C49', '10u/25V', 98, 224, 'VREF', 'GND', LCSC['10u25'], FP['C0805'])
 C(A, 'C50', '100n', 122, 215, '9V_A', 'GND', LCSC['100n'])

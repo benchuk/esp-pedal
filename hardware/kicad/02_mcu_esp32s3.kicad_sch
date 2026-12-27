@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "0acf6ab0-e564-57ab-a5df-23db7fc7e5ca") (paper "A2")
-(title_block (title "esp-pedal — 02 MCU ESP32-S3-WROOM-1-N16R8, USB, boot/reset") (date "2026-12-27") (rev "2.1") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
+(title_block (title "esp-pedal — 02 MCU ESP32-S3-WROOM-1-N16R8, USB, boot/reset") (date "2026-12-27") (rev "2.2") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
 (lib_symbols
 (symbol "RF_Module:ESP32-S3-WROOM-1"
 		(exclude_from_sim no)
@@ -2131,7 +2131,8 @@
 (property "Value" "UART0 1x4" (at 270.0 126.0 0) (effects (font (size 1.27 1.27))))
 (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 275.59 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
 (property "Datasheet" "" (at 275.59 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
-(property "Description" "" (at 275.59 115.57 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fdf3df52-dc8f-5229-b0e5-d567d2552d08")) (pin "2" (uuid "0fd9a651-55f6-5c9e-aa58-e68d0798710a")) (pin "3" (uuid "71dfe147-6383-5882-b978-5dd3554c8094")) (pin "4" (uuid "aa10ecaf-8af1-5b89-bf65-fb1dd3da2d22"))
+(property "Description" "" (at 275.59 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C5116483" (at 275.59 115.57 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "fdf3df52-dc8f-5229-b0e5-d567d2552d08")) (pin "2" (uuid "0fd9a651-55f6-5c9e-aa58-e68d0798710a")) (pin "3" (uuid "71dfe147-6383-5882-b978-5dd3554c8094")) (pin "4" (uuid "aa10ecaf-8af1-5b89-bf65-fb1dd3da2d22"))
 (instances (project "esp-pedal" (path "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/0acf6ab0-e564-57ab-a5df-23db7fc7e5ca" (reference "J4") (unit 1)))))
 (wire (pts (xy 270.51 113.03) (xy 273.05 113.03)) (stroke (width 0) (type default)) (uuid "4505400d-3b51-569e-92a5-db8c29ec7474"))
 (global_label "3V3_D" (shape passive) (at 273.05 113.03 0) (effects (font (size 1.0 1.0)) (justify left)) (uuid "fb16ac5e-4188-5322-a2bb-7467a9ecfdae"))

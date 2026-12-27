@@ -1,0 +1,317 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T17:24:56+0200",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "esp-pedal.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4830 mm)",
+            "items": [
+                {
+                    "description": "Via [5V_LED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.0733,
+                        "y": 18.9162
+                    },
+                    "uuid": "14b0d5fd-78b4-42b4-9b15-dac6db50b0f5"
+                },
+                {
+                    "description": "Via [LED_D12] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 58.5005,
+                        "y": 19.45
+                    },
+                    "uuid": "914ca42c-e4e4-4ce0-a5e5-593da10c5546"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4551 mm)",
+            "items": [
+                {
+                    "description": "Via [5V_LED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 44.7262,
+                        "y": 18.7295
+                    },
+                    "uuid": "7be9c13a-5269-48bf-8a37-0e3f2456fe1c"
+                },
+                {
+                    "description": "Via [LED_D8] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 44.5004,
+                        "y": 19.45
+                    },
+                    "uuid": "de580ffc-f037-4ca4-b32b-cce344ae591f"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4586 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 76.775,
+                        "y": 64.7988
+                    },
+                    "uuid": "4eba2bc9-6ec4-434d-99f6-6423cc7f6266"
+                },
+                {
+                    "description": "Via [BTN_LED_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 77.4235,
+                        "y": 65.1924
+                    },
+                    "uuid": "8feecdf4-8c43-427a-bed1-6d84a664abc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4826 mm)",
+            "items": [
+                {
+                    "description": "Via [ENC1_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.1519,
+                        "y": 58.649
+                    },
+                    "uuid": "c800b78c-e10a-42d6-aa9e-7f2d644f6a91"
+                },
+                {
+                    "description": "Via [ENC2_A] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 80.9498,
+                        "y": 59.4051
+                    },
+                    "uuid": "ebf42b71-3412-4166-bffc-710e082d850e"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4775 mm)",
+            "items": [
+                {
+                    "description": "Via [ENC1_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.1205,
+                        "y": 63.475
+                    },
+                    "uuid": "d68459a2-c680-4676-a5e8-a15399980235"
+                },
+                {
+                    "description": "Via [ENC2_SW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.6938,
+                        "y": 64.125
+                    },
+                    "uuid": "ee4da21d-1636-45ac-9e26-35bfc7bb6dcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4591 mm)",
+            "items": [
+                {
+                    "description": "Via [ENC3_B] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.1043,
+                        "y": 57.6034
+                    },
+                    "uuid": "1bc8684a-acfd-4684-83ca-6604d7a95236"
+                },
+                {
+                    "description": "Via [EXP_INT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.8514,
+                        "y": 57.469
+                    },
+                    "uuid": "9e883456-1555-408d-a8d6-84384ceb555c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4419 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 37.5091,
+                        "y": 20.6324
+                    },
+                    "uuid": "159cb98f-6daa-435d-be3a-0fbf934a85bc"
+                },
+                {
+                    "description": "Via [LED_D5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 38.0733,
+                        "y": 21.1141
+                    },
+                    "uuid": "a3aad4ad-b615-4c5a-a434-b2a26488531a"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4804 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.534,
+                        "y": 31.8351
+                    },
+                    "uuid": "39ddf9c1-854f-4d70-95c5-ff6a930da3de"
+                },
+                {
+                    "description": "Via [VBAT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 89.2847,
+                        "y": 31.0956
+                    },
+                    "uuid": "b8d76858-f448-485d-aebb-1389392cb1af"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4453 mm)",
+            "items": [
+                {
+                    "description": "Via [LCD_D3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 81.8592,
+                        "y": 55.1662
+                    },
+                    "uuid": "15f3624e-6258-4590-b85e-9434800e3e4f"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.4952,
+                        "y": 55.5548
+                    },
+                    "uuid": "6c43dd18-9515-4c55-9328-9f7e139846f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4545 mm)",
+            "items": [
+                {
+                    "description": "Via [LED_D7] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 45.0733,
+                        "y": 21.1151
+                    },
+                    "uuid": "421038c3-8a55-4764-9ae5-6eea63d4ab46"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 44.5006,
+                        "y": 20.6239
+                    },
+                    "uuid": "6f4b13fb-e394-4c4d-8678-ebedba7bd169"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4595 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.0013,
+                        "y": 20.7891
+                    },
+                    "uuid": "94815bad-6038-4a1b-a808-9ad3d3dd0478"
+                },
+                {
+                    "description": "Via [LED_D18] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 83.5733,
+                        "y": 21.2887
+                    },
+                    "uuid": "9c5a2cfa-8ac0-4956-89a3-4be0093780aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4448 mm)",
+            "items": [
+                {
+                    "description": "Via [I2S_WS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.5078,
+                        "y": 47.1599
+                    },
+                    "uuid": "434dad56-37fe-4ba8-ad1c-07b3f498c177"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.2522,
+                        "y": 46.4603
+                    },
+                    "uuid": "ef514196-abbf-4004-86c9-d7bcf402a0b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 48.0
+                    },
+                    "uuid": "b90cd902-df08-49d4-8d55-9fb7f826bf3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '2' on F.Silkscreen",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 79.0
+                    },
+                    "uuid": "3c532c7c-e577-4947-b971-e87f81d30845"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

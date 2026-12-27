@@ -217,7 +217,7 @@ class Sheet:
   (property "Sheetname" {q(name)} (at {x} {y - 0.7} 0) (effects (font (size 2 2) (bold yes)) (justify left bottom)))
   (property "Sheetfile" {q(fname)} (at {x} {y + h + 0.7} 0) (effects (font (size 1.27 1.27)) (justify left top))))''')
     def write(s, fn, extra_title=None):
-        tb = f'''(title_block (title {q(s.title)}) (date "2026-12-27") (rev "2.1") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))'''
+        tb = f'''(title_block (title {q(s.title)}) (date "2026-12-27") (rev "2.2") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))'''
         out = [f'(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "{s.uuid}") (paper "{s.paper}")', tb, '(lib_symbols']
         for ls in s.libsyms.values(): out.append(ls.text)
         out.append(')')

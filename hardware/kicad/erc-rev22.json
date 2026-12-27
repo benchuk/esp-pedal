@@ -1,0 +1,85 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T17:02:56+0200",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f",
+            "violations": [
+                {
+                    "description": "Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q20 [MMBT3904]",
+                            "pos": {
+                                "x": 3.175,
+                                "y": 2.1844
+                            },
+                            "uuid": "1660c6e7-14d9-57bd-b3d7-a332f8997ea2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q21 [MMBT3904]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 0.5461
+                            },
+                            "uuid": "c6701b43-b747-5d0e-829e-e525acc1e3a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q24 [MMBT3904]",
+                            "pos": {
+                                "x": 2.2733,
+                                "y": 0.5461
+                            },
+                            "uuid": "fa3ca8f6-15c8-5333-9d9c-dffee4573970"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/01_power/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/7f1453bb-11fb-51f3-bc2e-6b8d5c2759b6",
+            "violations": []
+        },
+        {
+            "path": "/02_mcu_esp32s3/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/0acf6ab0-e564-57ab-a5df-23db7fc7e5ca",
+            "violations": []
+        },
+        {
+            "path": "/03_codec_es8388/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/de8b0971-1492-54d0-8906-99e1f3cf7ba8",
+            "violations": []
+        },
+        {
+            "path": "/04_analog_afe_bypass/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/773cd7ca-66b0-5db3-91dc-cab553dee770",
+            "violations": []
+        },
+        {
+            "path": "/05_ui_controls_leds/",
+            "uuid_path": "/641f7e5a-2dd1-50c8-82e5-60fd9cf7228f/fdfc48b9-309e-5641-af25-cc5ec9d7c6b1",
+            "violations": []
+        }
+    ],
+    "source": "esp-pedal.kicad_sch"
+}
