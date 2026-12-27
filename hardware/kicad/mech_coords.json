@@ -26,8 +26,8 @@
       "drill_mm": 3.2
     }
   },
-  "pots_shaft_center": {
-    "RV1": {
+  "encoders_shaft_center": {
+    "ENC1": {
       "x": 36.0,
       "y": 70.0,
       "fp_origin": [
@@ -35,7 +35,7 @@
         67.5
       ]
     },
-    "RV2": {
+    "ENC2": {
       "x": 64.0,
       "y": 70.0,
       "fp_origin": [
@@ -43,7 +43,7 @@
         67.5
       ]
     },
-    "RV3": {
+    "ENC3": {
       "x": 92.0,
       "y": 70.0,
       "fp_origin": [

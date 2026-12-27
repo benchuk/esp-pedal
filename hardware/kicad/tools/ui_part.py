@@ -1,6 +1,6 @@
 # ======================= 05_ui =======================
-W = new_sheet('05_ui_controls_leds', 'esp-pedal — 05 UI: 3.49in panoramic QSPI touch LCD, 3 pots, 3 footswitches, LED-mode button, 24x WS2812B-2020', 6)
-W.text('05  UI  —  3.49in IPS 640x172 AXS15231B QSPI touch LCD, 3 pots, 3 stompbox footswitches, SW_LED_MODE, 24x WS2812B-2020 LED bar', 20, 18, 3.0, True)
+W = new_sheet('05_ui_controls_leds', 'esp-pedal — 05 UI: 3.49in panoramic QSPI touch LCD, 3x EC11 encoders, TCA9555 expander, 3 footswitches, SW_LED_MODE, 24x WS2812B-2020', 6)
+W.text('05  UI  —  3.49in IPS 640x172 AXS15231B QSPI touch LCD, 3x EC11 encoders + TCA9555 I2C expander, 3 footswitches, SW_LED_MODE, 24x WS2812B-2020', 20, 18, 2.8, True)
 
 # 3.49" panoramic bar display header: 14-pin QSPI + I2C capacitive touch
 W.text('J7 3.49in IPS 640x172 AXS15231B QSPI + I2C touch (off-board module / FPC breakout)', 20, 30, 1.8, True)
@@ -15,15 +15,43 @@ R(W, 'R70', '100R', 75, 45, 'LCD_BL', 'BL_G', LCSC['100R'])
 W.place(L['NMOS'], 'Q27', 'AO3400A', 90, 52, {'1':'BL_G', '3':'LCD_LED_K', '2':'GND'}, footprint=FP['SOT23'], lcsc='C20917', ref_at=(95, 48, 0), val_at=(95, 51, 0))
 R(W, 'R71', '100k', 75, 60, 'BL_G', 'GND', LCSC['100k'])
 
-# pots
-W.text('3x 10k linear 9 mm PCB pots (RV09) -> ADC1', 120, 30, 1.8, True)
-for i, (pot, net) in enumerate([('RV1','POT1'), ('RV2','POT2'), ('RV3','POT3')]):
-    x = 130 + i*30
-    W.place(L['POT'], pot, '10k lin 9mm', x, 50, {'1':'3V3_D', '3':'GND', '2':net}, footprint='Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical', ref_at=(x+5, 45, 0), val_at=(x+5, 56, 0), populate='Yes (THT, off-board/PCB)', lcsc='')
-    C(W, f'C{51+i}', '100n', x+12, 58, net, 'GND', LCSC['100n'])
+# 3x EC11E endless rotary encoders with push-button (A/B -> ESP32-S3 PCNT, SW -> U13 TCA9555)
+W.text('3x EC11E endless rotary encoders w/ push switch (A/B -> ESP32-S3 PCNT, SW -> U13 TCA9555; 10k pull-up + 100n debounce)', 115, 30, 1.8, True)
+for i in range(3):
+    idx = i + 1
+    x = 125 + i * 52
+    na, nb, nsw = f'ENC{idx}_A', f'ENC{idx}_B', f'ENC{idx}_SW'
+    W.place(
+        L['ENC'], f'ENC{idx}', 'EC11E153440D', x, 54,
+        {'A': na, 'B': nb, 'C': 'GND', 'S1': nsw, 'S2': 'GND', 'MP': 'GND'},
+        footprint='Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm',
+        ref_at=(x+6, 44, 0), val_at=(x+6, 65, 0),
+        populate='Yes (THT)', lcsc='C370992'
+    )
+    # 10k pull-ups & 100n debounce caps on A, B, SW
+    R(W, f'R{83 + i*3}', '10k', x+18, 44, '3V3_D', na,  LCSC['10k'])
+    R(W, f'R{84 + i*3}', '10k', x+28, 44, '3V3_D', nb,  LCSC['10k'])
+    R(W, f'R{85 + i*3}', '10k', x+38, 44, '3V3_D', nsw, LCSC['10k'])
+    C(W, f'C{51 + i}',   '100n', x+18, 66, na,  'GND', LCSC['100n'])
+    C(W, f'C{73 + i}',   '100n', x+28, 66, nb,  'GND', LCSC['100n'])
+    C(W, f'C{76 + i}',   '100n', x+38, 66, nsw, 'GND', LCSC['100n'])
+
+# U13: TCA9555PWR 16-bit I2C GPIO expander (addr 0x20, ~INT -> GPIO48 EXP_INT)
+W.text('U13 TCA9555PWR 16-bit I2C GPIO expander (addr 0x20) for footswitches, SW_LED_MODE, and ENC1..3 push switches', 290, 30, 1.8, True)
+exp_nets = {
+    '1': 'EXP_INT', '2': 'GND', '3': 'GND', '21': 'GND',
+    '4': 'FS_BYPASS', '5': 'FS_LEFT', '6': 'FS_RIGHT', '7': 'BTN_LED_MODE',
+    '8': 'ENC1_SW', '9': 'ENC2_SW', '10': 'ENC3_SW', '11': 'NC',
+    '12': 'GND', '24': '3V3_D', '22': 'I2C_SCL', '23': 'I2C_SDA',
+    '13': 'NC', '14': 'NC', '15': 'NC', '16': 'NC',
+    '17': 'NC', '18': 'NC', '19': 'NC', '20': 'NC',
+}
+W.place(L['TCA9555'], 'U13', 'TCA9555PWR', 325, 68, exp_nets, footprint=FP['TSSOP24'], lcsc='C465732', ref_at=(318, 42, 0), val_at=(318, 94, 0))
+C(W, 'C72', '100n', 355, 55, '3V3_D', 'GND', LCSC['100n'])
+R(W, 'R82', '10k',  355, 72, '3V3_D', 'EXP_INT', LCSC['10k'])
 
 # footswitches + LED mode button
-W.text('Footswitches FS_BYPASS / FS_LEFT / FS_RIGHT and SW_LED_MODE (GPIO48): 10k pull-up, 1k + 100n RC debounce, ESD', 20, 105, 1.8, True)
+W.text('Footswitches FS_BYPASS / FS_LEFT / FS_RIGHT and SW_LED_MODE (-> U13 TCA9555): 10k pull-up, 1k + 100n RC debounce, ESD', 20, 105, 1.8, True)
 def button(jref, jval, swref, swval, net_conn, net_gpio, x, y, refs, esd, offboard=True):
     rj_pu, rj_s, cj, dj = refs
     if swref:
@@ -58,4 +86,4 @@ for i in range(24):
 
 # mounting holes
 for i in range(4):
-    W.place(L['MH'], f'H{i+1}', 'MountingHole_M3', 250 + i*15, 60, {}, footprint='MountingHole:MountingHole_3.2mm_M3', ref_at=(250+i*15, 55, 0), val_at=(250+i*15, 64, 0), populate='Mechanical')
+    W.place(L['MH'], f'H{i+1}', 'MountingHole_M3', 250 + i*15, 130, {}, footprint='MountingHole:MountingHole_3.2mm_M3', ref_at=(250+i*15, 125, 0), val_at=(250+i*15, 134, 0), populate='Mechanical')

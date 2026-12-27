@@ -237,9 +237,10 @@ def main():
         "J7": (47.5, 57.5, -90),    # pads x=47.5..80.52 at y=57.5
 
         # 3x 9mm PCB-mount pots aligned 1:1 beneath 3 LCD columns (shafts at x=36, 64, 92, y=70)
-        "RV1": (28.5, 67.5, 0),
-        "RV2": (56.5, 67.5, 0),
-        "RV3": (84.5, 67.5, 0),
+        "ENC1": (28.5, 67.5, 0),
+        "ENC2": (56.5, 67.5, 0),
+        "ENC3": (84.5, 67.5, 0),
+        "U13":  (115.5, 62.5, 0),
 
         # Bottom edge: 3x stompbox footswitch headers
         "J9":  (29.27, 85.0, 90),   # FS_LEFT centered at x=28.0
@@ -291,8 +292,8 @@ def main():
             raise RuntimeError(f"Failed to load footprint {c['footprint']} for {ref}")
         fp.SetReference(ref)
         fp.SetValue(c["value"])
-        fp.Reference().SetTextSize(pcbnew.VECTOR2I(mm(0.75), mm(0.75)))
-        fp.Reference().SetTextThickness(mm(0.12))
+        fp.Reference().SetTextSize(pcbnew.VECTOR2I(mm(0.80), mm(0.80)))
+        fp.Reference().SetTextThickness(mm(0.15))
         # Hide individual ref silkscreen on dense 24-LED bar + its caps to keep silkscreen spotless
         if (ref.startswith("D") and ref[1:].isdigit() and 9 <= int(ref[1:]) <= 32) or \
            (ref.startswith("C") and ref[1:].isdigit() and 59 <= int(ref[1:]) <= 70):
@@ -455,7 +456,7 @@ def main():
     )
 
     # Front-panel silkscreen & Fab annotations
-    add_silk_text(board, "esp-pedal Rev 2.0  |  4-Layer 140x92mm  |  2bitornot2bit.com", 70.0, 90.2, size=1.0, thickness=0.15)
+    add_silk_text(board, "esp-pedal Rev 2.1  |  4-Layer 140x92mm  |  2bitornot2bit.com", 70.0, 90.2, size=1.0, thickness=0.15)
     add_silk_text(board, "OUT 1/4\"", 16.0, 2.2, size=1.0)
     add_silk_text(board, "IN 1/4\"", 32.0, 2.2, size=1.0)
     add_silk_text(board, "9V DC (-)", 84.0, 2.2, size=1.0)
@@ -480,10 +481,10 @@ def main():
     mech = {
         "board_mm": {"width": BOARD_W, "height": BOARD_H, "corner_radius": CORNER_R},
         "mounting_holes": {r: {"x": fixed[r][0], "y": fixed[r][1], "drill_mm": 3.2} for r in ("H1", "H2", "H3", "H4")},
-        "pots_shaft_center": {
-            "RV1": {"x": 36.0, "y": POT_Y, "fp_origin": [28.5, 67.5]},
-            "RV2": {"x": 64.0, "y": POT_Y, "fp_origin": [56.5, 67.5]},
-            "RV3": {"x": 92.0, "y": POT_Y, "fp_origin": [84.5, 67.5]},
+        "encoders_shaft_center": {
+            "ENC1": {"x": 36.0, "y": POT_Y, "fp_origin": [28.5, 67.5]},
+            "ENC2": {"x": 64.0, "y": POT_Y, "fp_origin": [56.5, 67.5]},
+            "ENC3": {"x": 92.0, "y": POT_Y, "fp_origin": [84.5, 67.5]},
         },
         "led_bar": {f"D{9+i}": {"x": fixed[f"D{9+i}"][0], "y": LED_Y} for i in range(24)},
         "led_mode_btn": {"ref": "SW3", "x": fixed["SW3"][0], "y": fixed["SW3"][1]},

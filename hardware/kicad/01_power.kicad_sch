@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "7f1453bb-11fb-51f3-bc2e-6b8d5c2759b6") (paper "A2")
-(title_block (title "esp-pedal — 01 Power: 9V DC center-negative, USB-C, LiPo, rails") (date "2026-12-23") (rev "1.0") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
+(title_block (title "esp-pedal — 01 Power: 9V DC center-negative, USB-C, LiPo, rails") (date "2026-12-27") (rev "2.1") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
 (lib_symbols
 (symbol "esp-pedal:DC-005-A200"  (exclude_from_sim no) (in_bom yes) (on_board yes)
   (property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27))))

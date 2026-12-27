@@ -8,7 +8,7 @@ exec(open(os.path.join(HERE, 'ui_part.py')).read())
 subs = [s for s in sheets if s.name != 'root']
 root = new_sheet('root', 'esp-pedal - Root: sheet hierarchy', 1, paper='A3')
 root.text('esp-pedal  -  Open-Source ESP32-S3 Guitar Effects Pedal', 30, 30, 5.0, True)
-root.text('KiCad schematic, Rev 2.0  |  2BitOrNot2Bit  |  sheets are linked by global net labels (label-per-pin)', 30, 40, 2.5)
+root.text('KiCad schematic, Rev 2.1  |  2BitOrNot2Bit  |  sheets are linked by global net labels (label-per-pin)', 30, 40, 2.5)
 info = {
  '01_power': ['9V DC center-negative input (J1), reverse-polarity P-FET, TVS', 'TPS562201 buck 9V->5V, USB-C, ideal-diode ORs',
               'BQ24074 power-path charger + DW01A/FS8205A, JST LiPo (optional)', 'TLV61046A boost (battery/USB mode), cap. multiplier -> 9V_A',
@@ -16,7 +16,7 @@ info = {
  '02_mcu_esp32s3': ['ESP32-S3-WROOM-1-N16R8, decoupling, EN RC', 'RESET / BOOT buttons, USB D+/D- ESD (USBLC6-2SC6)', 'UART0 debug header (DNP)'],
  '03_codec_es8388': ['ES8388 24-bit/48 kHz codec, I2S + I2C', '33R I2S series damping, 4.7k I2C pull-ups', 'AVDD ferrite filter, VREF/ADCVREF/VMID decoupling'],
  '04_analog_afe_bypass': ['TL074H on 9V_A, +4.5 V VREF buffer', 'Hi-Z input buffer, C40 = 22 pF RF cap (fix)', 'Sallen-Key anti-alias LPF, reconstruction LPF', 'True bypass: HFD4/5-LSR latching DPDT + H-bridge'],
- '05_ui_controls_leds': ['3.49in 640x172 QSPI bar touch LCD + backlight PWM', '3x 10k pots (RV1-RV3) -> ADC1', '3 footswitches + SW_LED_MODE (SW3, GPIO48)', 'SN74AHCT1G125 + 24x WS2812B-2020 RGB LED bar'],
+ '05_ui_controls_leds': ['3.49in 640x172 QSPI bar touch LCD + backlight PWM', '3x EC11 encoders (ENC1-ENC3) + TCA9555 I2C expander', '3 footswitches + SW_LED_MODE (SW3)', 'SN74AHCT1G125 + 24x WS2812B-2020 RGB LED bar'],
 }
 for i, s in enumerate(subs):
     col, row = i % 3, i // 3

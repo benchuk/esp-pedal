@@ -1,4 +1,48 @@
 {
+  "meta": {
+    "filename": "esp-pedal.kicad_pro",
+    "version": 3
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "sheets": [
+    [
+      "641f7e5a-2dd1-50c8-82e5-60fd9cf7228f",
+      "Root"
+    ],
+    [
+      "7f1453bb-11fb-51f3-bc2e-6b8d5c2759b6",
+      "01_power"
+    ],
+    [
+      "0acf6ab0-e564-57ab-a5df-23db7fc7e5ca",
+      "02_mcu_esp32s3"
+    ],
+    [
+      "de8b0971-1492-54d0-8906-99e1f3cf7ba8",
+      "03_codec_es8388"
+    ],
+    [
+      "773cd7ca-66b0-5db3-91dc-cab553dee770",
+      "04_analog_afe_bypass"
+    ],
+    [
+      "fdfc48b9-309e-5641-af25-cc5ec9d7c6b1",
+      "05_ui_controls_leds"
+    ]
+  ],
+  "text_variables": {},
+  "boards": [],
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [],
+    "rule_severities": {}
+  },
   "board": {
     "3dviewports": [],
     "design_settings": {
@@ -119,20 +163,20 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_to_hole": 0.5,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
+        "min_silk_clearance": 0.1,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.13,
+        "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -221,33 +265,16 @@
     "layer_presets": [],
     "viewports": []
   },
-  "boards": [],
   "cvpcb": {
     "equivalence_files": []
-  },
-  "erc": {
-    "erc_exclusions": [],
-    "meta": {
-      "version": 0
-    },
-    "pin_map": [],
-    "rule_severities": {}
-  },
-  "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
-  },
-  "meta": {
-    "filename": "esp-pedal.kicad_pro",
-    "version": 3
   },
   "net_settings": {
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
-        "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.2,
+        "clearance": 0.14,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -256,8 +283,8 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
-        "via_diameter": 0.55,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -286,32 +313,5 @@
   "schematic": {
     "legacy_lib_dir": "",
     "legacy_lib_list": []
-  },
-  "sheets": [
-    [
-      "641f7e5a-2dd1-50c8-82e5-60fd9cf7228f",
-      "Root"
-    ],
-    [
-      "7f1453bb-11fb-51f3-bc2e-6b8d5c2759b6",
-      "01_power"
-    ],
-    [
-      "0acf6ab0-e564-57ab-a5df-23db7fc7e5ca",
-      "02_mcu_esp32s3"
-    ],
-    [
-      "de8b0971-1492-54d0-8906-99e1f3cf7ba8",
-      "03_codec_es8388"
-    ],
-    [
-      "773cd7ca-66b0-5db3-91dc-cab553dee770",
-      "04_analog_afe_bypass"
-    ],
-    [
-      "fdfc48b9-309e-5641-af25-cc5ec9d7c6b1",
-      "05_ui_controls_leds"
-    ]
-  ],
-  "text_variables": {}
+  }
 }

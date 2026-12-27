@@ -20,7 +20,8 @@ lib('AP','Regulator_Linear.kicad_sym','AP2112K-3.3'); lib('ME','Regulator_Linear
 lib('USB','Connector.kicad_sym','USB_C_Receptacle_USB2.0_16P'); lib('USBLC6','Power_Protection.kicad_sym','USBLC6-2SC6')
 lib('TL074','Amplifier_Operational.kicad_sym','TL074'); lib('BAV99','Diode.kicad_sym','BAV99')
 lib('AHCT','74xGxx.kicad_sym','74AHCT1G125'); lib('SK','LED.kicad_sym','SK6812MINI'); lib('WS2020','LED.kicad_sym','WS2812B-2020')
-lib('POT','Device.kicad_sym','R_Potentiometer'); lib('SW','Switch.kicad_sym','SW_Push')
+lib('ENC','Device.kicad_sym','RotaryEncoder_Switch_MP'); lib('SW','Switch.kicad_sym','SW_Push')
+lib('TCA9555','Interface_Expansion.kicad_sym','PCA9555PW')
 lib('QPNP','Transistor_BJT.kicad_sym','Q_PNP_BEC'); lib('QNPN','Transistor_BJT.kicad_sym','Q_NPN_BEC')
 lib('FLAG','power.kicad_sym','PWR_FLAG'); lib('MH','Mechanical.kicad_sym','MountingHole')
 for n in range(2, 17):
@@ -35,7 +36,7 @@ L['HFD4'] = custom_symbol('esp-pedal', 'HFD4-5-LSR', [('1','COIL+','passive','L'
 
 FP = dict(R='Resistor_SMD:R_0603_1608Metric', C='Capacitor_SMD:C_0603_1608Metric', C0805='Capacitor_SMD:C_0805_2012Metric',
           C1206='Capacitor_SMD:C_1206_3216Metric', SOT23='Package_TO_SOT_SMD:SOT-23', SOT23_5='Package_TO_SOT_SMD:SOT-23-5',
-          SOT23_6='Package_TO_SOT_SMD:SOT-23-6', SOT563='Package_TO_SOT_SMD:SOT-563', TSSOP8='Package_SO:TSSOP-8_3x3mm_P0.65mm')
+          SOT23_6='Package_TO_SOT_SMD:SOT-23-6', SOT563='Package_TO_SOT_SMD:SOT-563', TSSOP8='Package_SO:TSSOP-8_3x3mm_P0.65mm', TSSOP24='Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm')
 
 sheets = []
 def new_sheet(name, title, page, paper='A2'):
@@ -191,15 +192,15 @@ for i, net in enumerate(['GND', 'V9_JACK', 'VBUS', 'BATT_NEG', 'V9_PROT', 'CHG_I
 
 # ======================= 02_mcu =======================
 M = new_sheet('02_mcu_esp32s3', 'esp-pedal — 02 MCU ESP32-S3-WROOM-1-N16R8, USB, boot/reset', 3)
-M.text('02  MCU  —  ESP32-S3-WROOM-1-N16R8   (GPIO48 = BTN_LED_MODE; GPIO35-37 PSRAM, GPIO3/45/46 strapping: unused)', 20, 18, 3.0, True)
+M.text('02  MCU  —  ESP32-S3-WROOM-1-N16R8   (6x PCNT encoder A/B + GPIO48 = EXP_INT; GPIO35-37 PSRAM, GPIO3/45/46 strapping: unused)', 20, 18, 3.0, True)
 mcu_nets = {
  '2':'3V3_D', '1':'GND', '40':'GND', '41':'GND', '3':'ESP_EN',
- '27':'BOOT_IO0', '39':'POT1', '38':'POT2', '15':'LCD_D2', '4':'POT3', '5':'BAT_SENSE', '6':'I2C_SDA', '7':'I2C_SCL',
- '12':'TOUCH_INT', '17':'FS_BYPASS', '18':'LCD_CS', '19':'LCD_D0', '20':'LCD_SCLK', '21':'LCD_D1', '22':'LCD_RST',
+ '27':'BOOT_IO0', '39':'ENC1_A', '38':'ENC1_B', '15':'LCD_D2', '4':'ENC2_A', '5':'BAT_SENSE', '6':'I2C_SDA', '7':'I2C_SCL',
+ '12':'TOUCH_INT', '17':'ENC2_B', '18':'LCD_CS', '19':'LCD_D0', '20':'LCD_SCLK', '21':'LCD_D1', '22':'LCD_RST',
  '8':'I2S_MCLK', '9':'I2S_BCLK',
  '37':'UART_TX', '36':'UART_RX', '10':'I2S_WS', '11':'I2S_DOUT', '13':'USB_DM', '14':'USB_DP', '23':'LCD_BL',
- '28':'NC', '29':'NC', '30':'NC', '31':'I2S_DIN', '32':'LED_DATA', '33':'RELAY_A', '34':'RELAY_B', '35':'FS_LEFT',
- '26':'LCD_D3', '16':'NC', '24':'FS_RIGHT', '25':'BTN_LED_MODE'}
+ '28':'NC', '29':'NC', '30':'NC', '31':'I2S_DIN', '32':'LED_DATA', '33':'RELAY_A', '34':'RELAY_B', '35':'ENC3_A',
+ '26':'LCD_D3', '16':'NC', '24':'ENC3_B', '25':'EXP_INT'}
 M.place(L['ESP'], 'U8', 'ESP32-S3-WROOM-1-N16R8', 120, 100, mcu_nets, footprint='RF_Module:ESP32-S3-WROOM-1', lcsc='C2913202', ref_at=(108, 68, 0), val_at=(120, 134, 0))
 # decoupling
 C(M, 'C25', '10u/25V', 165, 80, '3V3_D', 'GND', LCSC['10u25'], FP['C0805'])

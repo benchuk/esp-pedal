@@ -1,5 +1,5 @@
 (kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "773cd7ca-66b0-5db3-91dc-cab553dee770") (paper "A2")
-(title_block (title "esp-pedal — 04 Analog front-end, output conditioning, true bypass relay") (date "2026-12-23") (rev "1.0") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
+(title_block (title "esp-pedal — 04 Analog front-end, output conditioning, true bypass relay") (date "2026-12-27") (rev "2.1") (company "2BitOrNot2Bit") (comment 1 "esp-pedal - Open-Source ESP32-S3 Guitar Effects Pedal") (comment 2 "Open-source hardware, CERN-OHL-S / MIT"))
 (lib_symbols
 (symbol "Connector_Generic:Conn_01x02"
 		(pin_names

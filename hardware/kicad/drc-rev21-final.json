@@ -1,0 +1,938 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T16:06:05+0200",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "esp-pedal.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4615 mm)",
+            "items": [
+                {
+                    "description": "Via [LED_D22] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.3254,
+                        "y": 20.6916
+                    },
+                    "uuid": "3cd801a9-b381-4c05-8135-7f2f1110aa8f"
+                },
+                {
+                    "description": "Via [5V_LED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 97.4547,
+                        "y": 19.9412
+                    },
+                    "uuid": "96acf23b-3604-4918-af10-f5df279bd72d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4832 mm)",
+            "items": [
+                {
+                    "description": "Via [BQ_TS] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 73.8242,
+                        "y": 29.0764
+                    },
+                    "uuid": "9c8f9ed2-6418-478b-81fe-844e07db9b25"
+                },
+                {
+                    "description": "Via [OR1A_G] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 73.8025,
+                        "y": 29.8593
+                    },
+                    "uuid": "f45f2628-cc4d-4420-ab07-4d373b0b2fc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4709 mm)",
+            "items": [
+                {
+                    "description": "Via [BST_FB] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.6655,
+                        "y": 41.5615
+                    },
+                    "uuid": "67dedbf4-d185-4601-b30a-3ca648e92e6f"
+                },
+                {
+                    "description": "Via [OR1B_NB] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 72.6742,
+                        "y": 42.3324
+                    },
+                    "uuid": "7e752505-4008-4ec4-90fe-daab679cd9e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4453 mm)",
+            "items": [
+                {
+                    "description": "Via [EXP_INT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 110.7572,
+                        "y": 57.6852
+                    },
+                    "uuid": "c0c478c1-bea2-415d-a898-cc718f31713f"
+                },
+                {
+                    "description": "Via [ESP_EN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.0817,
+                        "y": 58.3561
+                    },
+                    "uuid": "df3398ef-1ebe-4bd4-8ed9-a3f8a64d6eb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4965 mm)",
+            "items": [
+                {
+                    "description": "Via [FS_LEFT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.1247,
+                        "y": 61.525
+                    },
+                    "uuid": "00d48c09-046d-467e-a703-3202efc11edc"
+                },
+                {
+                    "description": "Via [FS_RIGHT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 111.585,
+                        "y": 62.175
+                    },
+                    "uuid": "1daec229-6edf-4317-bbe8-0d1d3f88c7db"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4474 mm)",
+            "items": [
+                {
+                    "description": "Via [I2S_DOUT] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 79.6815,
+                        "y": 45.5795
+                    },
+                    "uuid": "538557c9-139d-4274-b5c8-f218c4fcc258"
+                },
+                {
+                    "description": "Via [LCD_SCLK] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 79.5004,
+                        "y": 44.8544
+                    },
+                    "uuid": "5b7b477f-cddb-4458-b1ee-a130cd7aa9bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4658 mm)",
+            "items": [
+                {
+                    "description": "Via [REC_O] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.1342,
+                        "y": 50.373
+                    },
+                    "uuid": "7bf3e6b0-7215-4968-9944-f5a828d3470c"
+                },
+                {
+                    "description": "Via [LPF_O] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.2478,
+                        "y": 49.6157
+                    },
+                    "uuid": "f285b19e-076b-44d4-95d0-9c1826970e04"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4576 mm)",
+            "items": [
+                {
+                    "description": "Via [OR1B_G] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.743,
+                        "y": 40.2433
+                    },
+                    "uuid": "1efe0404-3cf9-46ab-bfc3-d87590a1a061"
+                },
+                {
+                    "description": "Via [OR1B_MID] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 82.7804,
+                        "y": 39.4866
+                    },
+                    "uuid": "4c30c121-e4ef-4892-b5c0-0b76218c101c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.4995 mm; actual 0.4421 mm)",
+            "items": [
+                {
+                    "description": "Via [OR2B_MID] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.7489,
+                        "y": 14.2725
+                    },
+                    "uuid": "789b91e7-449c-4fb2-8c6b-31e7eefa08e7"
+                },
+                {
+                    "description": "Via [OR2B_G] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 93.2359,
+                        "y": 13.7362
+                    },
+                    "uuid": "d56be0fb-e682-4a40-9877-6f3241933306"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of K1",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 25.0
+                    },
+                    "uuid": "ec944233-2f79-4cbf-ad1b-979013809682"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U13",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 57.65
+                    },
+                    "uuid": "efe46355-73fa-45bf-951f-ecba6e6ab489"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0654 mm)",
+            "items": [
+                {
+                    "description": "Segment of C68 on F.Silkscreen",
+                    "pos": {
+                        "x": 88.35942,
+                        "y": 23.71
+                    },
+                    "uuid": "1121e9e5-a034-48d4-ac69-8d76f1447ecc"
+                },
+                {
+                    "description": "Reference field of C23",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 24.32
+                    },
+                    "uuid": "4e04020b-cfd6-47be-92ab-52f304bf1ef9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'LED MODE' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 16.0
+                    },
+                    "uuid": "ae48e982-5791-409f-8656-5df8df519f7c"
+                },
+                {
+                    "description": "Reference field of SW3",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 16.25
+                    },
+                    "uuid": "b1f0b7be-8972-4f70-8899-93a882efb465"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.8
+                    },
+                    "uuid": "593970bd-664c-4570-98f0-a1c114ac82c8"
+                },
+                {
+                    "description": "Polygon of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 104.7,
+                        "y": 10.49
+                    },
+                    "uuid": "da33a612-103a-4d17-9243-21526c7a7161"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0834 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.8
+                    },
+                    "uuid": "593970bd-664c-4570-98f0-a1c114ac82c8"
+                },
+                {
+                    "description": "Reference field of U9",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.6
+                    },
+                    "uuid": "9b5d0f55-8885-4651-9357-530a5343ec94"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.8
+                    },
+                    "uuid": "593970bd-664c-4570-98f0-a1c114ac82c8"
+                },
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.945
+                    },
+                    "uuid": "c6e82e66-8e22-4445-9d9a-be082b14f80f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0688 mm)",
+            "items": [
+                {
+                    "description": "Segment of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 10.44
+                    },
+                    "uuid": "03b6ff01-6954-4307-8c32-e7e51afae554"
+                },
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.8
+                    },
+                    "uuid": "593970bd-664c-4570-98f0-a1c114ac82c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0688 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB-C' on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.8
+                    },
+                    "uuid": "593970bd-664c-4570-98f0-a1c114ac82c8"
+                },
+                {
+                    "description": "Segment of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 10.44
+                    },
+                    "uuid": "ede739be-68b2-4506-954f-81806311ebf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0194 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U9",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.6
+                    },
+                    "uuid": "9b5d0f55-8885-4651-9357-530a5343ec94"
+                },
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.945
+                    },
+                    "uuid": "c6e82e66-8e22-4445-9d9a-be082b14f80f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 10.44
+                    },
+                    "uuid": "03b6ff01-6954-4307-8c32-e7e51afae554"
+                },
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.945
+                    },
+                    "uuid": "c6e82e66-8e22-4445-9d9a-be082b14f80f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0031 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 9.945
+                    },
+                    "uuid": "c6e82e66-8e22-4445-9d9a-be082b14f80f"
+                },
+                {
+                    "description": "Segment of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 10.44
+                    },
+                    "uuid": "ede739be-68b2-4506-954f-81806311ebf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q25 on F.Silkscreen",
+                    "pos": {
+                        "x": 40.8375,
+                        "y": 14.49
+                    },
+                    "uuid": "492a467d-297d-4967-b0bc-576d58be7440"
+                },
+                {
+                    "description": "Reference field of Q25",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 13.6
+                    },
+                    "uuid": "5cac08dc-871f-4c4f-96b6-457fa203bb5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q14 on F.Silkscreen",
+                    "pos": {
+                        "x": 61.8375,
+                        "y": 25.49
+                    },
+                    "uuid": "3370debe-d272-40ab-9f75-1f650eeb90ff"
+                },
+                {
+                    "description": "Reference field of Q14",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 24.6
+                    },
+                    "uuid": "35e0dfe8-0c20-454a-963a-64a13e35ebe8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q15",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 35.6
+                    },
+                    "uuid": "0b94bd3e-42ee-4d1f-8e25-1466672ce533"
+                },
+                {
+                    "description": "Polygon of Q15 on F.Silkscreen",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 36.49
+                    },
+                    "uuid": "bdb30a8b-a138-4098-971c-993e625f620f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of U8 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.55,
+                        "y": 57.2
+                    },
+                    "uuid": "b5b72946-5e3d-4742-8653-c8b03e59d40a"
+                },
+                {
+                    "description": "Reference field of U13",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 57.65
+                    },
+                    "uuid": "efe46355-73fa-45bf-951f-ecba6e6ab489"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q19 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.8375,
+                        "y": 45.49
+                    },
+                    "uuid": "b500ffed-e55c-44b4-a9f7-b0e965f6caf3"
+                },
+                {
+                    "description": "Reference field of Q19",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 44.6
+                    },
+                    "uuid": "fe732af6-c76a-4be1-88cd-c8ec65649fe9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q11 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.8375,
+                        "y": 35.49
+                    },
+                    "uuid": "79a06841-85f1-48f8-9280-3fc1d5d101c8"
+                },
+                {
+                    "description": "Reference field of Q11",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 34.6
+                    },
+                    "uuid": "864a7474-41e5-44e7-9a77-c06ca3a4e7b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q16",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 39.6
+                    },
+                    "uuid": "88e7e038-ab9c-4ee6-9948-46b07cacd958"
+                },
+                {
+                    "description": "Polygon of Q16 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.8375,
+                        "y": 40.49
+                    },
+                    "uuid": "e24fb2e9-4f39-4508-b624-d942a9396742"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q20",
+                    "pos": {
+                        "x": 48.0,
+                        "y": 45.6
+                    },
+                    "uuid": "6864f960-0a39-4b9f-a88e-948ff4e3ff94"
+                },
+                {
+                    "description": "Polygon of Q20 on F.Silkscreen",
+                    "pos": {
+                        "x": 46.8375,
+                        "y": 46.49
+                    },
+                    "uuid": "d1e228ca-a848-403c-a9af-9ceece9b6a20"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q18",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 40.6
+                    },
+                    "uuid": "c0e3d354-7701-4e4e-8fbc-b2b66f51a8a7"
+                },
+                {
+                    "description": "Polygon of Q18 on F.Silkscreen",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 41.49
+                    },
+                    "uuid": "dcf93f50-9643-45ee-af31-c5819e50f76a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q27 on F.Silkscreen",
+                    "pos": {
+                        "x": 68.8375,
+                        "y": 54.49
+                    },
+                    "uuid": "1e076904-7378-4d81-8f22-fa18a8fdb142"
+                },
+                {
+                    "description": "Reference field of Q27",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 53.6
+                    },
+                    "uuid": "bce1d9cf-631f-4b13-b533-681e5ccaeb7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q26",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 42.6
+                    },
+                    "uuid": "15ded3b5-83b2-49a4-bb55-f1fdef6beb39"
+                },
+                {
+                    "description": "Polygon of Q26 on F.Silkscreen",
+                    "pos": {
+                        "x": 30.8375,
+                        "y": 43.49
+                    },
+                    "uuid": "6c42b097-a2ba-45f0-9665-c5d68e6bd07f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q24",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 42.6
+                    },
+                    "uuid": "4133e6ce-b3a3-4dbd-8761-2b2ec52bccdc"
+                },
+                {
+                    "description": "Polygon of Q24 on F.Silkscreen",
+                    "pos": {
+                        "x": 36.8375,
+                        "y": 43.49
+                    },
+                    "uuid": "80a342e5-c5cb-4d37-a94c-90881b0c5116"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q23 on F.Silkscreen",
+                    "pos": {
+                        "x": 30.8375,
+                        "y": 38.49
+                    },
+                    "uuid": "05ff1e9d-63e7-4ca6-b7d1-a8a1ccdbe0e1"
+                },
+                {
+                    "description": "Reference field of Q23",
+                    "pos": {
+                        "x": 32.0,
+                        "y": 37.6
+                    },
+                    "uuid": "6f39735d-0251-4b0b-9433-aeeb693e3728"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q22",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 24.6
+                    },
+                    "uuid": "0e4eebb0-3974-4d31-bbed-c93ce477d3ed"
+                },
+                {
+                    "description": "Polygon of Q22 on F.Silkscreen",
+                    "pos": {
+                        "x": 34.8375,
+                        "y": 25.49
+                    },
+                    "uuid": "4f328e22-2f13-4a25-bde9-0a6f72e11786"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q13 on F.Silkscreen",
+                    "pos": {
+                        "x": 78.8375,
+                        "y": 29.49
+                    },
+                    "uuid": "2e5e2c7a-a876-4381-8228-fb8cf44e4a2a"
+                },
+                {
+                    "description": "Reference field of Q13",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 28.6
+                    },
+                    "uuid": "caa40e2a-1f53-4081-a7ed-39876d0be7f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Polygon of Q17 on F.Silkscreen",
+                    "pos": {
+                        "x": 80.8375,
+                        "y": 39.49
+                    },
+                    "uuid": "06634383-5d06-4cfd-a3f0-80d1cdbeb3b1"
+                },
+                {
+                    "description": "Reference field of Q17",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 38.6
+                    },
+                    "uuid": "3b90883f-6107-4005-bfba-6bc4ae475770"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q12",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 30.6
+                    },
+                    "uuid": "0a8a8614-3d52-4f0f-b0a4-5455d47c28ab"
+                },
+                {
+                    "description": "Polygon of Q12 on F.Silkscreen",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 31.49
+                    },
+                    "uuid": "dccc2383-c5c7-4e08-984c-aabe61dacb09"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0596 mm)",
+            "items": [
+                {
+                    "description": "Segment of D9 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.15,
+                        "y": 21.15
+                    },
+                    "uuid": "2f370494-03a9-4d1a-bf93-7f5c8d2dbedb"
+                },
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 21.57
+                    },
+                    "uuid": "f2109b8e-e954-41a9-9db4-122024bf76b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0596 mm)",
+            "items": [
+                {
+                    "description": "Segment of D9 on F.Silkscreen",
+                    "pos": {
+                        "x": 22.15,
+                        "y": 21.15
+                    },
+                    "uuid": "be383fb5-b522-43b7-b2c4-a69dc0c7a44e"
+                },
+                {
+                    "description": "Reference field of R59",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 21.57
+                    },
+                    "uuid": "f2109b8e-e954-41a9-9db4-122024bf76b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0800 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q21",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 32.6
+                    },
+                    "uuid": "3589730d-2fa3-44a2-9b00-6faeb46c998b"
+                },
+                {
+                    "description": "Polygon of Q21 on F.Silkscreen",
+                    "pos": {
+                        "x": 34.8375,
+                        "y": 33.49
+                    },
+                    "uuid": "aa43e223-ff09-49b8-8afb-6390e2d01151"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

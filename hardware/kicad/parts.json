@@ -1810,12 +1810,42 @@
   "kind": null
  },
  {
-  "ref": "RV1",
-  "value": "10k lin 9mm",
-  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
-  "lcsc": "",
-  "populate": "Yes (THT, off-board/PCB)",
-  "comment": "10k lin 9mm",
+  "ref": "ENC1",
+  "value": "EC11E153440D",
+  "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+  "lcsc": "C370992",
+  "populate": "Yes (THT)",
+  "comment": "EC11E153440D",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R83",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R84",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R85",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
   "sheet": "05_ui_controls_leds",
   "kind": null
  },
@@ -1830,12 +1860,62 @@
   "kind": null
  },
  {
-  "ref": "RV2",
-  "value": "10k lin 9mm",
-  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
-  "lcsc": "",
-  "populate": "Yes (THT, off-board/PCB)",
-  "comment": "10k lin 9mm",
+  "ref": "C73",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C76",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "ENC2",
+  "value": "EC11E153440D",
+  "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+  "lcsc": "C370992",
+  "populate": "Yes (THT)",
+  "comment": "EC11E153440D",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R86",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R87",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R88",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
   "sheet": "05_ui_controls_leds",
   "kind": null
  },
@@ -1850,12 +1930,62 @@
   "kind": null
  },
  {
-  "ref": "RV3",
-  "value": "10k lin 9mm",
-  "footprint": "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical",
-  "lcsc": "",
-  "populate": "Yes (THT, off-board/PCB)",
-  "comment": "10k lin 9mm",
+  "ref": "C74",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C77",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "ENC3",
+  "value": "EC11E153440D",
+  "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+  "lcsc": "C370992",
+  "populate": "Yes (THT)",
+  "comment": "EC11E153440D",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R89",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R90",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R91",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
   "sheet": "05_ui_controls_leds",
   "kind": null
  },
@@ -1866,6 +1996,56 @@
   "lcsc": "C14663",
   "populate": "Yes",
   "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C75",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C78",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "U13",
+  "value": "TCA9555PWR",
+  "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",
+  "lcsc": "C465732",
+  "populate": "Yes",
+  "comment": "TCA9555PWR",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "C72",
+  "value": "100n",
+  "footprint": "Capacitor_SMD:C_0603_1608Metric",
+  "lcsc": "C14663",
+  "populate": "Yes",
+  "comment": "100n",
+  "sheet": "05_ui_controls_leds",
+  "kind": null
+ },
+ {
+  "ref": "R82",
+  "value": "10k",
+  "footprint": "Resistor_SMD:R_0603_1608Metric",
+  "lcsc": "C25804",
+  "populate": "Yes",
+  "comment": "10k",
   "sheet": "05_ui_controls_leds",
   "kind": null
  },
